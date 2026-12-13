@@ -331,6 +331,7 @@
     "features.product.video_player.entry.enabled": true,
     "features.product.wallet.entry.enabled": true,
     "features.review_prompt.enabled": true,
+    "features.runtime.idle_process_release.enabled": false,
     "features.runtime.screen_eviction.enabled": false,
     "features.scanner.entry.enabled": true,
     "features.screen_eviction.enabled": false,
