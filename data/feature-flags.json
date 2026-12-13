@@ -10,15 +10,6 @@
     "ads.collapsible.enabled": false,
     "ads.fullscreen_native.enabled": false,
     "ads.inline_adaptive.enabled": false,
-    "ads.intelligence_advisor.enabled": false,
-    "ads.intelligence_advisor.max_inferences_per_session": 20,
-    "ads.intelligence_advisor.max_score_delta_percent": 15,
-    "ads.intelligence_advisor.min_confidence_percent": 75,
-    "ads.intelligence_advisor.min_repeat_interval_seconds": 10,
-    "ads.intelligence_advisor.mode": "OFF",
-    "ads.intelligence_advisor.placement_ranking.enabled": false,
-    "ads.intelligence_advisor.preload.enabled": false,
-    "ads.intelligence_advisor.show_suitability.enabled": false,
     "ads.load_budget.enabled": true,
     "ads.native.enabled": true,
     "ads.native_preload.enabled": true,
@@ -93,6 +84,7 @@
     "features.appearance.font.enabled": true,
     "features.appearance.palette.enabled": true,
     "features.appearance.theme_mode.enabled": true,
+    "features.appearance.video_wallpaper_playback.enabled": true,
     "features.appearance.wallpaper_catalog.enabled": true,
     "features.appearance.wallpaper_catalog.url": "https://nexech.github.io/data/wallpapers.json",
     "features.appfunctions.burnfixer.enabled": true,
@@ -126,6 +118,7 @@
     "features.browser.encrypted_dns.enabled": true,
     "features.browser.exit_popup.enabled": true,
     "features.browser.find_in_page.enabled": true,
+    "features.browser.floating_glass_dock.enabled": false,
     "features.browser.force_dark_websites.enabled": true,
     "features.browser.force_https.enabled": true,
     "features.browser.history_surface.enabled": true,
@@ -153,6 +146,7 @@
     "features.browser.site_settings.master_toggle.enabled": true,
     "features.browser.site_settings.per_site_permissions.enabled": true,
     "features.browser.site_settings_shortcut.enabled": true,
+    "features.browser.split_view.enabled": false,
     "features.browser.startup_preferences.enabled": true,
     "features.browser.suspicious_download_warnings.enabled": true,
     "features.browser.tabs.enabled": true,
@@ -161,6 +155,7 @@
     "features.browser.tracker_blocking_shortcut.enabled": true,
     "features.browser.translate.enabled": true,
     "features.browser.user_agent_selector.enabled": true,
+    "features.browser.web_app_sidebar.enabled": true,
     "features.browser.whitelist.enabled": true,
     "features.burninfixer.entry.enabled": true,
     "features.companion_install.mobile_from_tv.enabled": true,
@@ -205,7 +200,6 @@
     "features.gamebooster.framegen.platform_picker_capture.enabled": true,
     "features.gamebooster.framegen.v20.enabled": true,
     "features.gamebooster.framegen.zero_copy_import.enabled": true,
-    "features.gamebooster.low_latency.enabled": true,
     "features.gamebooster.one_tap_cleaner.enabled": true,
     "features.gamebooster.overlays.cpu.enabled": true,
     "features.gamebooster.overlays.fps.enabled": true,
@@ -215,7 +209,6 @@
     "features.gamebooster.panel_dnd.enabled": true,
     "features.gamebooster.panel_screenshot.enabled": true,
     "features.gamebooster.service.enabled": true,
-    "features.intelligence.ad_advisor.enabled": false,
     "features.intelligence.alicia.enabled": false,
     "features.intelligence.alicia.shared_microphone.enabled": false,
     "features.intelligence.alicia.wake_word.enabled": false,
@@ -252,7 +245,6 @@
     "features.intelligence.quota.cost.gamebooster_framegen_v20.active_minute_units": 360,
     "features.intelligence.quota.cost.llm.input_token_units": 1,
     "features.intelligence.quota.cost.llm.output_token_units": 4,
-    "features.intelligence.quota.cost.nexech_ad_advisor.impression_units": 1,
     "features.intelligence.quota.cost.nexech_os_scheduler.inference_units": 1,
     "features.intelligence.quota.cost.nexech_os_scheduler_v20.inference_units": 1,
     "features.intelligence.quota.cost.quick_search.inference_units": 48,
@@ -272,6 +264,7 @@
     "features.intelligence.quota.lifetime_bonus_percent": 20,
     "features.intelligence.resource_arbiter.enabled": true,
     "features.intelligence.session_pool.enabled": true,
+    "features.intelligence.shared_buffers.enabled": false,
     "features.intelligence.update_advisor.enabled": false,
     "features.mainhub.ai.enabled": true,
     "features.mainhub.burninfixer.enabled": true,
@@ -321,6 +314,7 @@
     "features.nextui.elastic_motion.enabled": true,
     "features.nextui.fluid_motion.enabled": true,
     "features.nextui.haptic_feedback.enabled": true,
+    "features.nextui.section_fast_scroller.enabled": true,
     "features.nextui.v2.liquid_glass.enabled": false,
     "features.nextui.v2.liquid_glass.television.enabled": false,
     "features.onboarding.enabled": true,
@@ -328,9 +322,11 @@
     "features.onboarding.setup.enabled": true,
     "features.product.devicecenter.entry.enabled": true,
     "features.product.gallery.entry.enabled": true,
+    "features.product.media_vault.enabled": true,
     "features.product.video_player.entry.enabled": true,
     "features.product.wallet.entry.enabled": true,
     "features.review_prompt.enabled": true,
+    "features.runtime.handset_rotation.enabled": true,
     "features.runtime.idle_process_release.enabled": false,
     "features.runtime.screen_eviction.enabled": false,
     "features.scanner.entry.enabled": true,
@@ -493,61 +489,6 @@
   },
   "rules": [
     {
-      "key": "ads.intelligence_advisor.enabled",
-      "value": true,
-      "priority": 100,
-      "versionFamilies": [
-        1,
-        2,
-        12,
-        13
-      ]
-    },
-    {
-      "key": "ads.intelligence_advisor.mode",
-      "value": "ASSIST",
-      "priority": 100,
-      "versionFamilies": [
-        1,
-        2,
-        12,
-        13
-      ]
-    },
-    {
-      "key": "ads.intelligence_advisor.placement_ranking.enabled",
-      "value": true,
-      "priority": 100,
-      "versionFamilies": [
-        1,
-        2,
-        12,
-        13
-      ]
-    },
-    {
-      "key": "ads.intelligence_advisor.preload.enabled",
-      "value": true,
-      "priority": 100,
-      "versionFamilies": [
-        1,
-        2,
-        12,
-        13
-      ]
-    },
-    {
-      "key": "ads.intelligence_advisor.show_suitability.enabled",
-      "value": true,
-      "priority": 100,
-      "versionFamilies": [
-        1,
-        2,
-        12,
-        13
-      ]
-    },
-    {
       "key": "features.browser.encrypted_dns.enabled",
       "value": true,
       "priority": 100,
@@ -578,13 +519,11 @@
       "minVersion": "1.11.0"
     },
     {
-      "key": "features.intelligence.ad_advisor.enabled",
+      "key": "features.browser.split_view.enabled",
       "value": true,
       "priority": 100,
       "versionFamilies": [
-        1,
         2,
-        12,
         13
       ]
     },
