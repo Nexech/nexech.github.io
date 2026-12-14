@@ -538,7 +538,7 @@
     },
     {
       "key": "features.intelligence.alicia.wake_word.enabled",
-      "value": true,
+      "value": false,
       "priority": 100,
       "versionFamilies": [
         2,
