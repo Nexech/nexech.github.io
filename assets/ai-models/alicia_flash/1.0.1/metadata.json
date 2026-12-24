@@ -1,0 +1,179 @@
+{
+ "schema_version": 4,
+ "artifact_release": "1.0.1",
+ "model_name": "alicia_flash",
+ "title": "Alicia - Voice Commands",
+ "promptVersions": [
+  2,
+  3
+ ],
+ "description": "Turns a spoken or typed sentence into one command of the app. It only chooses from the commands and targets the app lists; the app checks and carries out the choice.",
+ "limitations": [
+  "Speed, memory and battery were not measured on an arm64 phone before this release.",
+  "It can choose a wrong command; risky ones are confirmed by the app.",
+  "Arabic dialects are understood less well than the other voice languages."
+ ],
+ "copyright": "Copyright (c) 2026 Nexech. All rights reserved.",
+ "contract_version": 3,
+ "model_sha256": "23693bb4814c2358e69c6290084ffc134740baf9c27f0f22cdf53ac3380cb737",
+ "model_bytes": 643432448,
+ "quantization": "dynamic int8",
+ "base_model": "Qwen3-0.6B, Qwen Team, Alibaba Cloud, Apache License 2.0",
+ "android_benchmark": {
+  "arm64_measured": false,
+  "note": "Released on the owner's decision without a measurement on a phone."
+ },
+ "exam_everyday_sentences": {
+  "all": {
+   "sentences": 660,
+   "right": 0.9636,
+   "wrong_action": 0.0197,
+   "sent_to_the_web": 0.0076
+  },
+  "ar": {
+   "sentences": 60,
+   "right": 0.9,
+   "wrong_action": 0.05,
+   "sent_to_the_web": 0.0333
+  },
+  "de-DE": {
+   "sentences": 60,
+   "right": 0.9333,
+   "wrong_action": 0.0167,
+   "sent_to_the_web": 0.0333
+  },
+  "en-US": {
+   "sentences": 60,
+   "right": 1.0,
+   "wrong_action": 0.0,
+   "sent_to_the_web": 0.0
+  },
+  "es-ES": {
+   "sentences": 60,
+   "right": 1.0,
+   "wrong_action": 0.0,
+   "sent_to_the_web": 0.0
+  },
+  "fr-FR": {
+   "sentences": 60,
+   "right": 1.0,
+   "wrong_action": 0.0,
+   "sent_to_the_web": 0.0
+  },
+  "it-IT": {
+   "sentences": 60,
+   "right": 0.9667,
+   "wrong_action": 0.0333,
+   "sent_to_the_web": 0.0
+  },
+  "ja-JP": {
+   "sentences": 60,
+   "right": 0.95,
+   "wrong_action": 0.0,
+   "sent_to_the_web": 0.0167
+  },
+  "ko-KR": {
+   "sentences": 60,
+   "right": 0.9333,
+   "wrong_action": 0.0667,
+   "sent_to_the_web": 0.0
+  },
+  "pt-PT": {
+   "sentences": 60,
+   "right": 1.0,
+   "wrong_action": 0.0,
+   "sent_to_the_web": 0.0
+  },
+  "tr-TR": {
+   "sentences": 60,
+   "right": 0.9167,
+   "wrong_action": 0.05,
+   "sent_to_the_web": 0.0
+  },
+  "zh-CN": {
+   "sentences": 60,
+   "right": 1.0,
+   "wrong_action": 0.0,
+   "sent_to_the_web": 0.0
+  }
+ },
+ "exam_released_apps": {
+  "test": {
+   "1.0.1": {
+    "all languages": {
+     "sentences": 687,
+     "right_tool": 0.984,
+     "exact": 0.9345
+    },
+    "eleven voice languages": {
+     "sentences": 289,
+     "right_tool": 1.0,
+     "exact": 0.9723
+    },
+    "other languages": {
+     "sentences": 398,
+     "right_tool": 0.9724,
+     "exact": 0.907
+    }
+   },
+   "1.0.0": {
+    "all languages": {
+     "sentences": 687,
+     "right_tool": 0.9796,
+     "exact": 0.9461
+    },
+    "eleven voice languages": {
+     "sentences": 289,
+     "right_tool": 0.9965,
+     "exact": 0.9792
+    },
+    "other languages": {
+     "sentences": 398,
+     "right_tool": 0.9673,
+     "exact": 0.9221
+    }
+   }
+  },
+  "surprise": {
+   "1.0.1": {
+    "all languages": {
+     "sentences": 446,
+     "right_tool": 0.9552,
+     "exact": 0.9283
+    },
+    "eleven voice languages": {
+     "sentences": 204,
+     "right_tool": 0.9755,
+     "exact": 0.9706
+    },
+    "other languages": {
+     "sentences": 242,
+     "right_tool": 0.938,
+     "exact": 0.8926
+    }
+   },
+   "1.0.0": {
+    "all languages": {
+     "sentences": 446,
+     "right_tool": 0.9148,
+     "exact": 0.8946
+    },
+    "eleven voice languages": {
+     "sentences": 204,
+     "right_tool": 0.9706,
+     "exact": 0.9706
+    },
+    "other languages": {
+     "sentences": 242,
+     "right_tool": 0.8678,
+     "exact": 0.8306
+    }
+   }
+  }
+ },
+ "data_sources": [
+  "Nexech-authored command phrases",
+  "MASSIVE 1.1, Amazon.com Inc., CC BY 4.0"
+ ],
+ "data_credits": "NOTICE.txt"
+}

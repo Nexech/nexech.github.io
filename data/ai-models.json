@@ -4,60 +4,68 @@
     {
       "id": "alicia_flash",
       "title": "Alicia - Voice Commands",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "contract": 3,
       "minAppVersionCode": 0,
       "versionFamilies": [
         2,
         13
       ],
-      "fileName": "alicia_flash_v1.0.0.litertlm",
-      "sha256": "a2e8ddaa9a1a8dccbe023d654656afc7f0269f4da06a076cca849b622491d408",
+      "fileName": "alicia_flash_v1.0.1.litertlm",
+      "sha256": "23693bb4814c2358e69c6290084ffc134740baf9c27f0f22cdf53ac3380cb737",
       "bytes": 643432448,
       "parts": [
         {
-          "path": "assets/ai-models/alicia_flash/1.0.0/alicia_flash_v1.0.0.litertlm.part01",
-          "sha256": "6d256dde82aad50eb58554ffe0f5dec8876d311f5b97ecf53c828637a9752fe7",
+          "path": "assets/ai-models/alicia_flash/1.0.1/alicia_flash_v1.0.1.litertlm.part01",
+          "sha256": "c0d984b898ed53a57ae7ab7da5af72d5414d0d89e318908747d36efab6e4207d",
           "bytes": 90000000
         },
         {
-          "path": "assets/ai-models/alicia_flash/1.0.0/alicia_flash_v1.0.0.litertlm.part02",
-          "sha256": "fa08bef9984c02061bbbdd63f7f03df8b985494e9e4925fe7538ed14800508f2",
+          "path": "assets/ai-models/alicia_flash/1.0.1/alicia_flash_v1.0.1.litertlm.part02",
+          "sha256": "58add7dd418bd6d164193f2af840181162ff33a0a8ed1cddab387969c6f126d7",
           "bytes": 90000000
         },
         {
-          "path": "assets/ai-models/alicia_flash/1.0.0/alicia_flash_v1.0.0.litertlm.part03",
-          "sha256": "2a6eaf29b2f68312568e14c3cf676b87b3348e89661c79d3a16ae0ad2a45bd35",
+          "path": "assets/ai-models/alicia_flash/1.0.1/alicia_flash_v1.0.1.litertlm.part03",
+          "sha256": "3db4fc3948fb89c47686d4b2652b3cb01a346ea31efbbb6b9b9a7c6234d63846",
           "bytes": 90000000
         },
         {
-          "path": "assets/ai-models/alicia_flash/1.0.0/alicia_flash_v1.0.0.litertlm.part04",
-          "sha256": "68322ec65f168a91461a8fe4d73ce0d70d4825861931df4c6015e7011862c29e",
+          "path": "assets/ai-models/alicia_flash/1.0.1/alicia_flash_v1.0.1.litertlm.part04",
+          "sha256": "3643ea03d67d9f3dad6e6f647c11fd3aa35d8ff675bb7811585b3528c92384f2",
           "bytes": 90000000
         },
         {
-          "path": "assets/ai-models/alicia_flash/1.0.0/alicia_flash_v1.0.0.litertlm.part05",
-          "sha256": "56563a52bec63c58a351f5ef2b05a9bb578b57111ac60f9f17a87025aa117c6d",
+          "path": "assets/ai-models/alicia_flash/1.0.1/alicia_flash_v1.0.1.litertlm.part05",
+          "sha256": "f7d1f9a1fc3e5d2947dc26e0bb7044fa70fc9e7dea446c5d5ea2c07c97ce02d2",
           "bytes": 90000000
         },
         {
-          "path": "assets/ai-models/alicia_flash/1.0.0/alicia_flash_v1.0.0.litertlm.part06",
-          "sha256": "7fb01015faac85b8afe3c0e7401bd4c1b2f95acb655eed0b18500b357aa4a190",
+          "path": "assets/ai-models/alicia_flash/1.0.1/alicia_flash_v1.0.1.litertlm.part06",
+          "sha256": "72be83f0b95b708a522d63de1294b1ce8f8ac844e7279e455b63e274fb93af9f",
           "bytes": 90000000
         },
         {
-          "path": "assets/ai-models/alicia_flash/1.0.0/alicia_flash_v1.0.0.litertlm.part07",
+          "path": "assets/ai-models/alicia_flash/1.0.1/alicia_flash_v1.0.1.litertlm.part07",
           "sha256": "55ac9a7883d0b05686bb1e5587a9b0ab3fa66b804c80093c54c34a98aa27976d",
           "bytes": 90000000
         },
         {
-          "path": "assets/ai-models/alicia_flash/1.0.0/alicia_flash_v1.0.0.litertlm.part08",
-          "sha256": "fa2af69fd1215c69968c115dcaf19bb1219bb1469223359377eba8053c1acbaa",
+          "path": "assets/ai-models/alicia_flash/1.0.1/alicia_flash_v1.0.1.litertlm.part08",
+          "sha256": "7bddec5079760f856a1072731fa74ad8372c8f53cf0a53dac62f6738573b827c",
           "bytes": 13432448
         }
       ],
       "order": 40,
-      "enabled": true
+      "enabled": true,
+      "extras": [
+        {
+          "fileName": "metadata.json",
+          "path": "assets/ai-models/alicia_flash/1.0.1/metadata.json",
+          "sha256": "c9f1f67602ef0dc669977b33018793c1f9f83f279c74da555abb78a744382543",
+          "bytes": 4080
+        }
+      ]
     },
     {
       "id": "search_ai_suggestion",
