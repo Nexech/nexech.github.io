@@ -1,0 +1,6 @@
+Device Care - Recommendation order 1.0.1
+Copyright (c) 2026 Nexech. All rights reserved.
+
+Trained by Nexech with synthetic data and with data adapted from these sources. The sources were selected, converted
+and partly changed; no endorsement by their authors is implied.
+- GreenHub Farmer dataset, Matalonga et al., Apache License 2.0

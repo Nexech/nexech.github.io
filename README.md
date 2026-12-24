@@ -31,10 +31,12 @@ The feed is unsigned on purpose, so changes apply immediately. Keep write access
 Run the publisher from the NextAppAndroid repository after validating the final model export.
 
 ```powershell
-python tools/alicia/publish_model.py --site <this-checkout> release --id alicia_flash --title "Alicia - Voice Commands" --model <export.litertlm> --version 1.0.0 --contract 3
+python tools/alicia/publish_model.py --site <this-checkout> release --id alicia_flash --title "Alicia - Voice Commands" --model <export.litertlm> --version 1.0.1 --contract 3
 ```
 
 The publisher writes the download parts and `NOTICE.txt` under `assets/ai-models/<id>/<version>/` and adds the release
-to `data/ai-models.json`. Keep earlier releases so compatible apps can resolve the newest version they support.
+to `data/ai-models.json`. A newer release replaces the older one:
+`retire` removes a release only when a newer one serves the same apps. One version can be published for two contracts, so
+released apps get an update too.
 Publish each payload under a new version and set `contract`, `minAppVersionCode` and `versionFamilies` for its runtime
 requirements. Nexech OS and Nexech Ads ship with the app. The catalog carries downloadable models.

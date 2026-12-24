@@ -1,0 +1,149 @@
+{
+ "schema_version": 4,
+ "artifact_release": "1.0.1",
+ "model_name": "devicecare_ranker",
+ "title": "Device Care - Recommendation order",
+ "description": "Orders the recommendation cards of Device Care inside one severity group. The device states it learned from are measured ones; it never adds, removes or changes a card.",
+ "limitations": [
+  "Speed, memory and battery were not measured on an arm64 phone before this release.",
+  "Everything runs on the device; nothing that the model reads leaves it."
+ ],
+ "copyright": "Copyright (c) 2026 Nexech. All rights reserved.",
+ "contract_version": 5,
+ "model_sha256": "cdc5d6b8e76e0b7cf2e9df563a3d4ba5729117f010e03831ef5c5ee4a3654117",
+ "model_bytes": 688156,
+ "android_benchmark": {
+  "arm64_measured": false,
+  "note": "Released on the owner's decision without a measurement on a phone."
+ },
+ "training": {
+  "model": "nexech_devicecare_ranker",
+  "version": "1.0.1",
+  "seed": 1,
+  "model_sha256": "cdc5d6b8e76e0b7cf2e9df563a3d4ba5729117f010e03831ef5c5ee4a3654117",
+  "model_bytes": 688156,
+  "cuda_training": {
+   "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+   "driver_version": "621.47",
+   "vram_gb": 7.99609375,
+   "result_device": "/job:localhost/replica:0/task:0/device:GPU:0"
+  },
+  "training": "GreenHub device moments (Apache-2.0), rule-consistent cards, a panel of seven experts, missing and damaged readings",
+  "pairs": 1794170,
+  "steps": 8760,
+  "val": {
+   "groups": 16296,
+   "ndcg5": 0.9979468584060669,
+   "ndcg5_1.0.0": 0.9965295195579529,
+   "gain": {
+    "samples": 1000,
+    "confidence_level": 0.95,
+    "relative_improvement": 0.40840197992425686,
+    "lower_bound": 0.3351039068615625,
+    "upper_bound": 0.4881896027906508
+   }
+  },
+  "test": {
+   "groups": 16245,
+   "ndcg5": 0.9981914162635803,
+   "ndcg5_1.0.0": 0.9971203804016113,
+   "gain": {
+    "samples": 1000,
+    "confidence_level": 0.95,
+    "relative_improvement": 0.37192781138560477,
+    "lower_bound": 0.29092314825278653,
+    "upper_bound": 0.4525756754456623
+   }
+  },
+  "passed": true
+ },
+ "other_seeds": [
+  {
+   "model": "nexech_devicecare_ranker",
+   "version": "1.0.1",
+   "seed": 2,
+   "model_sha256": "3849279a57a8c6a95a84b6e781dd6100676d6a317e00df112fc17c843dea4354",
+   "model_bytes": 688156,
+   "cuda_training": {
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "driver_version": "621.47",
+    "vram_gb": 7.99609375,
+    "result_device": "/job:localhost/replica:0/task:0/device:GPU:0"
+   },
+   "training": "GreenHub device moments (Apache-2.0), rule-consistent cards, a panel of seven experts, missing and damaged readings",
+   "pairs": 1794170,
+   "steps": 8760,
+   "val": {
+    "groups": 16296,
+    "ndcg5": 0.9978001117706299,
+    "ndcg5_1.0.0": 0.9965295195579529,
+    "gain": {
+     "samples": 1000,
+     "confidence_level": 0.95,
+     "relative_improvement": 0.366114690205061,
+     "lower_bound": 0.2925843356598847,
+     "upper_bound": 0.44610012451632103
+    }
+   },
+   "test": {
+    "groups": 16245,
+    "ndcg5": 0.9981881380081177,
+    "ndcg5_1.0.0": 0.9971203804016113,
+    "gain": {
+     "samples": 1000,
+     "confidence_level": 0.95,
+     "relative_improvement": 0.3708010218771875,
+     "lower_bound": 0.28939234118268803,
+     "upper_bound": 0.45244717183027405
+    }
+   },
+   "passed": true
+  },
+  {
+   "model": "nexech_devicecare_ranker",
+   "version": "1.0.1",
+   "seed": 3,
+   "model_sha256": "d00b0f5f39bc433e84e040b1fb9f5af033135f35fe4739ec031e2937cb2a509a",
+   "model_bytes": 688156,
+   "cuda_training": {
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "driver_version": "621.47",
+    "vram_gb": 7.99609375,
+    "result_device": "/job:localhost/replica:0/task:0/device:GPU:0"
+   },
+   "training": "GreenHub device moments (Apache-2.0), rule-consistent cards, a panel of seven experts, missing and damaged readings",
+   "pairs": 1794170,
+   "steps": 8760,
+   "val": {
+    "groups": 16296,
+    "ndcg5": 0.9978940486907959,
+    "ndcg5_1.0.0": 0.9965295195579529,
+    "gain": {
+     "samples": 1000,
+     "confidence_level": 0.95,
+     "relative_improvement": 0.3931858679165139,
+     "lower_bound": 0.32274906289518945,
+     "upper_bound": 0.47159751330942556
+    }
+   },
+   "test": {
+    "groups": 16245,
+    "ndcg5": 0.9981224536895752,
+    "ndcg5_1.0.0": 0.9971203804016113,
+    "gain": {
+     "samples": 1000,
+     "confidence_level": 0.95,
+     "relative_improvement": 0.34797355305151545,
+     "lower_bound": 0.26580604729601126,
+     "upper_bound": 0.43326100855126415
+    }
+   },
+   "passed": true
+  }
+ ],
+ "exam": null,
+ "data_sources": [
+  "GreenHub Farmer dataset, Matalonga et al., Apache License 2.0"
+ ],
+ "data_credits": "NOTICE.txt"
+}
