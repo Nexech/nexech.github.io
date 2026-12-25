@@ -163,21 +163,21 @@
     {
       "id": "soundwave_frequency_upscaler_5band",
       "title": "SoundWave - Frequency Upscaler (5 band)",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "contract": 2,
       "minAppVersionCode": 0,
       "versionFamilies": [
         2,
         13
       ],
-      "fileName": "soundwave_frequency_upscaler_5band_v2.0.0.tflite",
-      "sha256": "39000f3d6d1c6b83cbfe1dc9368eeb8060017d0a2f4aad498ca7c16ac92f7bcb",
-      "bytes": 21880,
+      "fileName": "soundwave_frequency_upscaler_5band_v2.0.1.tflite",
+      "sha256": "8e222bf64b5a0e2672a153b4b203e7c7bf573af48f75c56ec82cbfd9c45f7517",
+      "bytes": 6624,
       "parts": [
         {
-          "path": "assets/ai-models/soundwave_frequency_upscaler_5band/2.0.0/soundwave_frequency_upscaler_5band_v2.0.0.tflite.part01",
-          "sha256": "39000f3d6d1c6b83cbfe1dc9368eeb8060017d0a2f4aad498ca7c16ac92f7bcb",
-          "bytes": 21880
+          "path": "assets/ai-models/soundwave_frequency_upscaler_5band/2.0.1/soundwave_frequency_upscaler_5band_v2.0.1.tflite.part01",
+          "sha256": "8e222bf64b5a0e2672a153b4b203e7c7bf573af48f75c56ec82cbfd9c45f7517",
+          "bytes": 6624
         }
       ],
       "order": 80,
@@ -185,30 +185,61 @@
       "extras": [
         {
           "fileName": "metadata.json",
-          "path": "assets/ai-models/soundwave_frequency_upscaler_5band/2.0.0/metadata.json",
-          "sha256": "cca7b9898fdb822cd2752a39197a74956107bf3f3fae4f3f48d1f3fac6817bd0",
-          "bytes": 3581
+          "path": "assets/ai-models/soundwave_frequency_upscaler_5band/2.0.1/metadata.json",
+          "sha256": "6d3c47cb373ad61704921af7121966ada259c8cbba4480fced4b4e448b8e3f2f",
+          "bytes": 34749
+        }
+      ]
+    },
+    {
+      "id": "soundwave_frequency_upscaler_5band",
+      "title": "SoundWave - Frequency Upscaler (5 band)",
+      "version": "2.0.1",
+      "contract": 3,
+      "minAppVersionCode": 0,
+      "versionFamilies": [
+        2,
+        13
+      ],
+      "fileName": "soundwave_frequency_upscaler_5band_v2.0.1.tflite",
+      "sha256": "9e0e5fcc3300ef450589722edfe6601d16703403a93e83b6069d16c9e1f8fefd",
+      "bytes": 124532,
+      "parts": [
+        {
+          "path": "assets/ai-models/soundwave_frequency_upscaler_5band/2.0.1/c3/soundwave_frequency_upscaler_5band_v2.0.1.tflite.part01",
+          "sha256": "9e0e5fcc3300ef450589722edfe6601d16703403a93e83b6069d16c9e1f8fefd",
+          "bytes": 124532
+        }
+      ],
+      "order": 80,
+      "enabled": true,
+      "extras": [
+        {
+          "fileName": "metadata.json",
+          "path": "assets/ai-models/soundwave_frequency_upscaler_5band/2.0.1/c3/metadata.json",
+          "sha256": "435b1fa9ef99aa7f1a9c4b21efb5d684c63d4f6053d6441a873537adf54ce098",
+          "bytes": 34795
         }
       ]
     },
     {
       "id": "soundwave_frequency_upscaler_10band",
       "title": "SoundWave - Frequency Upscaler (10 band)",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "contract": 2,
       "minAppVersionCode": 0,
       "versionFamilies": [
         2,
         13
       ],
-      "fileName": "soundwave_frequency_upscaler_10band_v2.0.0.tflite",
-      "sha256": "4224c76c1c8b3d083d999d140c7f8cdd18f4d105d1ea553ba242360c7380e6d5",
-      "bytes": 24832,
+      "fileName": "soundwave_frequency_upscaler_10band_v2.0.1.tflite",
+      "sha256": "34c8e13dff93dc90ccff946197bf035b6783b3f052283b900a3f7ca448afb3b8",
+      "bytes": 7624,
       "parts": [
         {
-          "path": "assets/ai-models/soundwave_frequency_upscaler_10band/2.0.0/soundwave_frequency_upscaler_10band_v2.0.0.tflite.part01",
-          "sha256": "4224c76c1c8b3d083d999d140c7f8cdd18f4d105d1ea553ba242360c7380e6d5",
-          "bytes": 24832
+          "path": "assets/ai-models/soundwave_frequency_upscaler_10band/2.0.1/soundwave_frequency_upscaler_10band_v2.0.1.tflite.part01",
+          "sha256": "34c8e13dff93dc90ccff946197bf035b6783b3f052283b900a3f7ca448afb3b8",
+          "bytes": 7624
         }
       ],
       "order": 81,
@@ -216,9 +247,40 @@
       "extras": [
         {
           "fileName": "metadata.json",
-          "path": "assets/ai-models/soundwave_frequency_upscaler_10band/2.0.0/metadata.json",
-          "sha256": "63cc25fe251c12dab6090fd0dbc0100533190bcf046d38ab6cdf2f2e830fe059",
-          "bytes": 3799
+          "path": "assets/ai-models/soundwave_frequency_upscaler_10band/2.0.1/metadata.json",
+          "sha256": "35362beb4a5ee47d9adcec9b849a270ee05fca51c1ffa14d2c147c2fce2ce704",
+          "bytes": 34777
+        }
+      ]
+    },
+    {
+      "id": "soundwave_frequency_upscaler_10band",
+      "title": "SoundWave - Frequency Upscaler (10 band)",
+      "version": "2.0.1",
+      "contract": 3,
+      "minAppVersionCode": 0,
+      "versionFamilies": [
+        2,
+        13
+      ],
+      "fileName": "soundwave_frequency_upscaler_10band_v2.0.1.tflite",
+      "sha256": "969c1ce93b5199365ae3bd9534d3757c8b3d80b9751ce5d653704003843e1fb4",
+      "bytes": 129052,
+      "parts": [
+        {
+          "path": "assets/ai-models/soundwave_frequency_upscaler_10band/2.0.1/c3/soundwave_frequency_upscaler_10band_v2.0.1.tflite.part01",
+          "sha256": "969c1ce93b5199365ae3bd9534d3757c8b3d80b9751ce5d653704003843e1fb4",
+          "bytes": 129052
+        }
+      ],
+      "order": 81,
+      "enabled": true,
+      "extras": [
+        {
+          "fileName": "metadata.json",
+          "path": "assets/ai-models/soundwave_frequency_upscaler_10band/2.0.1/c3/metadata.json",
+          "sha256": "b1cfb2620681b590a24c7549bbf1c77fedeb1c426595ba9249c3edc4601b1313",
+          "bytes": 34790
         }
       ]
     }

@@ -1,0 +1,1459 @@
+{
+ "schema_version": 4,
+ "artifact_release": "2.0.1",
+ "model_name": "soundwave_frequency_upscaler_5band",
+ "title": "SoundWave - Frequency Upscaler (5 band)",
+ "description": "Listens to the level of every band while sound plays and suggests a gentle lift of the equalizer. Without sound it uses the sliders alone. The app keeps its own upper limits.",
+ "limitations": [
+  "Speed, memory and battery were not measured on an arm64 device before this release.",
+  "Everything runs on the device; nothing that the model reads leaves it."
+ ],
+ "copyright": "Copyright (c) 2026 Nexech. All rights reserved.",
+ "contract_version": 3,
+ "model_sha256": "9e0e5fcc3300ef450589722edfe6601d16703403a93e83b6069d16c9e1f8fefd",
+ "model_bytes": 124532,
+ "android_benchmark": {
+  "arm64_measured": false,
+  "note": "Released on the owner's decision without a measurement on a physical device."
+ },
+ "training": {
+  "model": "soundwave_5band_c3_s1",
+  "contract": 3,
+  "bands": 5,
+  "seed": 1,
+  "train_examples": 207704,
+  "cuda_training": {
+   "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+   "driver_version": "621.47",
+   "vram_gb": 7.99609375,
+   "result_device": "/job:localhost/replica:0/task:0/device:GPU:0"
+  },
+  "model_sha256": "9e0e5fcc3300ef450589722edfe6601d16703403a93e83b6069d16c9e1f8fefd",
+  "model_bytes": 124532,
+  "metric": "mean distance in dB between the given lift and the lost level, exported file, app rules",
+  "results": {
+   "val": {
+    "music": {
+     "examples": 11718,
+     "new": 0.6384,
+     "2.0.0": 1.6046,
+     "no model": 1.1842,
+     "gain_over_2.0.0": {
+      "samples": 1000,
+      "confidence_level": 0.95,
+      "relative_improvement": 0.6021083732304335,
+      "lower_bound": 0.5936269144296088,
+      "upper_bound": 0.6111738209729114
+     }
+    },
+    "game": {
+     "examples": 3192,
+     "new": 0.6604,
+     "2.0.0": 1.6255,
+     "no model": 1.2325,
+     "gain_over_2.0.0": {
+      "samples": 1000,
+      "confidence_level": 0.95,
+      "relative_improvement": 0.5937313534918727,
+      "lower_bound": 0.5760398929117267,
+      "upper_bound": 0.6113972849597346
+     }
+    },
+    "film": {
+     "examples": 4200,
+     "new": 0.6492,
+     "2.0.0": 1.5626,
+     "no model": 1.1578,
+     "gain_over_2.0.0": {
+      "samples": 1000,
+      "confidence_level": 0.95,
+      "relative_improvement": 0.5845218189680115,
+      "lower_bound": 0.5692780771079409,
+      "upper_bound": 0.5998156859230206
+     }
+    },
+    "speech": {
+     "examples": 5040,
+     "new": 0.6774,
+     "2.0.0": 1.4836,
+     "no model": 1.1183,
+     "gain_over_2.0.0": {
+      "samples": 1000,
+      "confidence_level": 0.95,
+      "relative_improvement": 0.543418049036569,
+      "lower_bound": 0.5283650717653637,
+      "upper_bound": 0.5596114769164824
+     }
+    },
+    "effects": {
+     "examples": 4046,
+     "new": 0.6717,
+     "2.0.0": 1.56,
+     "no model": 1.1701,
+     "gain_over_2.0.0": {
+      "samples": 1000,
+      "confidence_level": 0.95,
+      "relative_improvement": 0.5694323098720075,
+      "lower_bound": 0.5533841989085964,
+      "upper_bound": 0.5868244889855574
+     }
+    },
+    "kind: Alternative Hip-Hop": {
+     "examples": 280,
+     "new": 0.5803,
+     "2.0.0": 1.5721,
+     "no model": 1.0697
+    },
+    "kind: Avant-Garde": {
+     "examples": 3794,
+     "new": 0.6314,
+     "2.0.0": 1.5749,
+     "no model": 1.1308
+    },
+    "kind: Comedy": {
+     "examples": 252,
+     "new": 0.62,
+     "2.0.0": 1.5679,
+     "no model": 1.1483
+    },
+    "kind: Easy Listening": {
+     "examples": 322,
+     "new": 0.6769,
+     "2.0.0": 1.6479,
+     "no model": 1.3485
+    },
+    "kind: Electronic": {
+     "examples": 490,
+     "new": 0.6126,
+     "2.0.0": 1.7338,
+     "no model": 1.3034
+    },
+    "kind: Experimental": {
+     "examples": 224,
+     "new": 0.6573,
+     "2.0.0": 1.652,
+     "no model": 1.3071
+    },
+    "kind: Experimental Pop": {
+     "examples": 490,
+     "new": 0.6338,
+     "2.0.0": 1.6997,
+     "no model": 1.2607
+    },
+    "kind: Field Recordings": {
+     "examples": 1666,
+     "new": 0.6516,
+     "2.0.0": 1.6448,
+     "no model": 1.2432
+    },
+    "kind: Hip-Hop": {
+     "examples": 476,
+     "new": 0.6253,
+     "2.0.0": 1.5723,
+     "no model": 1.1242
+    },
+    "kind: International": {
+     "examples": 140,
+     "new": 0.6442,
+     "2.0.0": 1.4822,
+     "no model": 1.0787
+    },
+    "kind: Jazz": {
+     "examples": 182,
+     "new": 0.6726,
+     "2.0.0": 1.6061,
+     "no model": 1.2878
+    },
+    "kind: Pop": {
+     "examples": 812,
+     "new": 0.6536,
+     "2.0.0": 1.633,
+     "no model": 1.2177
+    },
+    "kind: Punk": {
+     "examples": 392,
+     "new": 0.6084,
+     "2.0.0": 1.507,
+     "no model": 1.1041
+    },
+    "kind: Rock": {
+     "examples": 504,
+     "new": 0.6486,
+     "2.0.0": 1.5748,
+     "no model": 1.1899
+    },
+    "kind: Sound Art": {
+     "examples": 140,
+     "new": 0.5994,
+     "2.0.0": 1.6276,
+     "no model": 1.1348
+    },
+    "kind: Sound Poetry": {
+     "examples": 112,
+     "new": 0.6461,
+     "2.0.0": 1.525,
+     "no model": 1.2085
+    },
+    "kind: Soundtrack": {
+     "examples": 294,
+     "new": 0.6277,
+     "2.0.0": 1.5801,
+     "no model": 1.1393
+    },
+    "kind: Unknown": {
+     "examples": 546,
+     "new": 0.6423,
+     "2.0.0": 1.6071,
+     "no model": 1.1932
+    },
+    "kind: effects": {
+     "examples": 4046,
+     "new": 0.6717,
+     "2.0.0": 1.56,
+     "no model": 1.1701
+    },
+    "kind: game effects": {
+     "examples": 1680,
+     "new": 0.6583,
+     "2.0.0": 1.5695,
+     "no model": 1.1555
+    },
+    "kind: game music": {
+     "examples": 1512,
+     "new": 0.6626,
+     "2.0.0": 1.6876,
+     "no model": 1.3181
+    },
+    "kind: mixed scene": {
+     "examples": 4200,
+     "new": 0.6492,
+     "2.0.0": 1.5626,
+     "no model": 1.1578
+    },
+    "kind: speech": {
+     "examples": 5040,
+     "new": 0.6774,
+     "2.0.0": 1.4836,
+     "no model": 1.1183
+    }
+   },
+   "test": {
+    "music": {
+     "examples": 9254,
+     "new": 0.6585,
+     "2.0.0": 1.6046,
+     "no model": 1.2128,
+     "gain_over_2.0.0": {
+      "samples": 1000,
+      "confidence_level": 0.95,
+      "relative_improvement": 0.5896367186065371,
+      "lower_bound": 0.5798248250040875,
+      "upper_bound": 0.5990507062303777
+     }
+    },
+    "game": {
+     "examples": 5824,
+     "new": 0.651,
+     "2.0.0": 1.5845,
+     "no model": 1.1861,
+     "gain_over_2.0.0": {
+      "samples": 1000,
+      "confidence_level": 0.95,
+      "relative_improvement": 0.5891531930277077,
+      "lower_bound": 0.5755949942238623,
+      "upper_bound": 0.6012337787912101
+     }
+    },
+    "film": {
+     "examples": 8204,
+     "new": 0.6628,
+     "2.0.0": 1.5721,
+     "no model": 1.1881,
+     "gain_over_2.0.0": {
+      "samples": 1000,
+      "confidence_level": 0.95,
+      "relative_improvement": 0.5783982041856188,
+      "lower_bound": 0.5673137850569169,
+      "upper_bound": 0.5893420058750749
+     }
+    },
+    "speech": {
+     "examples": 12880,
+     "new": 0.6707,
+     "2.0.0": 1.4801,
+     "no model": 1.1103,
+     "gain_over_2.0.0": {
+      "samples": 1000,
+      "confidence_level": 0.95,
+      "relative_improvement": 0.5468926273240022,
+      "lower_bound": 0.5365372521251645,
+      "upper_bound": 0.5569967424270564
+     }
+    },
+    "effects": {
+     "examples": 5362,
+     "new": 0.6791,
+     "2.0.0": 1.5556,
+     "no model": 1.1647,
+     "gain_over_2.0.0": {
+      "samples": 1000,
+      "confidence_level": 0.95,
+      "relative_improvement": 0.5634575485666659,
+      "lower_bound": 0.5483340817294761,
+      "upper_bound": 0.5795777015152599
+     }
+    },
+    "kind: Ambient": {
+     "examples": 294,
+     "new": 0.6947,
+     "2.0.0": 1.8412,
+     "no model": 1.5202
+    },
+    "kind: Ambient Electronic": {
+     "examples": 210,
+     "new": 0.6386,
+     "2.0.0": 1.6778,
+     "no model": 1.2577
+    },
+    "kind: Country": {
+     "examples": 154,
+     "new": 0.6873,
+     "2.0.0": 1.5997,
+     "no model": 1.1945
+    },
+    "kind: Electronic": {
+     "examples": 1190,
+     "new": 0.651,
+     "2.0.0": 1.5453,
+     "no model": 1.1785
+    },
+    "kind: Experimental": {
+     "examples": 1008,
+     "new": 0.6744,
+     "2.0.0": 1.5385,
+     "no model": 1.1885
+    },
+    "kind: Experimental Pop": {
+     "examples": 182,
+     "new": 0.6871,
+     "2.0.0": 1.6525,
+     "no model": 1.2635
+    },
+    "kind: Garage": {
+     "examples": 182,
+     "new": 0.6669,
+     "2.0.0": 1.4898,
+     "no model": 1.0838
+    },
+    "kind: Hip-Hop": {
+     "examples": 350,
+     "new": 0.6227,
+     "2.0.0": 1.5874,
+     "no model": 1.1854
+    },
+    "kind: House": {
+     "examples": 196,
+     "new": 0.6592,
+     "2.0.0": 1.5185,
+     "no model": 1.1606
+    },
+    "kind: IDM": {
+     "examples": 532,
+     "new": 0.64,
+     "2.0.0": 1.5744,
+     "no model": 1.1718
+    },
+    "kind: Indie-Rock": {
+     "examples": 126,
+     "new": 0.6548,
+     "2.0.0": 1.7242,
+     "no model": 1.3076
+    },
+    "kind: Industrial": {
+     "examples": 308,
+     "new": 0.6243,
+     "2.0.0": 1.629,
+     "no model": 1.2309
+    },
+    "kind: Lo-Fi": {
+     "examples": 196,
+     "new": 0.6775,
+     "2.0.0": 1.6192,
+     "no model": 1.2253
+    },
+    "kind: Metal": {
+     "examples": 532,
+     "new": 0.7019,
+     "2.0.0": 1.5781,
+     "no model": 1.151
+    },
+    "kind: Noise": {
+     "examples": 350,
+     "new": 0.6338,
+     "2.0.0": 1.6612,
+     "no model": 1.2173
+    },
+    "kind: Old-Time / Historic": {
+     "examples": 546,
+     "new": 0.6705,
+     "2.0.0": 1.7277,
+     "no model": 1.3292
+    },
+    "kind: Pop": {
+     "examples": 238,
+     "new": 0.6181,
+     "2.0.0": 1.6051,
+     "no model": 1.1649
+    },
+    "kind: Power-Pop": {
+     "examples": 196,
+     "new": 0.6629,
+     "2.0.0": 1.6145,
+     "no model": 1.2032
+    },
+    "kind: Psych-Folk": {
+     "examples": 126,
+     "new": 0.6116,
+     "2.0.0": 1.641,
+     "no model": 1.1749
+    },
+    "kind: Reggae - Dub": {
+     "examples": 182,
+     "new": 0.7885,
+     "2.0.0": 1.3076,
+     "no model": 1.1286
+    },
+    "kind: Rock": {
+     "examples": 420,
+     "new": 0.6109,
+     "2.0.0": 1.7337,
+     "no model": 1.2507
+    },
+    "kind: Singer-Songwriter": {
+     "examples": 350,
+     "new": 0.6568,
+     "2.0.0": 1.5916,
+     "no model": 1.1872
+    },
+    "kind: Soundtrack": {
+     "examples": 294,
+     "new": 0.6191,
+     "2.0.0": 1.708,
+     "no model": 1.2459
+    },
+    "kind: Techno": {
+     "examples": 182,
+     "new": 0.6265,
+     "2.0.0": 1.589,
+     "no model": 1.1851
+    },
+    "kind: Unknown": {
+     "examples": 406,
+     "new": 0.7017,
+     "2.0.0": 1.5194,
+     "no model": 1.2115
+    },
+    "kind: bigbuckbunny": {
+     "examples": 4004,
+     "new": 0.6579,
+     "2.0.0": 1.5931,
+     "no model": 1.2057
+    },
+    "kind: effects": {
+     "examples": 5362,
+     "new": 0.6791,
+     "2.0.0": 1.5556,
+     "no model": 1.1647
+    },
+    "kind: game effects": {
+     "examples": 2968,
+     "new": 0.647,
+     "2.0.0": 1.57,
+     "no model": 1.1656
+    },
+    "kind: game music": {
+     "examples": 2856,
+     "new": 0.6551,
+     "2.0.0": 1.5996,
+     "no model": 1.2075
+    },
+    "kind: mixed scene": {
+     "examples": 4200,
+     "new": 0.6675,
+     "2.0.0": 1.5521,
+     "no model": 1.1714
+    },
+    "kind: speech": {
+     "examples": 12880,
+     "new": 0.6707,
+     "2.0.0": 1.4801,
+     "no model": 1.1103
+    }
+   }
+  },
+  "passed": true
+ },
+ "other_seeds": [
+  {
+   "model": "soundwave_5band_c3_s2",
+   "contract": 3,
+   "bands": 5,
+   "seed": 2,
+   "train_examples": 207704,
+   "cuda_training": {
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "driver_version": "621.47",
+    "vram_gb": 7.99609375,
+    "result_device": "/job:localhost/replica:0/task:0/device:GPU:0"
+   },
+   "model_sha256": "e9803c507641693b1e91f064b693271de542ba0ef7cc5cd7c8a18782210b10a7",
+   "model_bytes": 124532,
+   "metric": "mean distance in dB between the given lift and the lost level, exported file, app rules",
+   "results": {
+    "val": {
+     "music": {
+      "examples": 11718,
+      "new": 0.6386,
+      "2.0.0": 1.6046,
+      "no model": 1.1842,
+      "gain_over_2.0.0": {
+       "samples": 1000,
+       "confidence_level": 0.95,
+       "relative_improvement": 0.6020255929063055,
+       "lower_bound": 0.5938039636774028,
+       "upper_bound": 0.6103373484010047
+      }
+     },
+     "game": {
+      "examples": 3192,
+      "new": 0.6616,
+      "2.0.0": 1.6255,
+      "no model": 1.2325,
+      "gain_over_2.0.0": {
+       "samples": 1000,
+       "confidence_level": 0.95,
+       "relative_improvement": 0.5929942852423172,
+       "lower_bound": 0.5757298177439154,
+       "upper_bound": 0.6119064755141832
+      }
+     },
+     "film": {
+      "examples": 4200,
+      "new": 0.6486,
+      "2.0.0": 1.5626,
+      "no model": 1.1578,
+      "gain_over_2.0.0": {
+       "samples": 1000,
+       "confidence_level": 0.95,
+       "relative_improvement": 0.5849115066403127,
+       "lower_bound": 0.5701461328737776,
+       "upper_bound": 0.598956181119684
+      }
+     },
+     "speech": {
+      "examples": 5040,
+      "new": 0.6773,
+      "2.0.0": 1.4836,
+      "no model": 1.1183,
+      "gain_over_2.0.0": {
+       "samples": 1000,
+       "confidence_level": 0.95,
+       "relative_improvement": 0.5435007115901932,
+       "lower_bound": 0.5267023965842523,
+       "upper_bound": 0.5588916339695225
+      }
+     },
+     "effects": {
+      "examples": 4046,
+      "new": 0.6718,
+      "2.0.0": 1.56,
+      "no model": 1.1701,
+      "gain_over_2.0.0": {
+       "samples": 1000,
+       "confidence_level": 0.95,
+       "relative_improvement": 0.5693906540282616,
+       "lower_bound": 0.5512241256093195,
+       "upper_bound": 0.585355370212939
+      }
+     },
+     "kind: Alternative Hip-Hop": {
+      "examples": 280,
+      "new": 0.5811,
+      "2.0.0": 1.5721,
+      "no model": 1.0697
+     },
+     "kind: Avant-Garde": {
+      "examples": 3794,
+      "new": 0.6324,
+      "2.0.0": 1.5749,
+      "no model": 1.1308
+     },
+     "kind: Comedy": {
+      "examples": 252,
+      "new": 0.6196,
+      "2.0.0": 1.5679,
+      "no model": 1.1483
+     },
+     "kind: Easy Listening": {
+      "examples": 322,
+      "new": 0.677,
+      "2.0.0": 1.6479,
+      "no model": 1.3485
+     },
+     "kind: Electronic": {
+      "examples": 490,
+      "new": 0.6124,
+      "2.0.0": 1.7338,
+      "no model": 1.3034
+     },
+     "kind: Experimental": {
+      "examples": 224,
+      "new": 0.658,
+      "2.0.0": 1.652,
+      "no model": 1.3071
+     },
+     "kind: Experimental Pop": {
+      "examples": 490,
+      "new": 0.6392,
+      "2.0.0": 1.6997,
+      "no model": 1.2607
+     },
+     "kind: Field Recordings": {
+      "examples": 1666,
+      "new": 0.651,
+      "2.0.0": 1.6448,
+      "no model": 1.2432
+     },
+     "kind: Hip-Hop": {
+      "examples": 476,
+      "new": 0.6235,
+      "2.0.0": 1.5723,
+      "no model": 1.1242
+     },
+     "kind: International": {
+      "examples": 140,
+      "new": 0.6425,
+      "2.0.0": 1.4822,
+      "no model": 1.0787
+     },
+     "kind: Jazz": {
+      "examples": 182,
+      "new": 0.6672,
+      "2.0.0": 1.6061,
+      "no model": 1.2878
+     },
+     "kind: Pop": {
+      "examples": 812,
+      "new": 0.655,
+      "2.0.0": 1.633,
+      "no model": 1.2177
+     },
+     "kind: Punk": {
+      "examples": 392,
+      "new": 0.6079,
+      "2.0.0": 1.507,
+      "no model": 1.1041
+     },
+     "kind: Rock": {
+      "examples": 504,
+      "new": 0.6507,
+      "2.0.0": 1.5748,
+      "no model": 1.1899
+     },
+     "kind: Sound Art": {
+      "examples": 140,
+      "new": 0.591,
+      "2.0.0": 1.6276,
+      "no model": 1.1348
+     },
+     "kind: Sound Poetry": {
+      "examples": 112,
+      "new": 0.6458,
+      "2.0.0": 1.525,
+      "no model": 1.2085
+     },
+     "kind: Soundtrack": {
+      "examples": 294,
+      "new": 0.6227,
+      "2.0.0": 1.5801,
+      "no model": 1.1393
+     },
+     "kind: Unknown": {
+      "examples": 546,
+      "new": 0.6403,
+      "2.0.0": 1.6071,
+      "no model": 1.1932
+     },
+     "kind: effects": {
+      "examples": 4046,
+      "new": 0.6718,
+      "2.0.0": 1.56,
+      "no model": 1.1701
+     },
+     "kind: game effects": {
+      "examples": 1680,
+      "new": 0.6601,
+      "2.0.0": 1.5695,
+      "no model": 1.1555
+     },
+     "kind: game music": {
+      "examples": 1512,
+      "new": 0.6632,
+      "2.0.0": 1.6876,
+      "no model": 1.3181
+     },
+     "kind: mixed scene": {
+      "examples": 4200,
+      "new": 0.6486,
+      "2.0.0": 1.5626,
+      "no model": 1.1578
+     },
+     "kind: speech": {
+      "examples": 5040,
+      "new": 0.6773,
+      "2.0.0": 1.4836,
+      "no model": 1.1183
+     }
+    },
+    "test": {
+     "music": {
+      "examples": 9254,
+      "new": 0.6603,
+      "2.0.0": 1.6046,
+      "no model": 1.2128,
+      "gain_over_2.0.0": {
+       "samples": 1000,
+       "confidence_level": 0.95,
+       "relative_improvement": 0.5884830561705043,
+       "lower_bound": 0.5781357677402598,
+       "upper_bound": 0.598963283369333
+      }
+     },
+     "game": {
+      "examples": 5824,
+      "new": 0.6499,
+      "2.0.0": 1.5845,
+      "no model": 1.1861,
+      "gain_over_2.0.0": {
+       "samples": 1000,
+       "confidence_level": 0.95,
+       "relative_improvement": 0.5898448897693571,
+       "lower_bound": 0.5771386165919867,
+       "upper_bound": 0.6033029342090618
+      }
+     },
+     "film": {
+      "examples": 8204,
+      "new": 0.6634,
+      "2.0.0": 1.5721,
+      "no model": 1.1881,
+      "gain_over_2.0.0": {
+       "samples": 1000,
+       "confidence_level": 0.95,
+       "relative_improvement": 0.5779956604051391,
+       "lower_bound": 0.5668389781417784,
+       "upper_bound": 0.5885174987165579
+      }
+     },
+     "speech": {
+      "examples": 12880,
+      "new": 0.6706,
+      "2.0.0": 1.4801,
+      "no model": 1.1103,
+      "gain_over_2.0.0": {
+       "samples": 1000,
+       "confidence_level": 0.95,
+       "relative_improvement": 0.5469046978282353,
+       "lower_bound": 0.5368595559604232,
+       "upper_bound": 0.5574110873882001
+      }
+     },
+     "effects": {
+      "examples": 5362,
+      "new": 0.6798,
+      "2.0.0": 1.5556,
+      "no model": 1.1647,
+      "gain_over_2.0.0": {
+       "samples": 1000,
+       "confidence_level": 0.95,
+       "relative_improvement": 0.563038475501168,
+       "lower_bound": 0.5484435707177989,
+       "upper_bound": 0.5787017696709338
+      }
+     },
+     "kind: Ambient": {
+      "examples": 294,
+      "new": 0.6927,
+      "2.0.0": 1.8412,
+      "no model": 1.5202
+     },
+     "kind: Ambient Electronic": {
+      "examples": 210,
+      "new": 0.6321,
+      "2.0.0": 1.6778,
+      "no model": 1.2577
+     },
+     "kind: Country": {
+      "examples": 154,
+      "new": 0.6866,
+      "2.0.0": 1.5997,
+      "no model": 1.1945
+     },
+     "kind: Electronic": {
+      "examples": 1190,
+      "new": 0.6532,
+      "2.0.0": 1.5453,
+      "no model": 1.1785
+     },
+     "kind: Experimental": {
+      "examples": 1008,
+      "new": 0.6786,
+      "2.0.0": 1.5385,
+      "no model": 1.1885
+     },
+     "kind: Experimental Pop": {
+      "examples": 182,
+      "new": 0.6848,
+      "2.0.0": 1.6525,
+      "no model": 1.2635
+     },
+     "kind: Garage": {
+      "examples": 182,
+      "new": 0.6669,
+      "2.0.0": 1.4898,
+      "no model": 1.0838
+     },
+     "kind: Hip-Hop": {
+      "examples": 350,
+      "new": 0.6216,
+      "2.0.0": 1.5874,
+      "no model": 1.1854
+     },
+     "kind: House": {
+      "examples": 196,
+      "new": 0.6559,
+      "2.0.0": 1.5185,
+      "no model": 1.1606
+     },
+     "kind: IDM": {
+      "examples": 532,
+      "new": 0.6444,
+      "2.0.0": 1.5744,
+      "no model": 1.1718
+     },
+     "kind: Indie-Rock": {
+      "examples": 126,
+      "new": 0.6591,
+      "2.0.0": 1.7242,
+      "no model": 1.3076
+     },
+     "kind: Industrial": {
+      "examples": 308,
+      "new": 0.6215,
+      "2.0.0": 1.629,
+      "no model": 1.2309
+     },
+     "kind: Lo-Fi": {
+      "examples": 196,
+      "new": 0.6812,
+      "2.0.0": 1.6192,
+      "no model": 1.2253
+     },
+     "kind: Metal": {
+      "examples": 532,
+      "new": 0.7058,
+      "2.0.0": 1.5781,
+      "no model": 1.151
+     },
+     "kind: Noise": {
+      "examples": 350,
+      "new": 0.635,
+      "2.0.0": 1.6612,
+      "no model": 1.2173
+     },
+     "kind: Old-Time / Historic": {
+      "examples": 546,
+      "new": 0.6726,
+      "2.0.0": 1.7277,
+      "no model": 1.3292
+     },
+     "kind: Pop": {
+      "examples": 238,
+      "new": 0.6259,
+      "2.0.0": 1.6051,
+      "no model": 1.1649
+     },
+     "kind: Power-Pop": {
+      "examples": 196,
+      "new": 0.664,
+      "2.0.0": 1.6145,
+      "no model": 1.2032
+     },
+     "kind: Psych-Folk": {
+      "examples": 126,
+      "new": 0.6188,
+      "2.0.0": 1.641,
+      "no model": 1.1749
+     },
+     "kind: Reggae - Dub": {
+      "examples": 182,
+      "new": 0.7808,
+      "2.0.0": 1.3076,
+      "no model": 1.1286
+     },
+     "kind: Rock": {
+      "examples": 420,
+      "new": 0.6144,
+      "2.0.0": 1.7337,
+      "no model": 1.2507
+     },
+     "kind: Singer-Songwriter": {
+      "examples": 350,
+      "new": 0.6584,
+      "2.0.0": 1.5916,
+      "no model": 1.1872
+     },
+     "kind: Soundtrack": {
+      "examples": 294,
+      "new": 0.6217,
+      "2.0.0": 1.708,
+      "no model": 1.2459
+     },
+     "kind: Techno": {
+      "examples": 182,
+      "new": 0.6274,
+      "2.0.0": 1.589,
+      "no model": 1.1851
+     },
+     "kind: Unknown": {
+      "examples": 406,
+      "new": 0.7059,
+      "2.0.0": 1.5194,
+      "no model": 1.2115
+     },
+     "kind: bigbuckbunny": {
+      "examples": 4004,
+      "new": 0.6583,
+      "2.0.0": 1.5931,
+      "no model": 1.2057
+     },
+     "kind: effects": {
+      "examples": 5362,
+      "new": 0.6798,
+      "2.0.0": 1.5556,
+      "no model": 1.1647
+     },
+     "kind: game effects": {
+      "examples": 2968,
+      "new": 0.6472,
+      "2.0.0": 1.57,
+      "no model": 1.1656
+     },
+     "kind: game music": {
+      "examples": 2856,
+      "new": 0.6526,
+      "2.0.0": 1.5996,
+      "no model": 1.2075
+     },
+     "kind: mixed scene": {
+      "examples": 4200,
+      "new": 0.6683,
+      "2.0.0": 1.5521,
+      "no model": 1.1714
+     },
+     "kind: speech": {
+      "examples": 12880,
+      "new": 0.6706,
+      "2.0.0": 1.4801,
+      "no model": 1.1103
+     }
+    }
+   },
+   "passed": true
+  },
+  {
+   "model": "soundwave_5band_c3_s3",
+   "contract": 3,
+   "bands": 5,
+   "seed": 3,
+   "train_examples": 207704,
+   "cuda_training": {
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "driver_version": "621.47",
+    "vram_gb": 7.99609375,
+    "result_device": "/job:localhost/replica:0/task:0/device:GPU:0"
+   },
+   "model_sha256": "56a1dc718f1a2d6ff3b7342c9ff80ca61fa09b5063182b7f2552498ef93b751c",
+   "model_bytes": 124532,
+   "metric": "mean distance in dB between the given lift and the lost level, exported file, app rules",
+   "results": {
+    "val": {
+     "music": {
+      "examples": 11718,
+      "new": 0.6388,
+      "2.0.0": 1.6046,
+      "no model": 1.1842,
+      "gain_over_2.0.0": {
+       "samples": 1000,
+       "confidence_level": 0.95,
+       "relative_improvement": 0.6018616981506794,
+       "lower_bound": 0.5930367907782637,
+       "upper_bound": 0.6106068233171774
+      }
+     },
+     "game": {
+      "examples": 3192,
+      "new": 0.6622,
+      "2.0.0": 1.6255,
+      "no model": 1.2325,
+      "gain_over_2.0.0": {
+       "samples": 1000,
+       "confidence_level": 0.95,
+       "relative_improvement": 0.5926290011668127,
+       "lower_bound": 0.5751406458633632,
+       "upper_bound": 0.6111070725231987
+      }
+     },
+     "film": {
+      "examples": 4200,
+      "new": 0.6489,
+      "2.0.0": 1.5626,
+      "no model": 1.1578,
+      "gain_over_2.0.0": {
+       "samples": 1000,
+       "confidence_level": 0.95,
+       "relative_improvement": 0.584743215637472,
+       "lower_bound": 0.5694510079866882,
+       "upper_bound": 0.6000471789563655
+      }
+     },
+     "speech": {
+      "examples": 5040,
+      "new": 0.6767,
+      "2.0.0": 1.4836,
+      "no model": 1.1183,
+      "gain_over_2.0.0": {
+       "samples": 1000,
+       "confidence_level": 0.95,
+       "relative_improvement": 0.5438705887620777,
+       "lower_bound": 0.5271170904713337,
+       "upper_bound": 0.5594508529095917
+      }
+     },
+     "effects": {
+      "examples": 4046,
+      "new": 0.673,
+      "2.0.0": 1.56,
+      "no model": 1.1701,
+      "gain_over_2.0.0": {
+       "samples": 1000,
+       "confidence_level": 0.95,
+       "relative_improvement": 0.5686057459318204,
+       "lower_bound": 0.5522345984174424,
+       "upper_bound": 0.5835985503273201
+      }
+     },
+     "kind: Alternative Hip-Hop": {
+      "examples": 280,
+      "new": 0.5796,
+      "2.0.0": 1.5721,
+      "no model": 1.0697
+     },
+     "kind: Avant-Garde": {
+      "examples": 3794,
+      "new": 0.6319,
+      "2.0.0": 1.5749,
+      "no model": 1.1308
+     },
+     "kind: Comedy": {
+      "examples": 252,
+      "new": 0.6166,
+      "2.0.0": 1.5679,
+      "no model": 1.1483
+     },
+     "kind: Easy Listening": {
+      "examples": 322,
+      "new": 0.6733,
+      "2.0.0": 1.6479,
+      "no model": 1.3485
+     },
+     "kind: Electronic": {
+      "examples": 490,
+      "new": 0.6121,
+      "2.0.0": 1.7338,
+      "no model": 1.3034
+     },
+     "kind: Experimental": {
+      "examples": 224,
+      "new": 0.659,
+      "2.0.0": 1.652,
+      "no model": 1.3071
+     },
+     "kind: Experimental Pop": {
+      "examples": 490,
+      "new": 0.6329,
+      "2.0.0": 1.6997,
+      "no model": 1.2607
+     },
+     "kind: Field Recordings": {
+      "examples": 1666,
+      "new": 0.6509,
+      "2.0.0": 1.6448,
+      "no model": 1.2432
+     },
+     "kind: Hip-Hop": {
+      "examples": 476,
+      "new": 0.6251,
+      "2.0.0": 1.5723,
+      "no model": 1.1242
+     },
+     "kind: International": {
+      "examples": 140,
+      "new": 0.6447,
+      "2.0.0": 1.4822,
+      "no model": 1.0787
+     },
+     "kind: Jazz": {
+      "examples": 182,
+      "new": 0.667,
+      "2.0.0": 1.6061,
+      "no model": 1.2878
+     },
+     "kind: Pop": {
+      "examples": 812,
+      "new": 0.6567,
+      "2.0.0": 1.633,
+      "no model": 1.2177
+     },
+     "kind: Punk": {
+      "examples": 392,
+      "new": 0.6099,
+      "2.0.0": 1.507,
+      "no model": 1.1041
+     },
+     "kind: Rock": {
+      "examples": 504,
+      "new": 0.6515,
+      "2.0.0": 1.5748,
+      "no model": 1.1899
+     },
+     "kind: Sound Art": {
+      "examples": 140,
+      "new": 0.6067,
+      "2.0.0": 1.6276,
+      "no model": 1.1348
+     },
+     "kind: Sound Poetry": {
+      "examples": 112,
+      "new": 0.6472,
+      "2.0.0": 1.525,
+      "no model": 1.2085
+     },
+     "kind: Soundtrack": {
+      "examples": 294,
+      "new": 0.6251,
+      "2.0.0": 1.5801,
+      "no model": 1.1393
+     },
+     "kind: Unknown": {
+      "examples": 546,
+      "new": 0.6438,
+      "2.0.0": 1.6071,
+      "no model": 1.1932
+     },
+     "kind: effects": {
+      "examples": 4046,
+      "new": 0.673,
+      "2.0.0": 1.56,
+      "no model": 1.1701
+     },
+     "kind: game effects": {
+      "examples": 1680,
+      "new": 0.6617,
+      "2.0.0": 1.5695,
+      "no model": 1.1555
+     },
+     "kind: game music": {
+      "examples": 1512,
+      "new": 0.6627,
+      "2.0.0": 1.6876,
+      "no model": 1.3181
+     },
+     "kind: mixed scene": {
+      "examples": 4200,
+      "new": 0.6489,
+      "2.0.0": 1.5626,
+      "no model": 1.1578
+     },
+     "kind: speech": {
+      "examples": 5040,
+      "new": 0.6767,
+      "2.0.0": 1.4836,
+      "no model": 1.1183
+     }
+    },
+    "test": {
+     "music": {
+      "examples": 9254,
+      "new": 0.6596,
+      "2.0.0": 1.6046,
+      "no model": 1.2128,
+      "gain_over_2.0.0": {
+       "samples": 1000,
+       "confidence_level": 0.95,
+       "relative_improvement": 0.588935761764693,
+       "lower_bound": 0.5777148187681121,
+       "upper_bound": 0.5981101695272497
+      }
+     },
+     "game": {
+      "examples": 5824,
+      "new": 0.6517,
+      "2.0.0": 1.5845,
+      "no model": 1.1861,
+      "gain_over_2.0.0": {
+       "samples": 1000,
+       "confidence_level": 0.95,
+       "relative_improvement": 0.588676472744091,
+       "lower_bound": 0.5751977626699397,
+       "upper_bound": 0.6018452922978608
+      }
+     },
+     "film": {
+      "examples": 8204,
+      "new": 0.6633,
+      "2.0.0": 1.5721,
+      "no model": 1.1881,
+      "gain_over_2.0.0": {
+       "samples": 1000,
+       "confidence_level": 0.95,
+       "relative_improvement": 0.5780727415352347,
+       "lower_bound": 0.5665441875133481,
+       "upper_bound": 0.5893102249110117
+      }
+     },
+     "speech": {
+      "examples": 12880,
+      "new": 0.6697,
+      "2.0.0": 1.4801,
+      "no model": 1.1103,
+      "gain_over_2.0.0": {
+       "samples": 1000,
+       "confidence_level": 0.95,
+       "relative_improvement": 0.5475504299233593,
+       "lower_bound": 0.5386332842640449,
+       "upper_bound": 0.5571989138295014
+      }
+     },
+     "effects": {
+      "examples": 5362,
+      "new": 0.6793,
+      "2.0.0": 1.5556,
+      "no model": 1.1647,
+      "gain_over_2.0.0": {
+       "samples": 1000,
+       "confidence_level": 0.95,
+       "relative_improvement": 0.5633315642542055,
+       "lower_bound": 0.5483506696519483,
+       "upper_bound": 0.5770133126689257
+      }
+     },
+     "kind: Ambient": {
+      "examples": 294,
+      "new": 0.6975,
+      "2.0.0": 1.8412,
+      "no model": 1.5202
+     },
+     "kind: Ambient Electronic": {
+      "examples": 210,
+      "new": 0.6406,
+      "2.0.0": 1.6778,
+      "no model": 1.2577
+     },
+     "kind: Country": {
+      "examples": 154,
+      "new": 0.6898,
+      "2.0.0": 1.5997,
+      "no model": 1.1945
+     },
+     "kind: Electronic": {
+      "examples": 1190,
+      "new": 0.6538,
+      "2.0.0": 1.5453,
+      "no model": 1.1785
+     },
+     "kind: Experimental": {
+      "examples": 1008,
+      "new": 0.6728,
+      "2.0.0": 1.5385,
+      "no model": 1.1885
+     },
+     "kind: Experimental Pop": {
+      "examples": 182,
+      "new": 0.6905,
+      "2.0.0": 1.6525,
+      "no model": 1.2635
+     },
+     "kind: Garage": {
+      "examples": 182,
+      "new": 0.6633,
+      "2.0.0": 1.4898,
+      "no model": 1.0838
+     },
+     "kind: Hip-Hop": {
+      "examples": 350,
+      "new": 0.6228,
+      "2.0.0": 1.5874,
+      "no model": 1.1854
+     },
+     "kind: House": {
+      "examples": 196,
+      "new": 0.658,
+      "2.0.0": 1.5185,
+      "no model": 1.1606
+     },
+     "kind: IDM": {
+      "examples": 532,
+      "new": 0.6437,
+      "2.0.0": 1.5744,
+      "no model": 1.1718
+     },
+     "kind: Indie-Rock": {
+      "examples": 126,
+      "new": 0.6589,
+      "2.0.0": 1.7242,
+      "no model": 1.3076
+     },
+     "kind: Industrial": {
+      "examples": 308,
+      "new": 0.6239,
+      "2.0.0": 1.629,
+      "no model": 1.2309
+     },
+     "kind: Lo-Fi": {
+      "examples": 196,
+      "new": 0.6816,
+      "2.0.0": 1.6192,
+      "no model": 1.2253
+     },
+     "kind: Metal": {
+      "examples": 532,
+      "new": 0.7045,
+      "2.0.0": 1.5781,
+      "no model": 1.151
+     },
+     "kind: Noise": {
+      "examples": 350,
+      "new": 0.6344,
+      "2.0.0": 1.6612,
+      "no model": 1.2173
+     },
+     "kind: Old-Time / Historic": {
+      "examples": 546,
+      "new": 0.6704,
+      "2.0.0": 1.7277,
+      "no model": 1.3292
+     },
+     "kind: Pop": {
+      "examples": 238,
+      "new": 0.6234,
+      "2.0.0": 1.6051,
+      "no model": 1.1649
+     },
+     "kind: Power-Pop": {
+      "examples": 196,
+      "new": 0.6564,
+      "2.0.0": 1.6145,
+      "no model": 1.2032
+     },
+     "kind: Psych-Folk": {
+      "examples": 126,
+      "new": 0.6205,
+      "2.0.0": 1.641,
+      "no model": 1.1749
+     },
+     "kind: Reggae - Dub": {
+      "examples": 182,
+      "new": 0.7794,
+      "2.0.0": 1.3076,
+      "no model": 1.1286
+     },
+     "kind: Rock": {
+      "examples": 420,
+      "new": 0.613,
+      "2.0.0": 1.7337,
+      "no model": 1.2507
+     },
+     "kind: Singer-Songwriter": {
+      "examples": 350,
+      "new": 0.6579,
+      "2.0.0": 1.5916,
+      "no model": 1.1872
+     },
+     "kind: Soundtrack": {
+      "examples": 294,
+      "new": 0.6223,
+      "2.0.0": 1.708,
+      "no model": 1.2459
+     },
+     "kind: Techno": {
+      "examples": 182,
+      "new": 0.6252,
+      "2.0.0": 1.589,
+      "no model": 1.1851
+     },
+     "kind: Unknown": {
+      "examples": 406,
+      "new": 0.7023,
+      "2.0.0": 1.5194,
+      "no model": 1.2115
+     },
+     "kind: bigbuckbunny": {
+      "examples": 4004,
+      "new": 0.6578,
+      "2.0.0": 1.5931,
+      "no model": 1.2057
+     },
+     "kind: effects": {
+      "examples": 5362,
+      "new": 0.6793,
+      "2.0.0": 1.5556,
+      "no model": 1.1647
+     },
+     "kind: game effects": {
+      "examples": 2968,
+      "new": 0.6487,
+      "2.0.0": 1.57,
+      "no model": 1.1656
+     },
+     "kind: game music": {
+      "examples": 2856,
+      "new": 0.6549,
+      "2.0.0": 1.5996,
+      "no model": 1.2075
+     },
+     "kind: mixed scene": {
+      "examples": 4200,
+      "new": 0.6686,
+      "2.0.0": 1.5521,
+      "no model": 1.1714
+     },
+     "kind: speech": {
+      "examples": 12880,
+      "new": 0.6697,
+      "2.0.0": 1.4801,
+      "no model": 1.1103
+     }
+    }
+   },
+   "passed": true
+  }
+ ],
+ "exam": null,
+ "data_sources": [
+  "FMA: A Dataset For Music Analysis, Defferrard et al., metadata CC BY 4.0",
+  "FSD50K, Fonseca et al., CC BY 4.0",
+  "OpenGameArt CC0 collection, individual authors, CC0 1.0"
+ ],
+ "data_credits": "NOTICE.txt"
+}
