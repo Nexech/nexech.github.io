@@ -1,0 +1,1924 @@
+{
+ "schema_version": 4,
+ "artifact_release": "2.0.1",
+ "model_name": "search_ai_suggestion",
+ "title": "Quick Search - Smart Suggestions",
+ "description": "Orders search suggestions from the same eighteen signals as 2.0.0, learned from real searches in 50 languages.",
+ "limitations": [
+  "Speed, memory and battery were not measured on an arm64 device before this release.",
+  "Everything runs on the device; nothing that the model reads leaves it."
+ ],
+ "copyright": "Copyright (c) 2026 Nexech. All rights reserved.",
+ "contract_version": 2,
+ "model_sha256": "5e4edcaf137d45acbc55f9c2e7bd92db9fe5bdfced7ed51f7171dfa3cf2d3d7c",
+ "model_bytes": 148744,
+ "android_benchmark": {
+  "arm64_measured": false,
+  "note": "Released on the owner's decision without a measurement on a physical device."
+ },
+ "training": {
+  "contract": 2,
+  "seed": 1,
+  "train_groups": 274775,
+  "val_groups": 12473,
+  "val_ndcg5": 0.8844149112701416,
+  "steps": 11448,
+  "seconds": 46,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU"
+ },
+ "other_seeds": [
+  {
+   "contract": 2,
+   "seed": 2,
+   "train_groups": 274775,
+   "val_groups": 12473,
+   "val_ndcg5": 0.8838070631027222,
+   "steps": 11448,
+   "seconds": 60,
+   "device": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  {
+   "contract": 2,
+   "seed": 3,
+   "train_groups": 274775,
+   "val_groups": 12473,
+   "val_ndcg5": 0.8836907148361206,
+   "steps": 11448,
+   "seconds": 119,
+   "device": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  }
+ ],
+ "exam": {
+  "search": {
+   "all": {
+    "all": {
+     "searches": 16638,
+     "no model": 0.8292,
+     "2.0.0": 0.7983,
+     "2.0.1 released apps": 0.8076,
+     "2.0.1 reading": 0.9082,
+     "2.0.1 released apps change": [
+      0.0081,
+      0.0106
+     ],
+     "2.0.1 reading change": [
+      0.1059,
+      0.1138
+     ]
+    }
+   },
+   "language": {
+    "ar": {
+     "searches": 323,
+     "no model": 0.8462,
+     "2.0.0": 0.7864,
+     "2.0.1 released apps": 0.7975,
+     "2.0.1 reading": 0.9085,
+     "2.0.1 released apps change": [
+      0.0038,
+      0.0192
+     ],
+     "2.0.1 reading change": [
+      0.0956,
+      0.1526
+     ]
+    },
+    "az-AZ": {
+     "searches": 304,
+     "no model": 0.8314,
+     "2.0.0": 0.7889,
+     "2.0.1 released apps": 0.8033,
+     "2.0.1 reading": 0.9062,
+     "2.0.1 released apps change": [
+      0.0063,
+      0.0226
+     ],
+     "2.0.1 reading change": [
+      0.0879,
+      0.1448
+     ]
+    },
+    "bg-BG": {
+     "searches": 333,
+     "no model": 0.8374,
+     "2.0.0": 0.8026,
+     "2.0.1 released apps": 0.8108,
+     "2.0.1 reading": 0.9065,
+     "2.0.1 released apps change": [
+      0.0031,
+      0.0132
+     ],
+     "2.0.1 reading change": [
+      0.0792,
+      0.129
+     ]
+    },
+    "bn-BD": {
+     "searches": 344,
+     "no model": 0.7795,
+     "2.0.0": 0.7801,
+     "2.0.1 released apps": 0.7887,
+     "2.0.1 reading": 0.8632,
+     "2.0.1 released apps change": [
+      0.0005,
+      0.0157
+     ],
+     "2.0.1 reading change": [
+      0.0604,
+      0.1028
+     ]
+    },
+    "bs-BA": {
+     "searches": 346,
+     "no model": 0.8258,
+     "2.0.0": 0.8028,
+     "2.0.1 released apps": 0.806,
+     "2.0.1 reading": 0.9151,
+     "2.0.1 released apps change": [
+      -0.0039,
+      0.0108
+     ],
+     "2.0.1 reading change": [
+      0.0851,
+      0.1405
+     ]
+    },
+    "cs-CZ": {
+     "searches": 324,
+     "no model": 0.8017,
+     "2.0.0": 0.771,
+     "2.0.1 released apps": 0.7698,
+     "2.0.1 reading": 0.9232,
+     "2.0.1 released apps change": [
+      -0.01,
+      0.0077
+     ],
+     "2.0.1 reading change": [
+      0.1141,
+      0.1845
+     ]
+    },
+    "da-DK": {
+     "searches": 355,
+     "no model": 0.838,
+     "2.0.0": 0.7995,
+     "2.0.1 released apps": 0.8057,
+     "2.0.1 reading": 0.9189,
+     "2.0.1 released apps change": [
+      -0.001,
+      0.0148
+     ],
+     "2.0.1 reading change": [
+      0.0911,
+      0.1494
+     ]
+    },
+    "de-DE": {
+     "searches": 301,
+     "no model": 0.8169,
+     "2.0.0": 0.7872,
+     "2.0.1 released apps": 0.792,
+     "2.0.1 reading": 0.9191,
+     "2.0.1 released apps change": [
+      -0.0004,
+      0.0099
+     ],
+     "2.0.1 reading change": [
+      0.1004,
+      0.1699
+     ]
+    },
+    "el-GR": {
+     "searches": 341,
+     "no model": 0.8485,
+     "2.0.0": 0.8082,
+     "2.0.1 released apps": 0.8144,
+     "2.0.1 reading": 0.9045,
+     "2.0.1 released apps change": [
+      0.0018,
+      0.0123
+     ],
+     "2.0.1 reading change": [
+      0.0709,
+      0.1226
+     ]
+    },
+    "en-GB": {
+     "searches": 321,
+     "no model": 0.8361,
+     "2.0.0": 0.7938,
+     "2.0.1 released apps": 0.8005,
+     "2.0.1 reading": 0.9106,
+     "2.0.1 released apps change": [
+      0.0003,
+      0.0135
+     ],
+     "2.0.1 reading change": [
+      0.088,
+      0.1446
+     ]
+    },
+    "en-US": {
+     "searches": 411,
+     "no model": 0.7718,
+     "2.0.0": 0.7396,
+     "2.0.1 released apps": 0.7432,
+     "2.0.1 reading": 0.8761,
+     "2.0.1 released apps change": [
+      -0.0021,
+      0.0097
+     ],
+     "2.0.1 reading change": [
+      0.1079,
+      0.1702
+     ]
+    },
+    "es-ES": {
+     "searches": 433,
+     "no model": 0.8041,
+     "2.0.0": 0.8014,
+     "2.0.1 released apps": 0.8165,
+     "2.0.1 reading": 0.9015,
+     "2.0.1 released apps change": [
+      0.0066,
+      0.025
+     ],
+     "2.0.1 reading change": [
+      0.0762,
+      0.1231
+     ]
+    },
+    "es-MX": {
+     "searches": 298,
+     "no model": 0.8258,
+     "2.0.0": 0.7838,
+     "2.0.1 released apps": 0.7895,
+     "2.0.1 reading": 0.9202,
+     "2.0.1 released apps change": [
+      -0.0009,
+      0.0115
+     ],
+     "2.0.1 reading change": [
+      0.102,
+      0.1685
+     ]
+    },
+    "fa-IR": {
+     "searches": 325,
+     "no model": 0.8468,
+     "2.0.0": 0.7995,
+     "2.0.1 released apps": 0.8106,
+     "2.0.1 reading": 0.9071,
+     "2.0.1 released apps change": [
+      0.0037,
+      0.0193
+     ],
+     "2.0.1 reading change": [
+      0.0843,
+      0.1372
+     ]
+    },
+    "fi-FI": {
+     "searches": 331,
+     "no model": 0.8328,
+     "2.0.0": 0.8021,
+     "2.0.1 released apps": 0.8083,
+     "2.0.1 reading": 0.9079,
+     "2.0.1 released apps change": [
+      0.0013,
+      0.0119
+     ],
+     "2.0.1 reading change": [
+      0.0835,
+      0.1369
+     ]
+    },
+    "fil-PH": {
+     "searches": 318,
+     "no model": 0.8335,
+     "2.0.0": 0.8119,
+     "2.0.1 released apps": 0.8338,
+     "2.0.1 reading": 0.9028,
+     "2.0.1 released apps change": [
+      0.013,
+      0.0316
+     ],
+     "2.0.1 reading change": [
+      0.067,
+      0.118
+     ]
+    },
+    "fr-FR": {
+     "searches": 333,
+     "no model": 0.8282,
+     "2.0.0": 0.7931,
+     "2.0.1 released apps": 0.8006,
+     "2.0.1 reading": 0.9278,
+     "2.0.1 released apps change": [
+      0.0003,
+      0.0156
+     ],
+     "2.0.1 reading change": [
+      0.1062,
+      0.163
+     ]
+    },
+    "he-IL": {
+     "searches": 356,
+     "no model": 0.8419,
+     "2.0.0": 0.8227,
+     "2.0.1 released apps": 0.8263,
+     "2.0.1 reading": 0.8926,
+     "2.0.1 released apps change": [
+      -0.003,
+      0.0102
+     ],
+     "2.0.1 reading change": [
+      0.051,
+      0.0917
+     ]
+    },
+    "hi-IN": {
+     "searches": 345,
+     "no model": 0.8126,
+     "2.0.0": 0.804,
+     "2.0.1 released apps": 0.8148,
+     "2.0.1 reading": 0.8966,
+     "2.0.1 released apps change": [
+      -0.0001,
+      0.0219
+     ],
+     "2.0.1 reading change": [
+      0.066,
+      0.1225
+     ]
+    },
+    "hr-HR": {
+     "searches": 313,
+     "no model": 0.8162,
+     "2.0.0": 0.7762,
+     "2.0.1 released apps": 0.7863,
+     "2.0.1 reading": 0.9159,
+     "2.0.1 released apps change": [
+      0.0024,
+      0.0176
+     ],
+     "2.0.1 reading change": [
+      0.1097,
+      0.1725
+     ]
+    },
+    "hu-HU": {
+     "searches": 344,
+     "no model": 0.8298,
+     "2.0.0": 0.8106,
+     "2.0.1 released apps": 0.8185,
+     "2.0.1 reading": 0.9209,
+     "2.0.1 released apps change": [
+      0.0006,
+      0.0158
+     ],
+     "2.0.1 reading change": [
+      0.0834,
+      0.1403
+     ]
+    },
+    "id-ID": {
+     "searches": 320,
+     "no model": 0.8259,
+     "2.0.0": 0.8031,
+     "2.0.1 released apps": 0.8181,
+     "2.0.1 reading": 0.9094,
+     "2.0.1 released apps change": [
+      0.0066,
+      0.0235
+     ],
+     "2.0.1 reading change": [
+      0.079,
+      0.133
+     ]
+    },
+    "it-IT": {
+     "searches": 300,
+     "no model": 0.819,
+     "2.0.0": 0.7459,
+     "2.0.1 released apps": 0.7608,
+     "2.0.1 reading": 0.9216,
+     "2.0.1 released apps change": [
+      0.0074,
+      0.0244
+     ],
+     "2.0.1 reading change": [
+      0.1432,
+      0.2152
+     ]
+    },
+    "ja-JP": {
+     "searches": 419,
+     "no model": 0.7996,
+     "2.0.0": 0.7977,
+     "2.0.1 released apps": 0.8032,
+     "2.0.1 reading": 0.8787,
+     "2.0.1 released apps change": [
+      -0.0017,
+      0.0117
+     ],
+     "2.0.1 reading change": [
+      0.0567,
+      0.1056
+     ]
+    },
+    "ka-GE": {
+     "searches": 348,
+     "no model": 0.8303,
+     "2.0.0": 0.7967,
+     "2.0.1 released apps": 0.8072,
+     "2.0.1 reading": 0.9009,
+     "2.0.1 released apps change": [
+      0.0045,
+      0.0178
+     ],
+     "2.0.1 reading change": [
+      0.0806,
+      0.1347
+     ]
+    },
+    "kk-KZ": {
+     "searches": 321,
+     "no model": 0.8176,
+     "2.0.0": 0.7635,
+     "2.0.1 released apps": 0.7789,
+     "2.0.1 reading": 0.8945,
+     "2.0.1 released apps change": [
+      0.0082,
+      0.0239
+     ],
+     "2.0.1 reading change": [
+      0.1022,
+      0.1622
+     ]
+    },
+    "ko-KR": {
+     "searches": 360,
+     "no model": 0.8737,
+     "2.0.0": 0.8563,
+     "2.0.1 released apps": 0.8668,
+     "2.0.1 reading": 0.915,
+     "2.0.1 released apps change": [
+      0.0035,
+      0.0198
+     ],
+     "2.0.1 reading change": [
+      0.042,
+      0.0788
+     ]
+    },
+    "lt-LT": {
+     "searches": 367,
+     "no model": 0.8654,
+     "2.0.0": 0.8258,
+     "2.0.1 released apps": 0.8309,
+     "2.0.1 reading": 0.9311,
+     "2.0.1 released apps change": [
+      0.0001,
+      0.0105
+     ],
+     "2.0.1 reading change": [
+      0.0779,
+      0.1335
+     ]
+    },
+    "mn-MN": {
+     "searches": 314,
+     "no model": 0.8314,
+     "2.0.0": 0.8104,
+     "2.0.1 released apps": 0.818,
+     "2.0.1 reading": 0.8864,
+     "2.0.1 released apps change": [
+      0.0018,
+      0.0138
+     ],
+     "2.0.1 reading change": [
+      0.0547,
+      0.0959
+     ]
+    },
+    "ms-MY": {
+     "searches": 300,
+     "no model": 0.8268,
+     "2.0.0": 0.7761,
+     "2.0.1 released apps": 0.7879,
+     "2.0.1 reading": 0.8826,
+     "2.0.1 released apps change": [
+      0.0055,
+      0.0191
+     ],
+     "2.0.1 reading change": [
+      0.08,
+      0.1367
+     ]
+    },
+    "nb-NO": {
+     "searches": 298,
+     "no model": 0.8121,
+     "2.0.0": 0.7727,
+     "2.0.1 released apps": 0.7864,
+     "2.0.1 reading": 0.9192,
+     "2.0.1 released apps change": [
+      0.0033,
+      0.0246
+     ],
+     "2.0.1 reading change": [
+      0.117,
+      0.1833
+     ]
+    },
+    "nl-NL": {
+     "searches": 319,
+     "no model": 0.8653,
+     "2.0.0": 0.8318,
+     "2.0.1 released apps": 0.8406,
+     "2.0.1 reading": 0.9257,
+     "2.0.1 released apps change": [
+      0.001,
+      0.0166
+     ],
+     "2.0.1 reading change": [
+      0.0671,
+      0.1216
+     ]
+    },
+    "pl-PL": {
+     "searches": 320,
+     "no model": 0.8285,
+     "2.0.0": 0.7895,
+     "2.0.1 released apps": 0.798,
+     "2.0.1 reading": 0.9023,
+     "2.0.1 released apps change": [
+      0.0023,
+      0.0168
+     ],
+     "2.0.1 reading change": [
+      0.0794,
+      0.1433
+     ]
+    },
+    "pt-BR": {
+     "searches": 329,
+     "no model": 0.8599,
+     "2.0.0": 0.81,
+     "2.0.1 released apps": 0.8266,
+     "2.0.1 reading": 0.936,
+     "2.0.1 released apps change": [
+      0.0078,
+      0.0264
+     ],
+     "2.0.1 reading change": [
+      0.1002,
+      0.1517
+     ]
+    },
+    "pt-PT": {
+     "searches": 296,
+     "no model": 0.8223,
+     "2.0.0": 0.7832,
+     "2.0.1 released apps": 0.8036,
+     "2.0.1 reading": 0.9082,
+     "2.0.1 released apps change": [
+      0.0125,
+      0.0292
+     ],
+     "2.0.1 reading change": [
+      0.0987,
+      0.1527
+     ]
+    },
+    "ro-RO": {
+     "searches": 318,
+     "no model": 0.8291,
+     "2.0.0": 0.7806,
+     "2.0.1 released apps": 0.7921,
+     "2.0.1 reading": 0.9238,
+     "2.0.1 released apps change": [
+      0.0034,
+      0.0192
+     ],
+     "2.0.1 reading change": [
+      0.1136,
+      0.1747
+     ]
+    },
+    "ru-RU": {
+     "searches": 339,
+     "no model": 0.8638,
+     "2.0.0": 0.8299,
+     "2.0.1 released apps": 0.83,
+     "2.0.1 reading": 0.9204,
+     "2.0.1 released apps change": [
+      -0.0074,
+      0.0072
+     ],
+     "2.0.1 reading change": [
+      0.0659,
+      0.1158
+     ]
+    },
+    "sk-SK": {
+     "searches": 331,
+     "no model": 0.8478,
+     "2.0.0": 0.8195,
+     "2.0.1 released apps": 0.8268,
+     "2.0.1 reading": 0.918,
+     "2.0.1 released apps change": [
+      0.0017,
+      0.0134
+     ],
+     "2.0.1 reading change": [
+      0.0734,
+      0.1295
+     ]
+    },
+    "sl-SI": {
+     "searches": 290,
+     "no model": 0.8267,
+     "2.0.0": 0.8008,
+     "2.0.1 released apps": 0.8069,
+     "2.0.1 reading": 0.9079,
+     "2.0.1 released apps change": [
+      -0.0011,
+      0.0132
+     ],
+     "2.0.1 reading change": [
+      0.0783,
+      0.1405
+     ]
+    },
+    "sr-RS": {
+     "searches": 318,
+     "no model": 0.8317,
+     "2.0.0": 0.7997,
+     "2.0.1 released apps": 0.8103,
+     "2.0.1 reading": 0.9071,
+     "2.0.1 released apps change": [
+      0.0014,
+      0.02
+     ],
+     "2.0.1 reading change": [
+      0.0805,
+      0.1364
+     ]
+    },
+    "sv-SE": {
+     "searches": 311,
+     "no model": 0.8554,
+     "2.0.0": 0.7886,
+     "2.0.1 released apps": 0.8001,
+     "2.0.1 reading": 0.9236,
+     "2.0.1 released apps change": [
+      0.0046,
+      0.0193
+     ],
+     "2.0.1 reading change": [
+      0.1076,
+      0.1668
+     ]
+    },
+    "ta-IN": {
+     "searches": 344,
+     "no model": 0.8018,
+     "2.0.0": 0.7931,
+     "2.0.1 released apps": 0.8092,
+     "2.0.1 reading": 0.8952,
+     "2.0.1 released apps change": [
+      0.0071,
+      0.027
+     ],
+     "2.0.1 reading change": [
+      0.0773,
+      0.1306
+     ]
+    },
+    "th-TH": {
+     "searches": 341,
+     "no model": 0.7999,
+     "2.0.0": 0.7809,
+     "2.0.1 released apps": 0.7903,
+     "2.0.1 reading": 0.9078,
+     "2.0.1 released apps change": [
+      0.0042,
+      0.015
+     ],
+     "2.0.1 reading change": [
+      0.1004,
+      0.1571
+     ]
+    },
+    "tr-TR": {
+     "searches": 324,
+     "no model": 0.8465,
+     "2.0.0": 0.7999,
+     "2.0.1 released apps": 0.8103,
+     "2.0.1 reading": 0.9237,
+     "2.0.1 released apps change": [
+      0.0021,
+      0.0191
+     ],
+     "2.0.1 reading change": [
+      0.0913,
+      0.1544
+     ]
+    },
+    "uk-UA": {
+     "searches": 345,
+     "no model": 0.8334,
+     "2.0.0": 0.8053,
+     "2.0.1 released apps": 0.8101,
+     "2.0.1 reading": 0.9148,
+     "2.0.1 released apps change": [
+      -0.0011,
+      0.0103
+     ],
+     "2.0.1 reading change": [
+      0.0839,
+      0.1363
+     ]
+    },
+    "ur-PK": {
+     "searches": 337,
+     "no model": 0.7921,
+     "2.0.0": 0.7678,
+     "2.0.1 released apps": 0.7835,
+     "2.0.1 reading": 0.8988,
+     "2.0.1 released apps change": [
+      0.007,
+      0.0239
+     ],
+     "2.0.1 reading change": [
+      0.0999,
+      0.1629
+     ]
+    },
+    "uz-UZ": {
+     "searches": 330,
+     "no model": 0.8413,
+     "2.0.0": 0.8312,
+     "2.0.1 released apps": 0.8382,
+     "2.0.1 reading": 0.9165,
+     "2.0.1 released apps change": [
+      0.0004,
+      0.0148
+     ],
+     "2.0.1 reading change": [
+      0.0612,
+      0.1106
+     ]
+    },
+    "vi-VN": {
+     "searches": 321,
+     "no model": 0.8326,
+     "2.0.0": 0.7813,
+     "2.0.1 released apps": 0.8104,
+     "2.0.1 reading": 0.9112,
+     "2.0.1 released apps change": [
+      0.0158,
+      0.0444
+     ],
+     "2.0.1 reading change": [
+      0.0994,
+      0.1576
+     ]
+    },
+    "zh-CN": {
+     "searches": 340,
+     "no model": 0.8317,
+     "2.0.0": 0.8365,
+     "2.0.1 released apps": 0.8357,
+     "2.0.1 reading": 0.8899,
+     "2.0.1 released apps change": [
+      -0.0035,
+      0.0019
+     ],
+     "2.0.1 reading change": [
+      0.0331,
+      0.0769
+     ]
+    },
+    "zh-TW": {
+     "searches": 339,
+     "no model": 0.8661,
+     "2.0.0": 0.8542,
+     "2.0.1 released apps": 0.8537,
+     "2.0.1 reading": 0.9131,
+     "2.0.1 released apps change": [
+      -0.0048,
+      0.0041
+     ],
+     "2.0.1 reading change": [
+      0.0391,
+      0.0852
+     ]
+    }
+   },
+   "screen": {
+    "BOOKMARKS": {
+     "searches": 2173,
+     "no model": 0.9064,
+     "2.0.0": 0.9227,
+     "2.0.1 released apps": 0.9269,
+     "2.0.1 reading": 0.9613,
+     "2.0.1 released apps change": [
+      0.0018,
+      0.0072
+     ],
+     "2.0.1 reading change": [
+      0.0319,
+      0.0456
+     ]
+    },
+    "DOWNLOADS": {
+     "searches": 1322,
+     "no model": 0.9343,
+     "2.0.0": 0.9559,
+     "2.0.1 released apps": 0.9599,
+     "2.0.1 reading": 0.9758,
+     "2.0.1 released apps change": [
+      0.0015,
+      0.0072
+     ],
+     "2.0.1 reading change": [
+      0.0142,
+      0.0254
+     ]
+    },
+    "FILES": {
+     "searches": 2805,
+     "no model": 0.927,
+     "2.0.0": 0.9579,
+     "2.0.1 released apps": 0.9606,
+     "2.0.1 reading": 0.9763,
+     "2.0.1 released apps change": [
+      0.001,
+      0.0047
+     ],
+     "2.0.1 reading change": [
+      0.0144,
+      0.0233
+     ]
+    },
+    "HISTORY": {
+     "searches": 2173,
+     "no model": 0.9117,
+     "2.0.0": 0.9326,
+     "2.0.1 released apps": 0.9364,
+     "2.0.1 reading": 0.962,
+     "2.0.1 released apps change": [
+      0.0014,
+      0.0063
+     ],
+     "2.0.1 reading change": [
+      0.0237,
+      0.0356
+     ]
+    },
+    "QUICK_SEARCH": {
+     "searches": 3665,
+     "no model": 0.8917,
+     "2.0.0": 0.6639,
+     "2.0.1 released apps": 0.6653,
+     "2.0.1 reading": 0.8846,
+     "2.0.1 released apps change": [
+      -0.0001,
+      0.0028
+     ],
+     "2.0.1 reading change": [
+      0.2107,
+      0.233
+     ]
+    },
+    "SETTINGS": {
+     "searches": 4500,
+     "no model": 0.6094,
+     "2.0.0": 0.637,
+     "2.0.1 released apps": 0.6638,
+     "2.0.1 reading": 0.8133,
+     "2.0.1 released apps change": [
+      0.0234,
+      0.0298
+     ],
+     "2.0.1 reading change": [
+      0.1676,
+      0.186
+     ]
+    }
+   },
+   "kind": {
+    "app": {
+     "searches": 1411,
+     "no model": 0.9365,
+     "2.0.0": 0.786,
+     "2.0.1 released apps": 0.7899,
+     "2.0.1 reading": 0.8714,
+     "2.0.1 released apps change": [
+      0.0004,
+      0.0076
+     ],
+     "2.0.1 reading change": [
+      0.0768,
+      0.0945
+     ]
+    },
+    "app_synonym": {
+     "searches": 55,
+     "no model": 0.6881,
+     "2.0.0": 0.4668,
+     "2.0.1 released apps": 0.4617,
+     "2.0.1 reading": 0.6187,
+     "2.0.1 released apps change": [
+      -0.0141,
+      0.0017
+     ],
+     "2.0.1 reading change": [
+      0.0733,
+      0.2454
+     ]
+    },
+    "file": {
+     "searches": 4127,
+     "no model": 0.9294,
+     "2.0.0": 0.9572,
+     "2.0.1 released apps": 0.9604,
+     "2.0.1 reading": 0.9761,
+     "2.0.1 released apps change": [
+      0.0015,
+      0.0048
+     ],
+     "2.0.1 reading change": [
+      0.0153,
+      0.0225
+     ]
+    },
+    "keyword": {
+     "searches": 2455,
+     "no model": 0.421,
+     "2.0.0": 0.46,
+     "2.0.1 released apps": 0.4816,
+     "2.0.1 reading": 0.7379,
+     "2.0.1 released apps change": [
+      0.0181,
+      0.0256
+     ],
+     "2.0.1 reading change": [
+      0.2644,
+      0.2912
+     ]
+    },
+    "page": {
+     "searches": 3926,
+     "no model": 0.921,
+     "2.0.0": 0.9366,
+     "2.0.1 released apps": 0.9411,
+     "2.0.1 reading": 0.9726,
+     "2.0.1 released apps change": [
+      0.003,
+      0.0064
+     ],
+     "2.0.1 reading change": [
+      0.0315,
+      0.0406
+     ]
+    },
+    "product": {
+     "searches": 420,
+     "no model": 0.7975,
+     "2.0.0": 0.8436,
+     "2.0.1 released apps": 0.8428,
+     "2.0.1 reading": 0.8597,
+     "2.0.1 released apps change": [
+      -0.0073,
+      0.0074
+     ],
+     "2.0.1 reading change": [
+      0.0027,
+      0.0325
+     ]
+    },
+    "program": {
+     "searches": 428,
+     "no model": 0.9171,
+     "2.0.0": 0.98,
+     "2.0.1 released apps": 0.98,
+     "2.0.1 reading": 0.9798,
+     "2.0.1 released apps change": [
+      0.0,
+      0.0
+     ],
+     "2.0.1 reading change": [
+      -0.0098,
+      0.0112
+     ]
+    },
+    "shopping": {
+     "searches": 83,
+     "no model": 0.644,
+     "2.0.0": 0.3376,
+     "2.0.1 released apps": 0.3376,
+     "2.0.1 reading": 0.8475,
+     "2.0.1 released apps change": [
+      0.0,
+      0.0
+     ],
+     "2.0.1 reading change": [
+      0.4057,
+      0.6067
+     ]
+    },
+    "title": {
+     "searches": 2045,
+     "no model": 0.8355,
+     "2.0.0": 0.8494,
+     "2.0.1 released apps": 0.8825,
+     "2.0.1 reading": 0.9038,
+     "2.0.1 released apps change": [
+      0.0284,
+      0.0384
+     ],
+     "2.0.1 reading change": [
+      0.0482,
+      0.0618
+     ]
+    },
+    "web": {
+     "searches": 1688,
+     "no model": 0.8667,
+     "2.0.0": 0.5042,
+     "2.0.1 released apps": 0.5041,
+     "2.0.1 reading": 0.882,
+     "2.0.1 released apps change": [
+      -0.001,
+      0.0007
+     ],
+     "2.0.1 reading change": [
+      0.3602,
+      0.3949
+     ]
+    }
+   },
+   "intent": 0.7468
+  },
+  "own settings": {
+   "all": {
+    "all": {
+     "searches": 8880,
+     "no model": 0.5682,
+     "2.0.0": 0.6398,
+     "2.0.1 released apps": 0.6503,
+     "2.0.1 reading": 0.6908,
+     "2.0.1 released apps change": [
+      0.009,
+      0.0122
+     ],
+     "2.0.1 reading change": [
+      0.0452,
+      0.0567
+     ]
+    }
+   },
+   "language": {
+    "ar": {
+     "searches": 180,
+     "no model": 0.5022,
+     "2.0.0": 0.5535,
+     "2.0.1 released apps": 0.5577,
+     "2.0.1 reading": 0.5699,
+     "2.0.1 released apps change": [
+      -0.0012,
+      0.0113
+     ],
+     "2.0.1 reading change": [
+      -0.019,
+      0.055
+     ]
+    },
+    "az-AZ": {
+     "searches": 180,
+     "no model": 0.5787,
+     "2.0.0": 0.6071,
+     "2.0.1 released apps": 0.6202,
+     "2.0.1 reading": 0.6294,
+     "2.0.1 released apps change": [
+      0.0029,
+      0.0259
+     ],
+     "2.0.1 reading change": [
+      -0.0158,
+      0.0616
+     ]
+    },
+    "bg-BG": {
+     "searches": 180,
+     "no model": 0.4867,
+     "2.0.0": 0.5786,
+     "2.0.1 released apps": 0.5961,
+     "2.0.1 reading": 0.675,
+     "2.0.1 released apps change": [
+      0.0054,
+      0.0305
+     ],
+     "2.0.1 reading change": [
+      0.0554,
+      0.1396
+     ]
+    },
+    "bn-BD": {
+     "searches": 180,
+     "no model": 0.5123,
+     "2.0.0": 0.5808,
+     "2.0.1 released apps": 0.5847,
+     "2.0.1 reading": 0.6348,
+     "2.0.1 released apps change": [
+      -0.0005,
+      0.009
+     ],
+     "2.0.1 reading change": [
+      0.0253,
+      0.0872
+     ]
+    },
+    "bs-BA": {
+     "searches": 180,
+     "no model": 0.5804,
+     "2.0.0": 0.6334,
+     "2.0.1 released apps": 0.6436,
+     "2.0.1 reading": 0.6837,
+     "2.0.1 released apps change": [
+      0.0005,
+      0.0232
+     ],
+     "2.0.1 reading change": [
+      0.0082,
+      0.0916
+     ]
+    },
+    "cs-CZ": {
+     "searches": 180,
+     "no model": 0.5792,
+     "2.0.0": 0.6663,
+     "2.0.1 released apps": 0.6662,
+     "2.0.1 reading": 0.7119,
+     "2.0.1 released apps change": [
+      -0.0074,
+      0.008
+     ],
+     "2.0.1 reading change": [
+      0.0062,
+      0.0827
+     ]
+    },
+    "da-DK": {
+     "searches": 180,
+     "no model": 0.5681,
+     "2.0.0": 0.6635,
+     "2.0.1 released apps": 0.6764,
+     "2.0.1 reading": 0.749,
+     "2.0.1 released apps change": [
+      0.0051,
+      0.0231
+     ],
+     "2.0.1 reading change": [
+      0.0427,
+      0.1266
+     ]
+    },
+    "de-DE": {
+     "searches": 180,
+     "no model": 0.6267,
+     "2.0.0": 0.7065,
+     "2.0.1 released apps": 0.7168,
+     "2.0.1 reading": 0.7745,
+     "2.0.1 released apps change": [
+      0.0023,
+      0.0198
+     ],
+     "2.0.1 reading change": [
+      0.0286,
+      0.1101
+     ]
+    },
+    "el-GR": {
+     "searches": 180,
+     "no model": 0.5486,
+     "2.0.0": 0.626,
+     "2.0.1 released apps": 0.6322,
+     "2.0.1 reading": 0.687,
+     "2.0.1 released apps change": [
+      0.0,
+      0.0137
+     ],
+     "2.0.1 reading change": [
+      0.0313,
+      0.0922
+     ]
+    },
+    "en-GB": {
+     "searches": 120,
+     "no model": 0.9037,
+     "2.0.0": 0.9475,
+     "2.0.1 released apps": 0.9677,
+     "2.0.1 reading": 0.9509,
+     "2.0.1 released apps change": [
+      0.0059,
+      0.0369
+     ],
+     "2.0.1 reading change": [
+      -0.0205,
+      0.0324
+     ]
+    },
+    "en-US": {
+     "searches": 120,
+     "no model": 0.894,
+     "2.0.0": 0.9209,
+     "2.0.1 released apps": 0.9757,
+     "2.0.1 reading": 0.9614,
+     "2.0.1 released apps change": [
+      0.0279,
+      0.0868
+     ],
+     "2.0.1 reading change": [
+      0.0143,
+      0.0718
+     ]
+    },
+    "es-ES": {
+     "searches": 180,
+     "no model": 0.5046,
+     "2.0.0": 0.6308,
+     "2.0.1 released apps": 0.6401,
+     "2.0.1 reading": 0.7437,
+     "2.0.1 released apps change": [
+      -0.0031,
+      0.0253
+     ],
+     "2.0.1 reading change": [
+      0.0617,
+      0.1663
+     ]
+    },
+    "es-MX": {
+     "searches": 180,
+     "no model": 0.5263,
+     "2.0.0": 0.6753,
+     "2.0.1 released apps": 0.6881,
+     "2.0.1 reading": 0.7893,
+     "2.0.1 released apps change": [
+      0.0021,
+      0.0267
+     ],
+     "2.0.1 reading change": [
+      0.0707,
+      0.1642
+     ]
+    },
+    "fa-IR": {
+     "searches": 180,
+     "no model": 0.4709,
+     "2.0.0": 0.5484,
+     "2.0.1 released apps": 0.5631,
+     "2.0.1 reading": 0.6292,
+     "2.0.1 released apps change": [
+      0.0067,
+      0.0248
+     ],
+     "2.0.1 reading change": [
+      0.0484,
+      0.1193
+     ]
+    },
+    "fi-FI": {
+     "searches": 180,
+     "no model": 0.5885,
+     "2.0.0": 0.6334,
+     "2.0.1 released apps": 0.6427,
+     "2.0.1 reading": 0.6864,
+     "2.0.1 released apps change": [
+      0.0028,
+      0.0177
+     ],
+     "2.0.1 reading change": [
+      0.0087,
+      0.0948
+     ]
+    },
+    "fil-PH": {
+     "searches": 180,
+     "no model": 0.5746,
+     "2.0.0": 0.7232,
+     "2.0.1 released apps": 0.7537,
+     "2.0.1 reading": 0.8086,
+     "2.0.1 released apps change": [
+      0.0153,
+      0.0475
+     ],
+     "2.0.1 reading change": [
+      0.04,
+      0.1283
+     ]
+    },
+    "fr-FR": {
+     "searches": 180,
+     "no model": 0.5695,
+     "2.0.0": 0.6972,
+     "2.0.1 released apps": 0.7248,
+     "2.0.1 reading": 0.7581,
+     "2.0.1 released apps change": [
+      0.0089,
+      0.05
+     ],
+     "2.0.1 reading change": [
+      0.0171,
+      0.1015
+     ]
+    },
+    "he-IL": {
+     "searches": 180,
+     "no model": 0.6599,
+     "2.0.0": 0.6704,
+     "2.0.1 released apps": 0.6811,
+     "2.0.1 reading": 0.6713,
+     "2.0.1 released apps change": [
+      0.0034,
+      0.0203
+     ],
+     "2.0.1 reading change": [
+      -0.019,
+      0.0195
+     ]
+    },
+    "hi-IN": {
+     "searches": 180,
+     "no model": 0.4974,
+     "2.0.0": 0.5636,
+     "2.0.1 released apps": 0.5798,
+     "2.0.1 reading": 0.5812,
+     "2.0.1 released apps change": [
+      0.0045,
+      0.0291
+     ],
+     "2.0.1 reading change": [
+      -0.013,
+      0.0482
+     ]
+    },
+    "hr-HR": {
+     "searches": 180,
+     "no model": 0.5893,
+     "2.0.0": 0.6315,
+     "2.0.1 released apps": 0.6483,
+     "2.0.1 reading": 0.6998,
+     "2.0.1 released apps change": [
+      0.0041,
+      0.0319
+     ],
+     "2.0.1 reading change": [
+      0.0315,
+      0.1048
+     ]
+    },
+    "hu-HU": {
+     "searches": 180,
+     "no model": 0.5493,
+     "2.0.0": 0.6393,
+     "2.0.1 released apps": 0.6432,
+     "2.0.1 reading": 0.6887,
+     "2.0.1 released apps change": [
+      -0.0033,
+      0.0121
+     ],
+     "2.0.1 reading change": [
+      0.0178,
+      0.0867
+     ]
+    },
+    "id-ID": {
+     "searches": 180,
+     "no model": 0.762,
+     "2.0.0": 0.7886,
+     "2.0.1 released apps": 0.8006,
+     "2.0.1 reading": 0.7768,
+     "2.0.1 released apps change": [
+      0.0024,
+      0.0227
+     ],
+     "2.0.1 reading change": [
+      -0.0438,
+      0.0194
+     ]
+    },
+    "it-IT": {
+     "searches": 180,
+     "no model": 0.6033,
+     "2.0.0": 0.7007,
+     "2.0.1 released apps": 0.7169,
+     "2.0.1 reading": 0.781,
+     "2.0.1 released apps change": [
+      0.0064,
+      0.0292
+     ],
+     "2.0.1 reading change": [
+      0.0316,
+      0.1356
+     ]
+    },
+    "ja-JP": {
+     "searches": 180,
+     "no model": 0.5133,
+     "2.0.0": 0.5994,
+     "2.0.1 released apps": 0.6032,
+     "2.0.1 reading": 0.609,
+     "2.0.1 released apps change": [
+      0.0,
+      0.0111
+     ],
+     "2.0.1 reading change": [
+      -0.0132,
+      0.0365
+     ]
+    },
+    "ka-GE": {
+     "searches": 180,
+     "no model": 0.5163,
+     "2.0.0": 0.5505,
+     "2.0.1 released apps": 0.5583,
+     "2.0.1 reading": 0.5935,
+     "2.0.1 released apps change": [
+      -0.0001,
+      0.0182
+     ],
+     "2.0.1 reading change": [
+      0.0057,
+      0.0756
+     ]
+    },
+    "kk-KZ": {
+     "searches": 180,
+     "no model": 0.5215,
+     "2.0.0": 0.5628,
+     "2.0.1 released apps": 0.5704,
+     "2.0.1 reading": 0.6091,
+     "2.0.1 released apps change": [
+      -0.0018,
+      0.0164
+     ],
+     "2.0.1 reading change": [
+      0.0146,
+      0.0784
+     ]
+    },
+    "ko-KR": {
+     "searches": 180,
+     "no model": 0.5535,
+     "2.0.0": 0.606,
+     "2.0.1 released apps": 0.609,
+     "2.0.1 reading": 0.6171,
+     "2.0.1 released apps change": [
+      -0.0027,
+      0.0087
+     ],
+     "2.0.1 reading change": [
+      -0.0143,
+      0.0407
+     ]
+    },
+    "lt-LT": {
+     "searches": 180,
+     "no model": 0.6199,
+     "2.0.0": 0.664,
+     "2.0.1 released apps": 0.6719,
+     "2.0.1 reading": 0.691,
+     "2.0.1 released apps change": [
+      -0.0001,
+      0.0183
+     ],
+     "2.0.1 reading change": [
+      -0.0116,
+      0.063
+     ]
+    },
+    "mn-MN": {
+     "searches": 180,
+     "no model": 0.5369,
+     "2.0.0": 0.5605,
+     "2.0.1 released apps": 0.5679,
+     "2.0.1 reading": 0.5867,
+     "2.0.1 released apps change": [
+      -0.0,
+      0.0156
+     ],
+     "2.0.1 reading change": [
+      -0.0076,
+      0.0533
+     ]
+    },
+    "ms-MY": {
+     "searches": 180,
+     "no model": 0.6392,
+     "2.0.0": 0.717,
+     "2.0.1 released apps": 0.7217,
+     "2.0.1 reading": 0.7168,
+     "2.0.1 released apps change": [
+      -0.0024,
+      0.0123
+     ],
+     "2.0.1 reading change": [
+      -0.036,
+      0.0343
+     ]
+    },
+    "nb-NO": {
+     "searches": 180,
+     "no model": 0.6222,
+     "2.0.0": 0.6795,
+     "2.0.1 released apps": 0.688,
+     "2.0.1 reading": 0.7452,
+     "2.0.1 released apps change": [
+      0.0012,
+      0.0167
+     ],
+     "2.0.1 reading change": [
+      0.0198,
+      0.1073
+     ]
+    },
+    "nl-NL": {
+     "searches": 180,
+     "no model": 0.6282,
+     "2.0.0": 0.7039,
+     "2.0.1 released apps": 0.716,
+     "2.0.1 reading": 0.7918,
+     "2.0.1 released apps change": [
+      0.0032,
+      0.0236
+     ],
+     "2.0.1 reading change": [
+      0.0435,
+      0.1372
+     ]
+    },
+    "pl-PL": {
+     "searches": 180,
+     "no model": 0.599,
+     "2.0.0": 0.6577,
+     "2.0.1 released apps": 0.6584,
+     "2.0.1 reading": 0.6903,
+     "2.0.1 released apps change": [
+      -0.0068,
+      0.008
+     ],
+     "2.0.1 reading change": [
+      -0.0076,
+      0.0765
+     ]
+    },
+    "pt-BR": {
+     "searches": 180,
+     "no model": 0.5699,
+     "2.0.0": 0.6789,
+     "2.0.1 released apps": 0.6971,
+     "2.0.1 reading": 0.7977,
+     "2.0.1 released apps change": [
+      0.0092,
+      0.0292
+     ],
+     "2.0.1 reading change": [
+      0.0762,
+      0.1629
+     ]
+    },
+    "pt-PT": {
+     "searches": 180,
+     "no model": 0.5003,
+     "2.0.0": 0.6513,
+     "2.0.1 released apps": 0.6661,
+     "2.0.1 reading": 0.7747,
+     "2.0.1 released apps change": [
+      0.0052,
+      0.0265
+     ],
+     "2.0.1 reading change": [
+      0.0712,
+      0.1717
+     ]
+    },
+    "ro-RO": {
+     "searches": 180,
+     "no model": 0.6007,
+     "2.0.0": 0.7043,
+     "2.0.1 released apps": 0.7131,
+     "2.0.1 reading": 0.7674,
+     "2.0.1 released apps change": [
+      0.0,
+      0.0196
+     ],
+     "2.0.1 reading change": [
+      0.0161,
+      0.1108
+     ]
+    },
+    "ru-RU": {
+     "searches": 180,
+     "no model": 0.5352,
+     "2.0.0": 0.5876,
+     "2.0.1 released apps": 0.591,
+     "2.0.1 reading": 0.6429,
+     "2.0.1 released apps change": [
+      -0.003,
+      0.0116
+     ],
+     "2.0.1 reading change": [
+      0.0225,
+      0.0873
+     ]
+    },
+    "sk-SK": {
+     "searches": 180,
+     "no model": 0.5589,
+     "2.0.0": 0.618,
+     "2.0.1 released apps": 0.6291,
+     "2.0.1 reading": 0.7243,
+     "2.0.1 released apps change": [
+      0.0004,
+      0.0245
+     ],
+     "2.0.1 reading change": [
+      0.0644,
+      0.1559
+     ]
+    },
+    "sl-SI": {
+     "searches": 180,
+     "no model": 0.5559,
+     "2.0.0": 0.5981,
+     "2.0.1 released apps": 0.6087,
+     "2.0.1 reading": 0.6676,
+     "2.0.1 released apps change": [
+      0.0017,
+      0.0243
+     ],
+     "2.0.1 reading change": [
+      0.0298,
+      0.1154
+     ]
+    },
+    "sr-RS": {
+     "searches": 180,
+     "no model": 0.5123,
+     "2.0.0": 0.5722,
+     "2.0.1 released apps": 0.5751,
+     "2.0.1 reading": 0.6548,
+     "2.0.1 released apps change": [
+      -0.0024,
+      0.0088
+     ],
+     "2.0.1 reading change": [
+      0.0484,
+      0.1255
+     ]
+    },
+    "sv-SE": {
+     "searches": 180,
+     "no model": 0.583,
+     "2.0.0": 0.6273,
+     "2.0.1 released apps": 0.6381,
+     "2.0.1 reading": 0.7324,
+     "2.0.1 released apps change": [
+      0.0026,
+      0.0212
+     ],
+     "2.0.1 reading change": [
+      0.0581,
+      0.1547
+     ]
+    },
+    "ta-IN": {
+     "searches": 180,
+     "no model": 0.5713,
+     "2.0.0": 0.5757,
+     "2.0.1 released apps": 0.5918,
+     "2.0.1 reading": 0.5992,
+     "2.0.1 released apps change": [
+      0.0034,
+      0.0297
+     ],
+     "2.0.1 reading change": [
+      -0.0126,
+      0.0584
+     ]
+    },
+    "th-TH": {
+     "searches": 180,
+     "no model": 0.4969,
+     "2.0.0": 0.6012,
+     "2.0.1 released apps": 0.6047,
+     "2.0.1 reading": 0.6022,
+     "2.0.1 released apps change": [
+      0.0,
+      0.0081
+     ],
+     "2.0.1 reading change": [
+      -0.0221,
+      0.0269
+     ]
+    },
+    "tr-TR": {
+     "searches": 180,
+     "no model": 0.5922,
+     "2.0.0": 0.667,
+     "2.0.1 released apps": 0.6709,
+     "2.0.1 reading": 0.6602,
+     "2.0.1 released apps change": [
+      -0.0029,
+      0.0105
+     ],
+     "2.0.1 reading change": [
+      -0.0469,
+      0.0278
+     ]
+    },
+    "uk-UA": {
+     "searches": 180,
+     "no model": 0.5658,
+     "2.0.0": 0.6211,
+     "2.0.1 released apps": 0.6207,
+     "2.0.1 reading": 0.6551,
+     "2.0.1 released apps change": [
+      -0.0044,
+      0.0036
+     ],
+     "2.0.1 reading change": [
+      0.005,
+      0.065
+     ]
+    },
+    "ur-PK": {
+     "searches": 180,
+     "no model": 0.4175,
+     "2.0.0": 0.5244,
+     "2.0.1 released apps": 0.5364,
+     "2.0.1 reading": 0.5905,
+     "2.0.1 released apps change": [
+      -0.0013,
+      0.0257
+     ],
+     "2.0.1 reading change": [
+      0.0316,
+      0.1043
+     ]
+    },
+    "uz-UZ": {
+     "searches": 180,
+     "no model": 0.6301,
+     "2.0.0": 0.6831,
+     "2.0.1 released apps": 0.6943,
+     "2.0.1 reading": 0.6963,
+     "2.0.1 released apps change": [
+      0.0029,
+      0.0217
+     ],
+     "2.0.1 reading change": [
+      -0.0223,
+      0.0478
+     ]
+    },
+    "vi-VN": {
+     "searches": 180,
+     "no model": 0.4881,
+     "2.0.0": 0.5859,
+     "2.0.1 released apps": 0.5994,
+     "2.0.1 reading": 0.6255,
+     "2.0.1 released apps change": [
+      0.0012,
+      0.0274
+     ],
+     "2.0.1 reading change": [
+      0.0024,
+      0.0837
+     ]
+    },
+    "zh-CN": {
+     "searches": 180,
+     "no model": 0.5712,
+     "2.0.0": 0.6264,
+     "2.0.1 released apps": 0.6279,
+     "2.0.1 reading": 0.6361,
+     "2.0.1 released apps change": [
+      0.0,
+      0.0038
+     ],
+     "2.0.1 reading change": [
+      -0.0113,
+      0.0363
+     ]
+    },
+    "zh-TW": {
+     "searches": 180,
+     "no model": 0.4548,
+     "2.0.0": 0.5779,
+     "2.0.1 released apps": 0.5795,
+     "2.0.1 reading": 0.5975,
+     "2.0.1 released apps change": [
+      0.0,
+      0.0045
+     ],
+     "2.0.1 reading change": [
+      -0.0004,
+      0.0408
+     ]
+    }
+   },
+   "screen": {
+    "SETTINGS": {
+     "searches": 8880,
+     "no model": 0.5682,
+     "2.0.0": 0.6398,
+     "2.0.1 released apps": 0.6503,
+     "2.0.1 reading": 0.6908,
+     "2.0.1 released apps change": [
+      0.009,
+      0.0122
+     ],
+     "2.0.1 reading change": [
+      0.0452,
+      0.0567
+     ]
+    }
+   },
+   "kind": {
+    "english": {
+     "searches": 3000,
+     "no model": 0.2939,
+     "2.0.0": 0.3218,
+     "2.0.1 released apps": 0.3275,
+     "2.0.1 reading": 0.3331,
+     "2.0.1 released apps change": [
+      0.0042,
+      0.0073
+     ],
+     "2.0.1 reading change": [
+      0.0029,
+      0.0198
+     ]
+    },
+    "other words": {
+     "searches": 2880,
+     "no model": 0.503,
+     "2.0.0": 0.66,
+     "2.0.1 released apps": 0.6633,
+     "2.0.1 reading": 0.7724,
+     "2.0.1 released apps change": [
+      0.0013,
+      0.0053
+     ],
+     "2.0.1 reading change": [
+      0.1003,
+      0.1257
+     ]
+    },
+    "typed": {
+     "searches": 3000,
+     "no model": 0.9051,
+     "2.0.0": 0.9386,
+     "2.0.1 released apps": 0.9606,
+     "2.0.1 reading": 0.9701,
+     "2.0.1 released apps change": [
+      0.0185,
+      0.026
+     ],
+     "2.0.1 reading change": [
+      0.0268,
+      0.0381
+     ]
+    }
+   },
+   "intent": 0.6383
+  },
+  "failures": [],
+  "passed": true
+ },
+ "data_sources": [
+  "Wikipedia Clickstream 2026-11, Wikimedia Foundation, CC0 1.0",
+  "MIRACL, Zhang et al., Apache License 2.0",
+  "Shopping Queries Dataset (ESCI), Amazon.com, Inc., Apache License 2.0",
+  "Aya Dataset, Cohere Labs community, Apache License 2.0",
+  "OpenAssistant Conversations 2, LAION and contributors, Apache License 2.0",
+  "WildChat-1M, Allen Institute for AI, ODC-BY 1.0",
+  "AmazonQAC, Amazon.com, Inc., CDLA-Permissive-2.0",
+  "bge-reranker-v2-m3, BAAI, Apache License 2.0",
+  "MADLAD-400 3B MT, Google, Apache License 2.0",
+  "Wikidata, Wikimedia Foundation, CC0 1.0",
+  "Wikimedia Commons file names and structured captions, CC0 1.0",
+  "Zenodo record metadata, CERN, CC0 1.0",
+  "Wikipedia page views 2026-11, Wikimedia Foundation, CC0 1.0",
+  "Android Open Source Project, Settings translations, Apache License 2.0"
+ ],
+ "data_credits": "NOTICE.txt"
+}

@@ -1,0 +1,19 @@
+Quick Search - Smart Suggestions 2.0.1
+Copyright (c) 2026 Nexech. All rights reserved.
+
+Trained by Nexech with synthetic data and with data adapted from these sources. The sources were selected, converted
+and partly changed; no endorsement by their authors is implied.
+- Wikipedia Clickstream 2026-11, Wikimedia Foundation, CC0 1.0
+- MIRACL, Zhang et al., Apache License 2.0
+- Shopping Queries Dataset (ESCI), Amazon.com, Inc., Apache License 2.0
+- Aya Dataset, Cohere Labs community, Apache License 2.0
+- OpenAssistant Conversations 2, LAION and contributors, Apache License 2.0
+- WildChat-1M, Allen Institute for AI, ODC-BY 1.0
+- AmazonQAC, Amazon.com, Inc., CDLA-Permissive-2.0
+- bge-reranker-v2-m3, BAAI, Apache License 2.0
+- MADLAD-400 3B MT, Google, Apache License 2.0
+- Wikidata, Wikimedia Foundation, CC0 1.0
+- Wikimedia Commons file names and structured captions, CC0 1.0
+- Zenodo record metadata, CERN, CC0 1.0
+- Wikipedia page views 2026-11, Wikimedia Foundation, CC0 1.0
+- Android Open Source Project, Settings translations, Apache License 2.0

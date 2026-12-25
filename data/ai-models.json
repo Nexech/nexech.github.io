@@ -70,21 +70,21 @@
     {
       "id": "search_ai_suggestion",
       "title": "Quick Search - Smart Suggestions",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "contract": 2,
       "minAppVersionCode": 0,
       "versionFamilies": [
         2,
         13
       ],
-      "fileName": "search_ai_suggestion_v2.0.0.tflite",
-      "sha256": "cd7e37d021859ca01c51f1f798401d9e82b90fef166a7b35052d8f193c2170b1",
-      "bytes": 49032,
+      "fileName": "search_ai_suggestion_v2.0.1.tflite",
+      "sha256": "5e4edcaf137d45acbc55f9c2e7bd92db9fe5bdfced7ed51f7171dfa3cf2d3d7c",
+      "bytes": 148744,
       "parts": [
         {
-          "path": "assets/ai-models/search_ai_suggestion/2.0.0/search_ai_suggestion_v2.0.0.tflite.part01",
-          "sha256": "cd7e37d021859ca01c51f1f798401d9e82b90fef166a7b35052d8f193c2170b1",
-          "bytes": 49032
+          "path": "assets/ai-models/search_ai_suggestion/2.0.1/search_ai_suggestion_v2.0.1.tflite.part01",
+          "sha256": "5e4edcaf137d45acbc55f9c2e7bd92db9fe5bdfced7ed51f7171dfa3cf2d3d7c",
+          "bytes": 148744
         }
       ],
       "order": 60,
@@ -92,9 +92,40 @@
       "extras": [
         {
           "fileName": "metadata.json",
-          "path": "assets/ai-models/search_ai_suggestion/2.0.0/metadata.json",
-          "sha256": "23b80e596990df713269616a73f1b5c50a31505070bbdae1f6d243a8953c8e5f",
-          "bytes": 6039
+          "path": "assets/ai-models/search_ai_suggestion/2.0.1/metadata.json",
+          "sha256": "b455d8dd776867a69246d338ce8c5e8f9d43140a4922e12f15baf1151e8cf610",
+          "bytes": 40397
+        }
+      ]
+    },
+    {
+      "id": "search_ai_suggestion",
+      "title": "Quick Search - Smart Suggestions",
+      "version": "2.0.1",
+      "contract": 3,
+      "minAppVersionCode": 0,
+      "versionFamilies": [
+        2,
+        13
+      ],
+      "fileName": "search_ai_suggestion_v2.0.1.tflite",
+      "sha256": "c4bfe26154ef5c07b2fe0ff2f4c741356c44fe7e2def8809d799424246f42ede",
+      "bytes": 17115072,
+      "parts": [
+        {
+          "path": "assets/ai-models/search_ai_suggestion/2.0.1/c3/search_ai_suggestion_v2.0.1.tflite.part01",
+          "sha256": "c4bfe26154ef5c07b2fe0ff2f4c741356c44fe7e2def8809d799424246f42ede",
+          "bytes": 17115072
+        }
+      ],
+      "order": 60,
+      "enabled": true,
+      "extras": [
+        {
+          "fileName": "metadata.json",
+          "path": "assets/ai-models/search_ai_suggestion/2.0.1/c3/metadata.json",
+          "sha256": "2b02868722b5b47ee0da995adb9aaf119fae15651a04863affd741278fa34a4d",
+          "bytes": 40493
         }
       ]
     },
