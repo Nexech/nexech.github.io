@@ -96,6 +96,86 @@
           "sha256": "b455d8dd776867a69246d338ce8c5e8f9d43140a4922e12f15baf1151e8cf610",
           "bytes": 40397
         }
+      ],
+      "npuVariants": [
+        {
+          "soc": "SM8450",
+          "fileName": "search_ai_suggestion_v2.0.1_SM8450.tflite",
+          "sha256": "040663aba31d929f834b9783de624ee2175155dae8afe3728efdaa5ba49faf3b",
+          "bytes": 128560,
+          "parts": [
+            {
+              "path": "assets/ai-models/search_ai_suggestion/2.0.1/search_ai_suggestion_v2.0.1_SM8450.tflite.part01",
+              "sha256": "040663aba31d929f834b9783de624ee2175155dae8afe3728efdaa5ba49faf3b",
+              "bytes": 128560
+            }
+          ]
+        },
+        {
+          "soc": "SM8475",
+          "fileName": "search_ai_suggestion_v2.0.1_SM8475.tflite",
+          "sha256": "251309dea49b12269407787c0f800ca8cdb0e66a587ead27d77ad1ee3fc81575",
+          "bytes": 128560,
+          "parts": [
+            {
+              "path": "assets/ai-models/search_ai_suggestion/2.0.1/search_ai_suggestion_v2.0.1_SM8475.tflite.part01",
+              "sha256": "251309dea49b12269407787c0f800ca8cdb0e66a587ead27d77ad1ee3fc81575",
+              "bytes": 128560
+            }
+          ]
+        },
+        {
+          "soc": "SM8550",
+          "fileName": "search_ai_suggestion_v2.0.1_SM8550.tflite",
+          "sha256": "456eea23ecfec88d4bdafac5a8cd1c38b6e7158e7e24ce30539be2f21067314d",
+          "bytes": 136752,
+          "parts": [
+            {
+              "path": "assets/ai-models/search_ai_suggestion/2.0.1/search_ai_suggestion_v2.0.1_SM8550.tflite.part01",
+              "sha256": "456eea23ecfec88d4bdafac5a8cd1c38b6e7158e7e24ce30539be2f21067314d",
+              "bytes": 136752
+            }
+          ]
+        },
+        {
+          "soc": "SM8650",
+          "fileName": "search_ai_suggestion_v2.0.1_SM8650.tflite",
+          "sha256": "c4b54d1b1ba2c82d5d0f659e5260bc4c3db88825b0c99842886d7743413d5874",
+          "bytes": 136752,
+          "parts": [
+            {
+              "path": "assets/ai-models/search_ai_suggestion/2.0.1/search_ai_suggestion_v2.0.1_SM8650.tflite.part01",
+              "sha256": "c4b54d1b1ba2c82d5d0f659e5260bc4c3db88825b0c99842886d7743413d5874",
+              "bytes": 136752
+            }
+          ]
+        },
+        {
+          "soc": "SM8750",
+          "fileName": "search_ai_suggestion_v2.0.1_SM8750.tflite",
+          "sha256": "b1926d54773abe5a3e6e4fd868af1555080780370c21eae6cd02b0f04d6a193e",
+          "bytes": 136752,
+          "parts": [
+            {
+              "path": "assets/ai-models/search_ai_suggestion/2.0.1/search_ai_suggestion_v2.0.1_SM8750.tflite.part01",
+              "sha256": "b1926d54773abe5a3e6e4fd868af1555080780370c21eae6cd02b0f04d6a193e",
+              "bytes": 136752
+            }
+          ]
+        },
+        {
+          "soc": "SM8850",
+          "fileName": "search_ai_suggestion_v2.0.1_SM8850.tflite",
+          "sha256": "3560dc8653dea4298f93499b0399f5ba3a8dfbf47b950f22e1d1f4e8d9d2ba02",
+          "bytes": 136752,
+          "parts": [
+            {
+              "path": "assets/ai-models/search_ai_suggestion/2.0.1/search_ai_suggestion_v2.0.1_SM8850.tflite.part01",
+              "sha256": "3560dc8653dea4298f93499b0399f5ba3a8dfbf47b950f22e1d1f4e8d9d2ba02",
+              "bytes": 136752
+            }
+          ]
+        }
       ]
     },
     {
@@ -158,6 +238,86 @@
           "sha256": "c37bbcd35c649419126468c52b6d8e74a77fe2b0e424fec8a0548ec9a29a9a6e",
           "bytes": 4802
         }
+      ],
+      "npuVariants": [
+        {
+          "soc": "SM8450",
+          "fileName": "devicecare_ranker_v1.0.1_SM8450.tflite",
+          "sha256": "902c2d6eb6e721c1925c74e7cbc8fcd8f4fc7c2c8655d5fc984a59156fc704bf",
+          "bytes": 403024,
+          "parts": [
+            {
+              "path": "assets/ai-models/devicecare_ranker/1.0.1/devicecare_ranker_v1.0.1_SM8450.tflite.part01",
+              "sha256": "902c2d6eb6e721c1925c74e7cbc8fcd8f4fc7c2c8655d5fc984a59156fc704bf",
+              "bytes": 403024
+            }
+          ]
+        },
+        {
+          "soc": "SM8475",
+          "fileName": "devicecare_ranker_v1.0.1_SM8475.tflite",
+          "sha256": "e519e6a60eb0cb19f2454cb805254896a5f0f7fa505bc220dbf6c09a02a65d6b",
+          "bytes": 403024,
+          "parts": [
+            {
+              "path": "assets/ai-models/devicecare_ranker/1.0.1/devicecare_ranker_v1.0.1_SM8475.tflite.part01",
+              "sha256": "e519e6a60eb0cb19f2454cb805254896a5f0f7fa505bc220dbf6c09a02a65d6b",
+              "bytes": 403024
+            }
+          ]
+        },
+        {
+          "soc": "SM8550",
+          "fileName": "devicecare_ranker_v1.0.1_SM8550.tflite",
+          "sha256": "68d1422edae471e9f01395bc5c161dc4b49674fce0f3af8715aa0a91c3c83bf3",
+          "bytes": 419408,
+          "parts": [
+            {
+              "path": "assets/ai-models/devicecare_ranker/1.0.1/devicecare_ranker_v1.0.1_SM8550.tflite.part01",
+              "sha256": "68d1422edae471e9f01395bc5c161dc4b49674fce0f3af8715aa0a91c3c83bf3",
+              "bytes": 419408
+            }
+          ]
+        },
+        {
+          "soc": "SM8650",
+          "fileName": "devicecare_ranker_v1.0.1_SM8650.tflite",
+          "sha256": "81e10f5bb2a18fe1be2d9498157c778ae789827759aa66454effebe22bbfce13",
+          "bytes": 419408,
+          "parts": [
+            {
+              "path": "assets/ai-models/devicecare_ranker/1.0.1/devicecare_ranker_v1.0.1_SM8650.tflite.part01",
+              "sha256": "81e10f5bb2a18fe1be2d9498157c778ae789827759aa66454effebe22bbfce13",
+              "bytes": 419408
+            }
+          ]
+        },
+        {
+          "soc": "SM8750",
+          "fileName": "devicecare_ranker_v1.0.1_SM8750.tflite",
+          "sha256": "98488d4ab6ed7ecc2bbfbad7e6c75be932da25f3c65301af09cd28c6d9942937",
+          "bytes": 419408,
+          "parts": [
+            {
+              "path": "assets/ai-models/devicecare_ranker/1.0.1/devicecare_ranker_v1.0.1_SM8750.tflite.part01",
+              "sha256": "98488d4ab6ed7ecc2bbfbad7e6c75be932da25f3c65301af09cd28c6d9942937",
+              "bytes": 419408
+            }
+          ]
+        },
+        {
+          "soc": "SM8850",
+          "fileName": "devicecare_ranker_v1.0.1_SM8850.tflite",
+          "sha256": "125a0fc36c24be1c9c4396699f5218a51f78bc5d9a9b14ea18dee8921b15af30",
+          "bytes": 419408,
+          "parts": [
+            {
+              "path": "assets/ai-models/devicecare_ranker/1.0.1/devicecare_ranker_v1.0.1_SM8850.tflite.part01",
+              "sha256": "125a0fc36c24be1c9c4396699f5218a51f78bc5d9a9b14ea18dee8921b15af30",
+              "bytes": 419408
+            }
+          ]
+        }
       ]
     },
     {
@@ -188,6 +348,86 @@
           "path": "assets/ai-models/gamebooster_framegen/2.0.0/metadata.json",
           "sha256": "4fd85910518dbc57390d62646a05dd88f078d3f963b98400e1d6f5a6f546727c",
           "bytes": 6125
+        }
+      ],
+      "npuVariants": [
+        {
+          "soc": "SM8450",
+          "fileName": "gamebooster_framegen_v2.0.0_SM8450.tflite",
+          "sha256": "67915aa344634b7cab5978b43c9e5adeb8775cacd40ad7f153a71786338cbaeb",
+          "bytes": 1791856,
+          "parts": [
+            {
+              "path": "assets/ai-models/gamebooster_framegen/2.0.0/gamebooster_framegen_v2.0.0_SM8450.tflite.part01",
+              "sha256": "67915aa344634b7cab5978b43c9e5adeb8775cacd40ad7f153a71786338cbaeb",
+              "bytes": 1791856
+            }
+          ]
+        },
+        {
+          "soc": "SM8475",
+          "fileName": "gamebooster_framegen_v2.0.0_SM8475.tflite",
+          "sha256": "ce0ebe6d5ceabccb66744c5edbfbde68a2e23edaf5a5d67e9e87356cd3b051e7",
+          "bytes": 1791856,
+          "parts": [
+            {
+              "path": "assets/ai-models/gamebooster_framegen/2.0.0/gamebooster_framegen_v2.0.0_SM8475.tflite.part01",
+              "sha256": "ce0ebe6d5ceabccb66744c5edbfbde68a2e23edaf5a5d67e9e87356cd3b051e7",
+              "bytes": 1791856
+            }
+          ]
+        },
+        {
+          "soc": "SM8550",
+          "fileName": "gamebooster_framegen_v2.0.0_SM8550.tflite",
+          "sha256": "c7ebae08b70f7e33d26048cbaede187496a0f8263a05cd39691d097d283b86b9",
+          "bytes": 1804144,
+          "parts": [
+            {
+              "path": "assets/ai-models/gamebooster_framegen/2.0.0/gamebooster_framegen_v2.0.0_SM8550.tflite.part01",
+              "sha256": "c7ebae08b70f7e33d26048cbaede187496a0f8263a05cd39691d097d283b86b9",
+              "bytes": 1804144
+            }
+          ]
+        },
+        {
+          "soc": "SM8650",
+          "fileName": "gamebooster_framegen_v2.0.0_SM8650.tflite",
+          "sha256": "8aa2a1bc37a2f3e78ace95714eac43702b0d3eef70ab86a95cb6cf33da5b4a33",
+          "bytes": 1804144,
+          "parts": [
+            {
+              "path": "assets/ai-models/gamebooster_framegen/2.0.0/gamebooster_framegen_v2.0.0_SM8650.tflite.part01",
+              "sha256": "8aa2a1bc37a2f3e78ace95714eac43702b0d3eef70ab86a95cb6cf33da5b4a33",
+              "bytes": 1804144
+            }
+          ]
+        },
+        {
+          "soc": "SM8750",
+          "fileName": "gamebooster_framegen_v2.0.0_SM8750.tflite",
+          "sha256": "7fa969fb6c1b4fe80a9bdd433c2cf5cc24ec2655385aad54c7245c24dd12a54c",
+          "bytes": 1804144,
+          "parts": [
+            {
+              "path": "assets/ai-models/gamebooster_framegen/2.0.0/gamebooster_framegen_v2.0.0_SM8750.tflite.part01",
+              "sha256": "7fa969fb6c1b4fe80a9bdd433c2cf5cc24ec2655385aad54c7245c24dd12a54c",
+              "bytes": 1804144
+            }
+          ]
+        },
+        {
+          "soc": "SM8850",
+          "fileName": "gamebooster_framegen_v2.0.0_SM8850.tflite",
+          "sha256": "05da25b120de6bc84569ee0662bb6d3779f082b59256bef4fc3c1c33d60a835c",
+          "bytes": 1812336,
+          "parts": [
+            {
+              "path": "assets/ai-models/gamebooster_framegen/2.0.0/gamebooster_framegen_v2.0.0_SM8850.tflite.part01",
+              "sha256": "05da25b120de6bc84569ee0662bb6d3779f082b59256bef4fc3c1c33d60a835c",
+              "bytes": 1812336
+            }
+          ]
         }
       ]
     },
@@ -220,6 +460,86 @@
           "sha256": "6d3c47cb373ad61704921af7121966ada259c8cbba4480fced4b4e448b8e3f2f",
           "bytes": 34749
         }
+      ],
+      "npuVariants": [
+        {
+          "soc": "SM8450",
+          "fileName": "soundwave_frequency_upscaler_5band_v2.0.1_SM8450.tflite",
+          "sha256": "f1d98c3dc01f2b686190ec89667c16ced0b4b1843b4294edd4e16ae93ee42c09",
+          "bytes": 59008,
+          "parts": [
+            {
+              "path": "assets/ai-models/soundwave_frequency_upscaler_5band/2.0.1/soundwave_frequency_upscaler_5band_v2.0.1_SM8450.tflite.part01",
+              "sha256": "f1d98c3dc01f2b686190ec89667c16ced0b4b1843b4294edd4e16ae93ee42c09",
+              "bytes": 59008
+            }
+          ]
+        },
+        {
+          "soc": "SM8475",
+          "fileName": "soundwave_frequency_upscaler_5band_v2.0.1_SM8475.tflite",
+          "sha256": "04d8f44748c8994fe1afd09d751acf0ce4db2adccd4d1ae989ce8f76bb3646ca",
+          "bytes": 59008,
+          "parts": [
+            {
+              "path": "assets/ai-models/soundwave_frequency_upscaler_5band/2.0.1/soundwave_frequency_upscaler_5band_v2.0.1_SM8475.tflite.part01",
+              "sha256": "04d8f44748c8994fe1afd09d751acf0ce4db2adccd4d1ae989ce8f76bb3646ca",
+              "bytes": 59008
+            }
+          ]
+        },
+        {
+          "soc": "SM8550",
+          "fileName": "soundwave_frequency_upscaler_5band_v2.0.1_SM8550.tflite",
+          "sha256": "125ded0eb72a4db9345c3095028f8e94894285ee7aa4557c4e69c59b903b2c36",
+          "bytes": 63104,
+          "parts": [
+            {
+              "path": "assets/ai-models/soundwave_frequency_upscaler_5band/2.0.1/soundwave_frequency_upscaler_5band_v2.0.1_SM8550.tflite.part01",
+              "sha256": "125ded0eb72a4db9345c3095028f8e94894285ee7aa4557c4e69c59b903b2c36",
+              "bytes": 63104
+            }
+          ]
+        },
+        {
+          "soc": "SM8650",
+          "fileName": "soundwave_frequency_upscaler_5band_v2.0.1_SM8650.tflite",
+          "sha256": "817f4324ad144218a5b96f30e7730d92aea17c480cf649e74074dc87e99b6d7b",
+          "bytes": 63104,
+          "parts": [
+            {
+              "path": "assets/ai-models/soundwave_frequency_upscaler_5band/2.0.1/soundwave_frequency_upscaler_5band_v2.0.1_SM8650.tflite.part01",
+              "sha256": "817f4324ad144218a5b96f30e7730d92aea17c480cf649e74074dc87e99b6d7b",
+              "bytes": 63104
+            }
+          ]
+        },
+        {
+          "soc": "SM8750",
+          "fileName": "soundwave_frequency_upscaler_5band_v2.0.1_SM8750.tflite",
+          "sha256": "cc86496a46674a202cc28fe47290336d54b554fe3d04815a5fa97a15bc907d4f",
+          "bytes": 63104,
+          "parts": [
+            {
+              "path": "assets/ai-models/soundwave_frequency_upscaler_5band/2.0.1/soundwave_frequency_upscaler_5band_v2.0.1_SM8750.tflite.part01",
+              "sha256": "cc86496a46674a202cc28fe47290336d54b554fe3d04815a5fa97a15bc907d4f",
+              "bytes": 63104
+            }
+          ]
+        },
+        {
+          "soc": "SM8850",
+          "fileName": "soundwave_frequency_upscaler_5band_v2.0.1_SM8850.tflite",
+          "sha256": "d758de839f6f6c6659c281f33249911ebc11e7b89271d25cf003a73ee0afa95d",
+          "bytes": 63104,
+          "parts": [
+            {
+              "path": "assets/ai-models/soundwave_frequency_upscaler_5band/2.0.1/soundwave_frequency_upscaler_5band_v2.0.1_SM8850.tflite.part01",
+              "sha256": "d758de839f6f6c6659c281f33249911ebc11e7b89271d25cf003a73ee0afa95d",
+              "bytes": 63104
+            }
+          ]
+        }
       ]
     },
     {
@@ -250,6 +570,86 @@
           "path": "assets/ai-models/soundwave_frequency_upscaler_5band/2.0.1/c3/metadata.json",
           "sha256": "435b1fa9ef99aa7f1a9c4b21efb5d684c63d4f6053d6441a873537adf54ce098",
           "bytes": 34795
+        }
+      ],
+      "npuVariants": [
+        {
+          "soc": "SM8450",
+          "fileName": "soundwave_frequency_upscaler_5band_v2.0.1_SM8450.tflite",
+          "sha256": "33c8f1dcdddd4d05586048175dd19c1ed2333f965e93ef1192dae199cd21a6d4",
+          "bytes": 124544,
+          "parts": [
+            {
+              "path": "assets/ai-models/soundwave_frequency_upscaler_5band/2.0.1/c3/soundwave_frequency_upscaler_5band_v2.0.1_SM8450.tflite.part01",
+              "sha256": "33c8f1dcdddd4d05586048175dd19c1ed2333f965e93ef1192dae199cd21a6d4",
+              "bytes": 124544
+            }
+          ]
+        },
+        {
+          "soc": "SM8475",
+          "fileName": "soundwave_frequency_upscaler_5band_v2.0.1_SM8475.tflite",
+          "sha256": "3820aa494f0156db11d1c677fc389cb2af6fe91849d61569c3fb9883df854755",
+          "bytes": 124544,
+          "parts": [
+            {
+              "path": "assets/ai-models/soundwave_frequency_upscaler_5band/2.0.1/c3/soundwave_frequency_upscaler_5band_v2.0.1_SM8475.tflite.part01",
+              "sha256": "3820aa494f0156db11d1c677fc389cb2af6fe91849d61569c3fb9883df854755",
+              "bytes": 124544
+            }
+          ]
+        },
+        {
+          "soc": "SM8550",
+          "fileName": "soundwave_frequency_upscaler_5band_v2.0.1_SM8550.tflite",
+          "sha256": "7fb3fbc6d45a7b796fd8725d99f28d5374abcd47d5135baa200939337163d463",
+          "bytes": 124544,
+          "parts": [
+            {
+              "path": "assets/ai-models/soundwave_frequency_upscaler_5band/2.0.1/c3/soundwave_frequency_upscaler_5band_v2.0.1_SM8550.tflite.part01",
+              "sha256": "7fb3fbc6d45a7b796fd8725d99f28d5374abcd47d5135baa200939337163d463",
+              "bytes": 124544
+            }
+          ]
+        },
+        {
+          "soc": "SM8650",
+          "fileName": "soundwave_frequency_upscaler_5band_v2.0.1_SM8650.tflite",
+          "sha256": "7f7260b63962825530ee44eb9ab4de2e12c96eb882132f7802a8943145b98354",
+          "bytes": 124544,
+          "parts": [
+            {
+              "path": "assets/ai-models/soundwave_frequency_upscaler_5band/2.0.1/c3/soundwave_frequency_upscaler_5band_v2.0.1_SM8650.tflite.part01",
+              "sha256": "7f7260b63962825530ee44eb9ab4de2e12c96eb882132f7802a8943145b98354",
+              "bytes": 124544
+            }
+          ]
+        },
+        {
+          "soc": "SM8750",
+          "fileName": "soundwave_frequency_upscaler_5band_v2.0.1_SM8750.tflite",
+          "sha256": "7815b7b8656a403af790d23d880bc37d534671f27510c7d50d6a372798f2af5f",
+          "bytes": 124544,
+          "parts": [
+            {
+              "path": "assets/ai-models/soundwave_frequency_upscaler_5band/2.0.1/c3/soundwave_frequency_upscaler_5band_v2.0.1_SM8750.tflite.part01",
+              "sha256": "7815b7b8656a403af790d23d880bc37d534671f27510c7d50d6a372798f2af5f",
+              "bytes": 124544
+            }
+          ]
+        },
+        {
+          "soc": "SM8850",
+          "fileName": "soundwave_frequency_upscaler_5band_v2.0.1_SM8850.tflite",
+          "sha256": "e958875ff11b7d5bb55f687a52d75deea55e02bbd5bcfb2fb0470444802de21e",
+          "bytes": 124544,
+          "parts": [
+            {
+              "path": "assets/ai-models/soundwave_frequency_upscaler_5band/2.0.1/c3/soundwave_frequency_upscaler_5band_v2.0.1_SM8850.tflite.part01",
+              "sha256": "e958875ff11b7d5bb55f687a52d75deea55e02bbd5bcfb2fb0470444802de21e",
+              "bytes": 124544
+            }
+          ]
         }
       ]
     },
@@ -282,6 +682,86 @@
           "sha256": "35362beb4a5ee47d9adcec9b849a270ee05fca51c1ffa14d2c147c2fce2ce704",
           "bytes": 34777
         }
+      ],
+      "npuVariants": [
+        {
+          "soc": "SM8450",
+          "fileName": "soundwave_frequency_upscaler_10band_v2.0.1_SM8450.tflite",
+          "sha256": "d749d3e73d50a83a1be12f6c42cc428ceb4af5ddd027d17b9476f56f81841b5f",
+          "bytes": 59024,
+          "parts": [
+            {
+              "path": "assets/ai-models/soundwave_frequency_upscaler_10band/2.0.1/soundwave_frequency_upscaler_10band_v2.0.1_SM8450.tflite.part01",
+              "sha256": "d749d3e73d50a83a1be12f6c42cc428ceb4af5ddd027d17b9476f56f81841b5f",
+              "bytes": 59024
+            }
+          ]
+        },
+        {
+          "soc": "SM8475",
+          "fileName": "soundwave_frequency_upscaler_10band_v2.0.1_SM8475.tflite",
+          "sha256": "87ca917d1d8bb1ba49c9606c0c3973861d358bf6072d736081e0c2a3ee776a48",
+          "bytes": 59024,
+          "parts": [
+            {
+              "path": "assets/ai-models/soundwave_frequency_upscaler_10band/2.0.1/soundwave_frequency_upscaler_10band_v2.0.1_SM8475.tflite.part01",
+              "sha256": "87ca917d1d8bb1ba49c9606c0c3973861d358bf6072d736081e0c2a3ee776a48",
+              "bytes": 59024
+            }
+          ]
+        },
+        {
+          "soc": "SM8550",
+          "fileName": "soundwave_frequency_upscaler_10band_v2.0.1_SM8550.tflite",
+          "sha256": "a5615b5553f51eae1ce6dbfe88c0534530f8444df304c342a259392d97cc06e1",
+          "bytes": 63120,
+          "parts": [
+            {
+              "path": "assets/ai-models/soundwave_frequency_upscaler_10band/2.0.1/soundwave_frequency_upscaler_10band_v2.0.1_SM8550.tflite.part01",
+              "sha256": "a5615b5553f51eae1ce6dbfe88c0534530f8444df304c342a259392d97cc06e1",
+              "bytes": 63120
+            }
+          ]
+        },
+        {
+          "soc": "SM8650",
+          "fileName": "soundwave_frequency_upscaler_10band_v2.0.1_SM8650.tflite",
+          "sha256": "c822f14f36161b12ed9cdeee65361b152d19e1a4aa9eb1128ab7d5e36d9a60e9",
+          "bytes": 63120,
+          "parts": [
+            {
+              "path": "assets/ai-models/soundwave_frequency_upscaler_10band/2.0.1/soundwave_frequency_upscaler_10band_v2.0.1_SM8650.tflite.part01",
+              "sha256": "c822f14f36161b12ed9cdeee65361b152d19e1a4aa9eb1128ab7d5e36d9a60e9",
+              "bytes": 63120
+            }
+          ]
+        },
+        {
+          "soc": "SM8750",
+          "fileName": "soundwave_frequency_upscaler_10band_v2.0.1_SM8750.tflite",
+          "sha256": "d6f17691880e2b3e57815181db4d014b7f565877b21569e4c94bc64b83251bd0",
+          "bytes": 63120,
+          "parts": [
+            {
+              "path": "assets/ai-models/soundwave_frequency_upscaler_10band/2.0.1/soundwave_frequency_upscaler_10band_v2.0.1_SM8750.tflite.part01",
+              "sha256": "d6f17691880e2b3e57815181db4d014b7f565877b21569e4c94bc64b83251bd0",
+              "bytes": 63120
+            }
+          ]
+        },
+        {
+          "soc": "SM8850",
+          "fileName": "soundwave_frequency_upscaler_10band_v2.0.1_SM8850.tflite",
+          "sha256": "cbf70949c70096f497067ff30ba945c8f59b19eea91a2d140d05c480ff5f0ea4",
+          "bytes": 63120,
+          "parts": [
+            {
+              "path": "assets/ai-models/soundwave_frequency_upscaler_10band/2.0.1/soundwave_frequency_upscaler_10band_v2.0.1_SM8850.tflite.part01",
+              "sha256": "cbf70949c70096f497067ff30ba945c8f59b19eea91a2d140d05c480ff5f0ea4",
+              "bytes": 63120
+            }
+          ]
+        }
       ]
     },
     {
@@ -312,6 +792,86 @@
           "path": "assets/ai-models/soundwave_frequency_upscaler_10band/2.0.1/c3/metadata.json",
           "sha256": "b1cfb2620681b590a24c7549bbf1c77fedeb1c426595ba9249c3edc4601b1313",
           "bytes": 34790
+        }
+      ],
+      "npuVariants": [
+        {
+          "soc": "SM8450",
+          "fileName": "soundwave_frequency_upscaler_10band_v2.0.1_SM8450.tflite",
+          "sha256": "b7ebd9cffb0215c8cbe2d2dc45c2353a3780a411fd3d90c3f663e44e23361a40",
+          "bytes": 124560,
+          "parts": [
+            {
+              "path": "assets/ai-models/soundwave_frequency_upscaler_10band/2.0.1/c3/soundwave_frequency_upscaler_10band_v2.0.1_SM8450.tflite.part01",
+              "sha256": "b7ebd9cffb0215c8cbe2d2dc45c2353a3780a411fd3d90c3f663e44e23361a40",
+              "bytes": 124560
+            }
+          ]
+        },
+        {
+          "soc": "SM8475",
+          "fileName": "soundwave_frequency_upscaler_10band_v2.0.1_SM8475.tflite",
+          "sha256": "2c838267b7ea478378de215df4f124a33d8c574cd842a5e354d5d01a4d3de6c3",
+          "bytes": 124560,
+          "parts": [
+            {
+              "path": "assets/ai-models/soundwave_frequency_upscaler_10band/2.0.1/c3/soundwave_frequency_upscaler_10band_v2.0.1_SM8475.tflite.part01",
+              "sha256": "2c838267b7ea478378de215df4f124a33d8c574cd842a5e354d5d01a4d3de6c3",
+              "bytes": 124560
+            }
+          ]
+        },
+        {
+          "soc": "SM8550",
+          "fileName": "soundwave_frequency_upscaler_10band_v2.0.1_SM8550.tflite",
+          "sha256": "fc0e64aaf94885214859c033b6c9e1eac802c5612080bd1e139c398d103f261b",
+          "bytes": 128656,
+          "parts": [
+            {
+              "path": "assets/ai-models/soundwave_frequency_upscaler_10band/2.0.1/c3/soundwave_frequency_upscaler_10band_v2.0.1_SM8550.tflite.part01",
+              "sha256": "fc0e64aaf94885214859c033b6c9e1eac802c5612080bd1e139c398d103f261b",
+              "bytes": 128656
+            }
+          ]
+        },
+        {
+          "soc": "SM8650",
+          "fileName": "soundwave_frequency_upscaler_10band_v2.0.1_SM8650.tflite",
+          "sha256": "25d571e16bf30df1696a5f5c3be325d3ea3566af1204240effc884ba6529c981",
+          "bytes": 128656,
+          "parts": [
+            {
+              "path": "assets/ai-models/soundwave_frequency_upscaler_10band/2.0.1/c3/soundwave_frequency_upscaler_10band_v2.0.1_SM8650.tflite.part01",
+              "sha256": "25d571e16bf30df1696a5f5c3be325d3ea3566af1204240effc884ba6529c981",
+              "bytes": 128656
+            }
+          ]
+        },
+        {
+          "soc": "SM8750",
+          "fileName": "soundwave_frequency_upscaler_10band_v2.0.1_SM8750.tflite",
+          "sha256": "f26a551e3f3059a951a917052ecfcbbbbf2a3e20c5e86fc80a1dbfc8ca5e53d1",
+          "bytes": 128656,
+          "parts": [
+            {
+              "path": "assets/ai-models/soundwave_frequency_upscaler_10band/2.0.1/c3/soundwave_frequency_upscaler_10band_v2.0.1_SM8750.tflite.part01",
+              "sha256": "f26a551e3f3059a951a917052ecfcbbbbf2a3e20c5e86fc80a1dbfc8ca5e53d1",
+              "bytes": 128656
+            }
+          ]
+        },
+        {
+          "soc": "SM8850",
+          "fileName": "soundwave_frequency_upscaler_10band_v2.0.1_SM8850.tflite",
+          "sha256": "1a10ed2f8862e792c7942506b9023ee6b4c90757a252d143577e33fd89273c17",
+          "bytes": 128656,
+          "parts": [
+            {
+              "path": "assets/ai-models/soundwave_frequency_upscaler_10band/2.0.1/c3/soundwave_frequency_upscaler_10band_v2.0.1_SM8850.tflite.part01",
+              "sha256": "1a10ed2f8862e792c7942506b9023ee6b4c90757a252d143577e33fd89273c17",
+              "bytes": 128656
+            }
+          ]
         }
       ]
     }
