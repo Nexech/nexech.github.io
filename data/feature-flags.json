@@ -603,6 +603,15 @@
       ]
     },
     {
+      "key": "features.nexech_os.automatic_issue_dialogs.enabled",
+      "value": true,
+      "priority": 100,
+      "versionFamilies": [
+        2,
+        13
+      ]
+    },
+    {
       "key": "features.nextui.v2.liquid_glass.enabled",
       "value": true,
       "priority": 100,
