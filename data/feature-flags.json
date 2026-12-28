@@ -79,6 +79,7 @@
     "app.store.developer_url": "https://play.google.com/store/apps/dev?id=6903522841563777177",
     "app.website.main_url": "https://nexech.com",
     "features.app_update.enabled": true,
+    "features.app_update.major_invitation.enabled": false,
     "features.appearance.app_icon_picker.enabled": true,
     "features.appearance.contrast.enabled": true,
     "features.appearance.font.enabled": true,
@@ -95,6 +96,7 @@
     "features.appfunctions.soundwave.enabled": true,
     "features.appfunctions.tools.enabled": true,
     "features.appfunctions.tv_navigation.enabled": true,
+    "features.assistant.system_entry.enabled": true,
     "features.billing.in_app_messages.enabled": true,
     "features.browser.ad_blocking.enabled": true,
     "features.browser.ad_blocking_shortcut.enabled": true,
@@ -154,6 +156,7 @@
     "features.browser.tracker_blocking.enabled": true,
     "features.browser.tracker_blocking_shortcut.enabled": true,
     "features.browser.translate.enabled": true,
+    "features.browser.tv_showcase.enabled": true,
     "features.browser.user_agent_selector.enabled": true,
     "features.browser.web_app_sidebar.enabled": true,
     "features.browser.whitelist.enabled": true,
@@ -198,6 +201,7 @@
     "features.gamebooster.framegen.external_texture_capture.enabled": true,
     "features.gamebooster.framegen.gpu_image_reader.enabled": true,
     "features.gamebooster.framegen.platform_picker_capture.enabled": true,
+    "features.gamebooster.framegen.replay.enabled": true,
     "features.gamebooster.framegen.v20.enabled": true,
     "features.gamebooster.framegen.zero_copy_import.enabled": true,
     "features.gamebooster.one_tap_cleaner.enabled": true,
@@ -211,6 +215,7 @@
     "features.gamebooster.service.enabled": true,
     "features.intelligence.alicia.enabled": false,
     "features.intelligence.alicia.shared_microphone.enabled": false,
+    "features.intelligence.alicia.voice_wake.enabled": true,
     "features.intelligence.alicia.wake_word.enabled": false,
     "features.intelligence.autotuner.enabled": false,
     "features.intelligence.backend_quarantine.enabled": true,
@@ -232,6 +237,7 @@
     "features.intelligence.llm_tool_calling.enabled": false,
     "features.intelligence.local_telemetry.enabled": true,
     "features.intelligence.master.enabled": true,
+    "features.intelligence.memory.enabled": true,
     "features.intelligence.model_integrity.enabled": true,
     "features.intelligence.models.catalog_url": "https://nexech.github.io/data/ai-models.json",
     "features.intelligence.nexech_os_bridge.enabled": false,
@@ -314,6 +320,8 @@
     "features.nextui.elastic_motion.enabled": true,
     "features.nextui.fluid_motion.enabled": true,
     "features.nextui.haptic_feedback.enabled": true,
+    "features.nextui.liquid_haptics.enabled": true,
+    "features.nextui.new_interface.mode": "premium",
     "features.nextui.section_fast_scroller.enabled": true,
     "features.nextui.v2.liquid_glass.enabled": false,
     "features.nextui.v2.liquid_glass.television.enabled": false,
@@ -525,6 +533,44 @@
       "versionFamilies": [
         2,
         13
+      ]
+    },
+    {
+      "key": "features.gamebooster.framegen.direct_presentation.enabled",
+      "value": true,
+      "priority": 100,
+      "minVersion": "12.33.0"
+    },
+    {
+      "key": "features.gamebooster.framegen.direct_presentation.enabled",
+      "value": true,
+      "priority": 100,
+      "products": [
+        "NextApp"
+      ],
+      "minVersion": "1.31.0"
+    },
+    {
+      "key": "features.gamebooster.framegen.direct_presentation.enabled",
+      "value": false,
+      "priority": 110,
+      "versionPrefixes": [
+        "2.0.0-Alpha0",
+        "2.0.0-Alpha1",
+        "2.0.0-Alpha20",
+        "2.0.0-Alpha21",
+        "2.0.0-Beta01",
+        "2.0.0-Beta02",
+        "2.0.0-Beta03",
+        "2.0.0-Internal",
+        "13.0.0-Alpha0",
+        "13.0.0-Alpha1",
+        "13.0.0-Alpha20",
+        "13.0.0-Alpha21",
+        "13.0.0-Beta01",
+        "13.0.0-Beta02",
+        "13.0.0-Beta03",
+        "13.0.0-Internal"
       ]
     },
     {
