@@ -1,0 +1,6 @@
+Game Booster - Frame generation 2.0.1
+Copyright (c) 2026 Nexech. All rights reserved.
+
+Trained by Nexech with synthetic data and with data adapted from these sources. The sources were selected, converted
+and partly changed; no endorsement by their authors is implied.
+- Netflix Open Content: Meridian, Chimera, Cosmos Laundromat (Blender Studio), CC BY 4.0

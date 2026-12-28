@@ -432,6 +432,117 @@
       ]
     },
     {
+      "id": "gamebooster_framegen",
+      "title": "Game Booster - Frame generation",
+      "version": "2.0.1",
+      "contract": 3,
+      "minAppVersionCode": 0,
+      "versionFamilies": [
+        2,
+        13
+      ],
+      "fileName": "gamebooster_framegen_v2.0.1.tflite",
+      "sha256": "2bff996f00c181906f609556c6174983761b275169d4fc0dbba57cfe9217cddf",
+      "bytes": 626036,
+      "parts": [
+        {
+          "path": "assets/ai-models/gamebooster_framegen/2.0.1/gamebooster_framegen_v2.0.1.tflite.part01",
+          "sha256": "2bff996f00c181906f609556c6174983761b275169d4fc0dbba57cfe9217cddf",
+          "bytes": 626036
+        }
+      ],
+      "order": 70,
+      "enabled": true,
+      "npuVariants": [
+        {
+          "soc": "SM8450",
+          "fileName": "gamebooster_framegen_v2.0.1_SM8450.tflite",
+          "sha256": "b1e6c49cf610f420692826baca7a8fd1224e3d4954782232a3035ba9b089427d",
+          "bytes": 964448,
+          "parts": [
+            {
+              "path": "assets/ai-models/gamebooster_framegen/2.0.1/gamebooster_framegen_v2.0.1_SM8450.tflite.part01",
+              "sha256": "b1e6c49cf610f420692826baca7a8fd1224e3d4954782232a3035ba9b089427d",
+              "bytes": 964448
+            }
+          ]
+        },
+        {
+          "soc": "SM8475",
+          "fileName": "gamebooster_framegen_v2.0.1_SM8475.tflite",
+          "sha256": "812a7e8aae2d3329977be5634af80fc06bfbab6f3fdf2f8300a57b72dab048f3",
+          "bytes": 964448,
+          "parts": [
+            {
+              "path": "assets/ai-models/gamebooster_framegen/2.0.1/gamebooster_framegen_v2.0.1_SM8475.tflite.part01",
+              "sha256": "812a7e8aae2d3329977be5634af80fc06bfbab6f3fdf2f8300a57b72dab048f3",
+              "bytes": 964448
+            }
+          ]
+        },
+        {
+          "soc": "SM8550",
+          "fileName": "gamebooster_framegen_v2.0.1_SM8550.tflite",
+          "sha256": "0456d9ffca27f399688a5781abaddc79fe78f1de92679484bfc87a39887cef76",
+          "bytes": 968544,
+          "parts": [
+            {
+              "path": "assets/ai-models/gamebooster_framegen/2.0.1/gamebooster_framegen_v2.0.1_SM8550.tflite.part01",
+              "sha256": "0456d9ffca27f399688a5781abaddc79fe78f1de92679484bfc87a39887cef76",
+              "bytes": 968544
+            }
+          ]
+        },
+        {
+          "soc": "SM8650",
+          "fileName": "gamebooster_framegen_v2.0.1_SM8650.tflite",
+          "sha256": "1572c84fc5e3a326421bf5e2e6d81e26015e34958e094e77d9b3527367b9c279",
+          "bytes": 968544,
+          "parts": [
+            {
+              "path": "assets/ai-models/gamebooster_framegen/2.0.1/gamebooster_framegen_v2.0.1_SM8650.tflite.part01",
+              "sha256": "1572c84fc5e3a326421bf5e2e6d81e26015e34958e094e77d9b3527367b9c279",
+              "bytes": 968544
+            }
+          ]
+        },
+        {
+          "soc": "SM8750",
+          "fileName": "gamebooster_framegen_v2.0.1_SM8750.tflite",
+          "sha256": "705582dd6d9d21379917a848396331eb00191558bae8e38d8a47e3ed499abc4c",
+          "bytes": 1009504,
+          "parts": [
+            {
+              "path": "assets/ai-models/gamebooster_framegen/2.0.1/gamebooster_framegen_v2.0.1_SM8750.tflite.part01",
+              "sha256": "705582dd6d9d21379917a848396331eb00191558bae8e38d8a47e3ed499abc4c",
+              "bytes": 1009504
+            }
+          ]
+        },
+        {
+          "soc": "SM8850",
+          "fileName": "gamebooster_framegen_v2.0.1_SM8850.tflite",
+          "sha256": "87c23624b2266437d5206e10be50ae1ecb6a1b2c646d78dbd20bb51446d56268",
+          "bytes": 1046368,
+          "parts": [
+            {
+              "path": "assets/ai-models/gamebooster_framegen/2.0.1/gamebooster_framegen_v2.0.1_SM8850.tflite.part01",
+              "sha256": "87c23624b2266437d5206e10be50ae1ecb6a1b2c646d78dbd20bb51446d56268",
+              "bytes": 1046368
+            }
+          ]
+        }
+      ],
+      "extras": [
+        {
+          "fileName": "metadata.json",
+          "path": "assets/ai-models/gamebooster_framegen/2.0.1/metadata.json",
+          "sha256": "8b8495852994dfdb9adef27fe3441924efe62c90ba4e393f8c573774f4610a01",
+          "bytes": 49181
+        }
+      ]
+    },
+    {
       "id": "soundwave_frequency_upscaler_5band",
       "title": "SoundWave - Frequency Upscaler (5 band)",
       "version": "2.0.1",

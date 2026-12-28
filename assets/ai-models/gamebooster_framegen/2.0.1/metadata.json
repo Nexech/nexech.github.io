@@ -1,0 +1,1952 @@
+{
+ "schema_version": 4,
+ "artifact_release": "2.0.1",
+ "model_name": "gamebooster_framegen",
+ "title": "Game Booster - Frame generation",
+ "description": "Describes one pair of game frames on a 256 x 144 picture: the motion both ways, the places that get covered, the display elements that stand still, and how sure it is.",
+ "limitations": [
+  "Speed, memory and battery were not measured on an arm64 device before this release.",
+  "Everything runs on the device; nothing that the model reads leaves it."
+ ],
+ "copyright": "Copyright (c) 2026 Nexech. All rights reserved.",
+ "contract_version": 3,
+ "model_sha256": "2bff996f00c181906f609556c6174983761b275169d4fc0dbba57cfe9217cddf",
+ "model_bytes": 626036,
+ "android_benchmark": {
+  "arm64_measured": false,
+  "note": "Released on the owner's decision without a measurement on a physical device."
+ },
+ "training": {
+  "model": "framegen",
+  "version": "2.0.1",
+  "contract": 3,
+  "seed": 1,
+  "steps": 60000,
+  "start_from": "steps_s1_60000",
+  "pairs_in_a_step": [
+   {
+    "game": 28,
+    "moved": 4,
+    "film": 0
+   },
+   {
+    "game": 12,
+    "moved": 2,
+    "film": 2
+   }
+  ],
+  "exam": "test",
+  "model_sha256": "2bff996f00c181906f609556c6174983761b275169d4fc0dbba57cfe9217cddf",
+  "int8_sha256": "af14562c2cc3e64daac0d99dc6ada8221ee9e84c7dfae451e8102d6a699fd55c",
+  "work": 125448192,
+  "cuda_training": {
+   "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+   "driver_version": "621.47",
+   "vram_gb": 7.99609375,
+   "result_device": "/job:localhost/replica:0/task:0/device:GPU:0"
+  },
+  "games": {
+   "arena": {
+    "new": {
+     "motion": 2.084,
+     "picture": 1.788,
+     "ahead": 2.736,
+     "display": 1.219
+    },
+    "int8": {
+     "motion": 6.391,
+     "picture": 1.994,
+     "ahead": 3.188,
+     "display": 0.999
+    },
+    "search": {
+     "motion": 5.691,
+     "picture": 1.966,
+     "ahead": 2.678,
+     "display": 1.292
+    },
+    "2.0.0": {
+     "motion": 3.789,
+     "picture": 1.9,
+     "ahead": 2.5,
+     "display": 2.269
+    },
+    "picture better than search": {
+     "relative_improvement": 0.0904199481010437,
+     "ci95_low": 0.0665329709649086,
+     "ci95_high": 0.10968996137380599
+    },
+    "ahead better than search": {
+     "relative_improvement": -0.0216219425201416,
+     "ci95_low": -0.045752516388893126,
+     "ci95_high": 0.0007067412137985226
+    },
+    "picture better than 2.0.0": {
+     "relative_improvement": 0.058898210525512695,
+     "ci95_low": 0.015683071315288545,
+     "ci95_high": 0.09575033187866211
+    },
+    "ahead better than 2.0.0": {
+     "relative_improvement": -0.09432518482208252,
+     "ci95_low": -0.134517839550972,
+     "ci95_high": -0.06015868782997132
+    }
+   },
+   "ball": {
+    "new": {
+     "motion": 0.158,
+     "picture": 1.655,
+     "ahead": 1.921,
+     "display": 1.328
+    },
+    "int8": {
+     "motion": 0.836,
+     "picture": 1.51,
+     "ahead": 2.055,
+     "display": 1.28
+    },
+    "search": {
+     "motion": 0.455,
+     "picture": 1.592,
+     "ahead": 2.007,
+     "display": 1.341
+    },
+    "2.0.0": {
+     "motion": 0.559,
+     "picture": 1.765,
+     "ahead": 2.159,
+     "display": 2.309
+    },
+    "picture better than search": {
+     "relative_improvement": -0.039644837379455566,
+     "ci95_low": -0.04925029277801514,
+     "ci95_high": -0.029950740933418277
+    },
+    "ahead better than search": {
+     "relative_improvement": 0.0431210994720459,
+     "ci95_low": 0.038194338977336886,
+     "ci95_high": 0.04842742681503296
+    },
+    "picture better than 2.0.0": {
+     "relative_improvement": 0.0625452995300293,
+     "ci95_low": 0.05174025148153305,
+     "ci95_high": 0.07434700578451156
+    },
+    "ahead better than 2.0.0": {
+     "relative_improvement": 0.11037319898605347,
+     "ci95_low": 0.10478369295597076,
+     "ci95_high": 0.1166027918457985
+    }
+   },
+   "duel": {
+    "new": {
+     "motion": 0.559,
+     "picture": 1.741,
+     "ahead": 2.618,
+     "display": 1.984
+    },
+    "int8": {
+     "motion": 1.173,
+     "picture": 1.654,
+     "ahead": 2.722,
+     "display": 1.937
+    },
+    "search": {
+     "motion": 1.207,
+     "picture": 1.764,
+     "ahead": 2.705,
+     "display": 2.011
+    },
+    "2.0.0": {
+     "motion": 1.299,
+     "picture": 1.95,
+     "ahead": 2.904,
+     "display": 3.24
+    },
+    "picture better than search": {
+     "relative_improvement": 0.013038814067840576,
+     "ci95_low": -0.0018278241157531738,
+     "ci95_high": 0.027835634350776673
+    },
+    "ahead better than search": {
+     "relative_improvement": 0.032185256481170654,
+     "ci95_low": 0.022593851387500762,
+     "ci95_high": 0.042291095852851866
+    },
+    "picture better than 2.0.0": {
+     "relative_improvement": 0.10691696405410767,
+     "ci95_low": 0.09389471113681794,
+     "ci95_high": 0.1204225942492485
+    },
+    "ahead better than 2.0.0": {
+     "relative_improvement": 0.09834134578704834,
+     "ci95_low": 0.08720289468765259,
+     "ci95_high": 0.11036488264799119
+    }
+   },
+   "field": {
+    "new": {
+     "motion": 0.239,
+     "picture": 3.126,
+     "ahead": 4.292,
+     "display": 1.788
+    },
+    "int8": {
+     "motion": 0.587,
+     "picture": 2.773,
+     "ahead": 4.695,
+     "display": 1.66
+    },
+    "search": {
+     "motion": 0.456,
+     "picture": 3.171,
+     "ahead": 4.775,
+     "display": 1.679
+    },
+    "2.0.0": {
+     "motion": 0.637,
+     "picture": 3.769,
+     "ahead": 4.878,
+     "display": 2.713
+    },
+    "picture better than search": {
+     "relative_improvement": 0.014018774032592773,
+     "ci95_low": 0.009147042036056518,
+     "ci95_high": 0.018670912086963653
+    },
+    "ahead better than search": {
+     "relative_improvement": 0.10130232572555542,
+     "ci95_low": 0.09891420602798462,
+     "ci95_high": 0.10403612554073334
+    },
+    "picture better than 2.0.0": {
+     "relative_improvement": 0.1704401969909668,
+     "ci95_low": 0.15408094674348832,
+     "ci95_high": 0.1848413437604904
+    },
+    "ahead better than 2.0.0": {
+     "relative_improvement": 0.12025868892669678,
+     "ci95_low": 0.11746268272399903,
+     "ci95_high": 0.12298317104578019
+    }
+   },
+   "film": {
+    "new": {
+     "motion": 0.0,
+     "picture": 0.366,
+     "ahead": 0.479,
+     "display": 0.0
+    },
+    "int8": {
+     "motion": 0.0,
+     "picture": 0.347,
+     "ahead": 0.47,
+     "display": 0.0
+    },
+    "search": {
+     "motion": 0.0,
+     "picture": 0.354,
+     "ahead": 0.473,
+     "display": 0.0
+    },
+    "2.0.0": {
+     "motion": 0.0,
+     "picture": 0.486,
+     "ahead": 0.641,
+     "display": 0.0
+    },
+    "picture better than search": {
+     "relative_improvement": -0.03424942493438721,
+     "ci95_low": -0.03961968123912811,
+     "ci95_high": -0.02959609925746918
+    },
+    "ahead better than search": {
+     "relative_improvement": -0.014591574668884277,
+     "ci95_low": -0.020837825536727906,
+     "ci95_high": -0.00870368480682373
+    },
+    "picture better than 2.0.0": {
+     "relative_improvement": 0.2470352053642273,
+     "ci95_low": 0.22625943571329116,
+     "ci95_high": 0.26886470764875414
+    },
+    "ahead better than 2.0.0": {
+     "relative_improvement": 0.2518998980522156,
+     "ci95_low": 0.2288895696401596,
+     "ci95_high": 0.27682452797889706
+    }
+   },
+   "flight": {
+    "new": {
+     "motion": 0.399,
+     "picture": 1.392,
+     "ahead": 1.601,
+     "display": 3.154
+    },
+    "int8": {
+     "motion": 1.129,
+     "picture": 1.275,
+     "ahead": 1.605,
+     "display": 3.13
+    },
+    "search": {
+     "motion": 1.138,
+     "picture": 1.295,
+     "ahead": 1.559,
+     "display": 3.203
+    },
+    "2.0.0": {
+     "motion": 1.11,
+     "picture": 1.539,
+     "ahead": 1.79,
+     "display": 3.595
+    },
+    "picture better than search": {
+     "relative_improvement": -0.07527410984039307,
+     "ci95_low": -0.0936546802520752,
+     "ci95_high": -0.05604632198810578
+    },
+    "ahead better than search": {
+     "relative_improvement": -0.026883244514465332,
+     "ci95_low": -0.04212564527988434,
+     "ci95_high": -0.009699791669845583
+    },
+    "picture better than 2.0.0": {
+     "relative_improvement": 0.095420241355896,
+     "ci95_low": 0.08649330586194992,
+     "ci95_high": 0.1034548208117485
+    },
+    "ahead better than 2.0.0": {
+     "relative_improvement": 0.1058921217918396,
+     "ci95_low": 0.09674148857593537,
+     "ci95_high": 0.11465906947851182
+    }
+   },
+   "hero": {
+    "new": {
+     "motion": 1.407,
+     "picture": 1.774,
+     "ahead": 3.036,
+     "display": 1.5
+    },
+    "int8": {
+     "motion": 4.779,
+     "picture": 2.038,
+     "ahead": 3.598,
+     "display": 1.436
+    },
+    "search": {
+     "motion": 3.587,
+     "picture": 1.937,
+     "ahead": 3.123,
+     "display": 1.574
+    },
+    "2.0.0": {
+     "motion": 2.447,
+     "picture": 1.818,
+     "ahead": 2.992,
+     "display": 2.765
+    },
+    "picture better than search": {
+     "relative_improvement": 0.08429551124572754,
+     "ci95_low": 0.06602862030267716,
+     "ci95_high": 0.10370411872863769
+    },
+    "ahead better than search": {
+     "relative_improvement": 0.027960658073425293,
+     "ci95_low": 0.012881854176521301,
+     "ci95_high": 0.04163641035556792
+    },
+    "picture better than 2.0.0": {
+     "relative_improvement": 0.024366021156311035,
+     "ci95_low": 0.010392874479293823,
+     "ci95_high": 0.04038081020116805
+    },
+    "ahead better than 2.0.0": {
+     "relative_improvement": -0.014620065689086914,
+     "ci95_low": -0.0271005779504776,
+     "ci95_high": -0.002085340023040778
+    }
+   },
+   "map": {
+    "new": {
+     "motion": 0.301,
+     "picture": 1.58,
+     "ahead": 1.898,
+     "display": 1.115
+    },
+    "int8": {
+     "motion": 1.135,
+     "picture": 1.548,
+     "ahead": 2.178,
+     "display": 1.079
+    },
+    "search": {
+     "motion": 0.897,
+     "picture": 1.588,
+     "ahead": 2.058,
+     "display": 1.126
+    },
+    "2.0.0": {
+     "motion": 0.554,
+     "picture": 1.641,
+     "ahead": 2.025,
+     "display": 1.734
+    },
+    "picture better than search": {
+     "relative_improvement": 0.004883229732513428,
+     "ci95_low": -0.008209320902824401,
+     "ci95_high": 0.01603869944810867
+    },
+    "ahead better than search": {
+     "relative_improvement": 0.0777093768119812,
+     "ci95_low": 0.07019571512937546,
+     "ci95_high": 0.08395377397537232
+    },
+    "picture better than 2.0.0": {
+     "relative_improvement": 0.03693968057632446,
+     "ci95_low": 0.028061281144618987,
+     "ci95_high": 0.04546267837285995
+    },
+    "ahead better than 2.0.0": {
+     "relative_improvement": 0.06276059150695801,
+     "ci95_low": 0.0541077122092247,
+     "ci95_high": 0.07170980423688887
+    }
+   },
+   "puzzle": {
+    "new": {
+     "motion": 0.169,
+     "picture": 0.439,
+     "ahead": 0.595,
+     "display": 2.672
+    },
+    "int8": {
+     "motion": 0.197,
+     "picture": 0.402,
+     "ahead": 0.572,
+     "display": 2.66
+    },
+    "search": {
+     "motion": 0.211,
+     "picture": 0.421,
+     "ahead": 0.574,
+     "display": 2.717
+    },
+    "2.0.0": {
+     "motion": 0.384,
+     "picture": 0.601,
+     "ahead": 0.848,
+     "display": 3.414
+    },
+    "picture better than search": {
+     "relative_improvement": -0.040637969970703125,
+     "ci95_low": -0.04492247998714447,
+     "ci95_high": -0.035539230704307555
+    },
+    "ahead better than search": {
+     "relative_improvement": -0.03607761859893799,
+     "ci95_low": -0.044966238737106326,
+     "ci95_high": -0.027227246761322023
+    },
+    "picture better than 2.0.0": {
+     "relative_improvement": 0.2708122730255127,
+     "ci95_low": 0.26090400516986845,
+     "ci95_high": 0.281021049618721
+    },
+    "ahead better than 2.0.0": {
+     "relative_improvement": 0.2982260584831238,
+     "ci95_low": 0.2875743642449379,
+     "ci95_high": 0.3087483957409859
+    }
+   },
+   "race": {
+    "new": {
+     "motion": 5.233,
+     "picture": 1.368,
+     "ahead": 1.805,
+     "display": 2.084
+    },
+    "int8": {
+     "motion": 10.458,
+     "picture": 1.473,
+     "ahead": 2.114,
+     "display": 2.064
+    },
+    "search": {
+     "motion": 9.59,
+     "picture": 1.352,
+     "ahead": 1.832,
+     "display": 2.079
+    },
+    "2.0.0": {
+     "motion": 8.966,
+     "picture": 1.44,
+     "ahead": 1.914,
+     "display": 3.582
+    },
+    "picture better than search": {
+     "relative_improvement": -0.01173257827758789,
+     "ci95_low": -0.02778870761394501,
+     "ci95_high": 0.0029003456234931893
+    },
+    "ahead better than search": {
+     "relative_improvement": 0.014757990837097168,
+     "ci95_low": -0.004819431900978088,
+     "ci95_high": 0.03227256089448929
+    },
+    "picture better than 2.0.0": {
+     "relative_improvement": 0.05013704299926758,
+     "ci95_low": 0.03419023305177689,
+     "ci95_high": 0.06573003977537155
+    },
+    "ahead better than 2.0.0": {
+     "relative_improvement": 0.057056307792663574,
+     "ci95_low": 0.04011101275682449,
+     "ci95_high": 0.07453483939170837
+    }
+   },
+   "shooter": {
+    "new": {
+     "motion": 1.647,
+     "picture": 1.731,
+     "ahead": 3.055,
+     "display": 1.607
+    },
+    "int8": {
+     "motion": 6.092,
+     "picture": 2.184,
+     "ahead": 4.073,
+     "display": 1.475
+    },
+    "search": {
+     "motion": 4.641,
+     "picture": 2.001,
+     "ahead": 3.35,
+     "display": 1.691
+    },
+    "2.0.0": {
+     "motion": 2.934,
+     "picture": 1.801,
+     "ahead": 2.988,
+     "display": 2.939
+    },
+    "picture better than search": {
+     "relative_improvement": 0.13490331172943115,
+     "ci95_low": 0.11085562705993653,
+     "ci95_high": 0.16149476021528245
+    },
+    "ahead better than search": {
+     "relative_improvement": 0.08815395832061768,
+     "ci95_low": 0.07053841203451157,
+     "ci95_high": 0.10600132197141647
+    },
+    "picture better than 2.0.0": {
+     "relative_improvement": 0.03894466161727905,
+     "ci95_low": 0.013824257254600526,
+     "ci95_high": 0.06534678190946577
+    },
+    "ahead better than 2.0.0": {
+     "relative_improvement": -0.02221989631652832,
+     "ci95_low": -0.03659968972206116,
+     "ci95_high": -0.0051456391811370876
+    }
+   },
+   "side": {
+    "new": {
+     "motion": 0.315,
+     "picture": 1.413,
+     "ahead": 1.781,
+     "display": 1.917
+    },
+    "int8": {
+     "motion": 0.905,
+     "picture": 1.261,
+     "ahead": 1.893,
+     "display": 1.905
+    },
+    "search": {
+     "motion": 0.75,
+     "picture": 1.359,
+     "ahead": 1.859,
+     "display": 1.946
+    },
+    "2.0.0": {
+     "motion": 0.543,
+     "picture": 1.461,
+     "ahead": 1.92,
+     "display": 2.587
+    },
+    "picture better than search": {
+     "relative_improvement": -0.03949785232543945,
+     "ci95_low": -0.04263705909252167,
+     "ci95_high": -0.0362138420343399
+    },
+    "ahead better than search": {
+     "relative_improvement": 0.04217672348022461,
+     "ci95_low": 0.03795853406190872,
+     "ci95_high": 0.04588439613580704
+    },
+    "picture better than 2.0.0": {
+     "relative_improvement": 0.03289937973022461,
+     "ci95_low": 0.028454190492630003,
+     "ci95_high": 0.0372380405664444
+    },
+    "ahead better than 2.0.0": {
+     "relative_improvement": 0.07237136363983154,
+     "ci95_low": 0.06683305352926254,
+     "ci95_high": 0.07753356397151948
+    }
+   },
+   "upright": {
+    "new": {
+     "motion": 1.837,
+     "picture": 1.248,
+     "ahead": 1.894,
+     "display": 0.238
+    },
+    "int8": {
+     "motion": 5.411,
+     "picture": 1.336,
+     "ahead": 2.29,
+     "display": 0.166
+    },
+    "search": {
+     "motion": 4.105,
+     "picture": 1.315,
+     "ahead": 2.095,
+     "display": 0.176
+    },
+    "2.0.0": {
+     "motion": 2.546,
+     "picture": 1.321,
+     "ahead": 2.011,
+     "display": 0.644
+    },
+    "picture better than search": {
+     "relative_improvement": 0.05059504508972168,
+     "ci95_low": 0.030179403722286224,
+     "ci95_high": 0.07100999504327773
+    },
+    "ahead better than search": {
+     "relative_improvement": 0.09614825248718262,
+     "ci95_low": 0.07384346723556519,
+     "ci95_high": 0.12188491076231002
+    },
+    "picture better than 2.0.0": {
+     "relative_improvement": 0.05493384599685669,
+     "ci95_low": 0.03430844396352768,
+     "ci95_high": 0.07527340501546859
+    },
+    "ahead better than 2.0.0": {
+     "relative_improvement": 0.05807900428771973,
+     "ci95_low": 0.03824240863323212,
+     "ci95_high": 0.0778058871626854
+    }
+   }
+  },
+  "worse_in": [
+   "arena against 2.0.0: ahead",
+   "arena: INT8",
+   "field: the display moves",
+   "hero: INT8",
+   "race: INT8",
+   "shooter: INT8",
+   "upright: INT8"
+  ],
+  "passed": false
+ },
+ "other_seeds": [
+  {
+   "model": "framegen",
+   "version": "2.0.1",
+   "contract": 3,
+   "seed": 2,
+   "steps": 60000,
+   "start_from": null,
+   "pairs_in_a_step": [
+    {
+     "game": 28,
+     "moved": 4,
+     "film": 0
+    },
+    {
+     "game": 12,
+     "moved": 2,
+     "film": 2
+    }
+   ],
+   "exam": "test",
+   "model_sha256": "10348f56b6c0f3bf6745115cad747312654ea2aa2625807f267b0a5c16670af0",
+   "int8_sha256": "eb5d50fb80ab27dc0d80d457eadb90573e2a7eb8bcf346e4022129edf43e65cb",
+   "work": 125448192,
+   "cuda_training": {
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "driver_version": "621.47",
+    "vram_gb": 7.99609375,
+    "result_device": "/job:localhost/replica:0/task:0/device:GPU:0"
+   },
+   "games": {
+    "arena": {
+     "new": {
+      "motion": 2.303,
+      "picture": 1.756,
+      "ahead": 2.727,
+      "display": 1.196
+     },
+     "int8": {
+      "motion": 6.294,
+      "picture": 1.955,
+      "ahead": 3.182,
+      "display": 1.008
+     },
+     "search": {
+      "motion": 5.691,
+      "picture": 1.966,
+      "ahead": 2.678,
+      "display": 1.292
+     },
+     "2.0.0": {
+      "motion": 3.789,
+      "picture": 1.9,
+      "ahead": 2.5,
+      "display": 2.269
+     },
+     "picture better than search": {
+      "relative_improvement": 0.10667777061462402,
+      "ci95_low": 0.07311815172433853,
+      "ci95_high": 0.13198257237672806
+     },
+     "ahead better than search": {
+      "relative_improvement": -0.018116354942321777,
+      "ci95_low": -0.04164505898952484,
+      "ci95_high": 0.004611063003540034
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.07571941614151001,
+      "ci95_low": 0.01879098266363144,
+      "ci95_high": 0.1195184051990509
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": -0.09057009220123291,
+      "ci95_low": -0.1297249674797058,
+      "ci95_high": -0.05795274674892426
+     }
+    },
+    "ball": {
+     "new": {
+      "motion": 0.162,
+      "picture": 1.645,
+      "ahead": 1.913,
+      "display": 1.336
+     },
+     "int8": {
+      "motion": 0.823,
+      "picture": 1.51,
+      "ahead": 2.056,
+      "display": 1.279
+     },
+     "search": {
+      "motion": 0.455,
+      "picture": 1.592,
+      "ahead": 2.007,
+      "display": 1.341
+     },
+     "2.0.0": {
+      "motion": 0.559,
+      "picture": 1.765,
+      "ahead": 2.159,
+      "display": 2.309
+     },
+     "picture better than search": {
+      "relative_improvement": -0.03369104862213135,
+      "ci95_low": -0.04369204044342041,
+      "ci95_high": -0.024041891098022468
+     },
+     "ahead better than search": {
+      "relative_improvement": 0.046989262104034424,
+      "ci95_low": 0.04293686449527741,
+      "ci95_high": 0.051476013660430905
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.06791388988494873,
+      "ci95_low": 0.05865289866924286,
+      "ci95_high": 0.0769704669713974
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": 0.11396950483322144,
+      "ci95_low": 0.10899860858917236,
+      "ci95_high": 0.11928053349256515
+     }
+    },
+    "duel": {
+     "new": {
+      "motion": 0.574,
+      "picture": 1.72,
+      "ahead": 2.619,
+      "display": 2.0
+     },
+     "int8": {
+      "motion": 1.147,
+      "picture": 1.655,
+      "ahead": 2.727,
+      "display": 1.944
+     },
+     "search": {
+      "motion": 1.207,
+      "picture": 1.764,
+      "ahead": 2.705,
+      "display": 2.011
+     },
+     "2.0.0": {
+      "motion": 1.299,
+      "picture": 1.95,
+      "ahead": 2.904,
+      "display": 3.24
+     },
+     "picture better than search": {
+      "relative_improvement": 0.025374233722686768,
+      "ci95_low": 0.009722618758678437,
+      "ci95_high": 0.04109343886375427
+     },
+     "ahead better than search": {
+      "relative_improvement": 0.03180110454559326,
+      "ci95_low": 0.020221321284770964,
+      "ci95_high": 0.043709796667098996
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.11807906627655029,
+      "ci95_low": 0.10454969257116317,
+      "ci95_high": 0.13056988716125487
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": 0.09798341989517212,
+      "ci95_low": 0.0851188451051712,
+      "ci95_high": 0.11102487593889236
+     }
+    },
+    "field": {
+     "new": {
+      "motion": 0.24,
+      "picture": 3.088,
+      "ahead": 4.327,
+      "display": 1.864
+     },
+     "int8": {
+      "motion": 0.581,
+      "picture": 2.767,
+      "ahead": 4.696,
+      "display": 1.658
+     },
+     "search": {
+      "motion": 0.456,
+      "picture": 3.171,
+      "ahead": 4.775,
+      "display": 1.679
+     },
+     "2.0.0": {
+      "motion": 0.637,
+      "picture": 3.769,
+      "ahead": 4.878,
+      "display": 2.713
+     },
+     "picture better than search": {
+      "relative_improvement": 0.02606797218322754,
+      "ci95_low": 0.019221094250679017,
+      "ci95_high": 0.03316518515348434
+     },
+     "ahead better than search": {
+      "relative_improvement": 0.09383231401443481,
+      "ci95_low": 0.09121323972940446,
+      "ci95_high": 0.09648357927799225
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.18057787418365479,
+      "ci95_low": 0.1600014492869377,
+      "ci95_high": 0.19929158091545104
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": 0.11294621229171753,
+      "ci95_low": 0.11010492444038392,
+      "ci95_high": 0.1156799003481865
+     }
+    },
+    "film": {
+     "new": {
+      "motion": 0.0,
+      "picture": 0.363,
+      "ahead": 0.477,
+      "display": 0.0
+     },
+     "int8": {
+      "motion": 0.0,
+      "picture": 0.347,
+      "ahead": 0.47,
+      "display": 0.0
+     },
+     "search": {
+      "motion": 0.0,
+      "picture": 0.354,
+      "ahead": 0.473,
+      "display": 0.0
+     },
+     "2.0.0": {
+      "motion": 0.0,
+      "picture": 0.486,
+      "ahead": 0.641,
+      "display": 0.0
+     },
+     "picture better than search": {
+      "relative_improvement": -0.025896549224853516,
+      "ci95_low": -0.03076794743537903,
+      "ci95_high": -0.0214424729347229
+     },
+     "ahead better than search": {
+      "relative_improvement": -0.00970470905303955,
+      "ci95_low": -0.014582625031471253,
+      "ci95_high": -0.004309830069541932
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.2531163692474365,
+      "ci95_low": 0.23185289651155472,
+      "ci95_high": 0.2758924067020416
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": 0.2555031180381775,
+      "ci95_low": 0.23274415284395217,
+      "ci95_high": 0.2810235291719437
+     }
+    },
+    "flight": {
+     "new": {
+      "motion": 0.385,
+      "picture": 1.383,
+      "ahead": 1.591,
+      "display": 3.152
+     },
+     "int8": {
+      "motion": 1.124,
+      "picture": 1.277,
+      "ahead": 1.605,
+      "display": 3.15
+     },
+     "search": {
+      "motion": 1.138,
+      "picture": 1.295,
+      "ahead": 1.559,
+      "display": 3.203
+     },
+     "2.0.0": {
+      "motion": 1.11,
+      "picture": 1.539,
+      "ahead": 1.79,
+      "display": 3.595
+     },
+     "picture better than search": {
+      "relative_improvement": -0.06848025321960449,
+      "ci95_low": -0.0845870167016983,
+      "ci95_high": -0.051721757650375365
+     },
+     "ahead better than search": {
+      "relative_improvement": -0.020825624465942383,
+      "ci95_low": -0.03535247445106506,
+      "ci95_high": -0.005997389554977421
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.10113555192947388,
+      "ci95_low": 0.09095730036497116,
+      "ci95_high": 0.10901301056146621
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": 0.11116647720336914,
+      "ci95_low": 0.10322660505771637,
+      "ci95_high": 0.11887354403734207
+     }
+    },
+    "hero": {
+     "new": {
+      "motion": 1.456,
+      "picture": 1.765,
+      "ahead": 3.021,
+      "display": 1.503
+     },
+     "int8": {
+      "motion": 4.696,
+      "picture": 2.033,
+      "ahead": 3.592,
+      "display": 1.453
+     },
+     "search": {
+      "motion": 3.587,
+      "picture": 1.937,
+      "ahead": 3.123,
+      "display": 1.574
+     },
+     "2.0.0": {
+      "motion": 2.447,
+      "picture": 1.818,
+      "ahead": 2.992,
+      "display": 2.765
+     },
+     "picture better than search": {
+      "relative_improvement": 0.08877086639404297,
+      "ci95_low": 0.06898794770240783,
+      "ci95_high": 0.1088031366467476
+     },
+     "ahead better than search": {
+      "relative_improvement": 0.0328250527381897,
+      "ci95_low": 0.017771847546100616,
+      "ci95_high": 0.047204303741455074
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.02913421392440796,
+      "ci95_low": 0.013183069229125977,
+      "ci95_high": 0.04598671048879623
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": -0.009542584419250488,
+      "ci95_low": -0.023026731610298157,
+      "ci95_high": 0.0040660411119461054
+     }
+    },
+    "map": {
+     "new": {
+      "motion": 0.311,
+      "picture": 1.563,
+      "ahead": 1.879,
+      "display": 1.137
+     },
+     "int8": {
+      "motion": 1.105,
+      "picture": 1.545,
+      "ahead": 2.17,
+      "display": 1.09
+     },
+     "search": {
+      "motion": 0.897,
+      "picture": 1.588,
+      "ahead": 2.058,
+      "display": 1.126
+     },
+     "2.0.0": {
+      "motion": 0.554,
+      "picture": 1.641,
+      "ahead": 2.025,
+      "display": 1.734
+     },
+     "picture better than search": {
+      "relative_improvement": 0.01579916477203369,
+      "ci95_low": 0.003257608413696289,
+      "ci95_high": 0.027410076558589933
+     },
+     "ahead better than search": {
+      "relative_improvement": 0.08721864223480225,
+      "ci95_low": 0.07823584973812103,
+      "ci95_high": 0.09454699158668518
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.04750394821166992,
+      "ci95_low": 0.0370635986328125,
+      "ci95_high": 0.05781726539134979
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": 0.07242399454116821,
+      "ci95_low": 0.06401299685239792,
+      "ci95_high": 0.08151877373456955
+     }
+    },
+    "puzzle": {
+     "new": {
+      "motion": 0.166,
+      "picture": 0.429,
+      "ahead": 0.59,
+      "display": 2.681
+     },
+     "int8": {
+      "motion": 0.195,
+      "picture": 0.4,
+      "ahead": 0.573,
+      "display": 2.671
+     },
+     "search": {
+      "motion": 0.211,
+      "picture": 0.421,
+      "ahead": 0.574,
+      "display": 2.717
+     },
+     "2.0.0": {
+      "motion": 0.384,
+      "picture": 0.601,
+      "ahead": 0.848,
+      "display": 3.414
+     },
+     "picture better than search": {
+      "relative_improvement": -0.01735508441925049,
+      "ci95_low": -0.021548166871070862,
+      "ci95_high": -0.012810489535331726
+     },
+     "ahead better than search": {
+      "relative_improvement": -0.028111696243286133,
+      "ci95_low": -0.03684568107128143,
+      "ci95_high": -0.019554841518402102
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.2871267795562744,
+      "ci95_low": 0.2768991619348526,
+      "ci95_high": 0.2974626988172531
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": 0.30362164974212646,
+      "ci95_low": 0.29303437322378156,
+      "ci95_high": 0.31447390019893645
+     }
+    },
+    "race": {
+     "new": {
+      "motion": 5.062,
+      "picture": 1.397,
+      "ahead": 1.839,
+      "display": 4.312
+     },
+     "int8": {
+      "motion": 10.336,
+      "picture": 1.459,
+      "ahead": 2.11,
+      "display": 2.024
+     },
+     "search": {
+      "motion": 9.59,
+      "picture": 1.352,
+      "ahead": 1.832,
+      "display": 2.079
+     },
+     "2.0.0": {
+      "motion": 8.966,
+      "picture": 1.44,
+      "ahead": 1.914,
+      "display": 3.582
+     },
+     "picture better than search": {
+      "relative_improvement": -0.033275604248046875,
+      "ci95_low": -0.053011706471443175,
+      "ci95_high": -0.014777803421020507
+     },
+     "ahead better than search": {
+      "relative_improvement": -0.003864288330078125,
+      "ci95_low": -0.020323002338409425,
+      "ci95_high": 0.01257495433092117
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.029911458492279053,
+      "ci95_low": 0.012690819799900055,
+      "ci95_high": 0.045603145658969876
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": 0.039233505725860596,
+      "ci95_low": 0.021124300360679627,
+      "ci95_high": 0.05782563239336014
+     }
+    },
+    "shooter": {
+     "new": {
+      "motion": 1.694,
+      "picture": 1.734,
+      "ahead": 2.991,
+      "display": 1.646
+     },
+     "int8": {
+      "motion": 5.98,
+      "picture": 2.214,
+      "ahead": 4.066,
+      "display": 1.466
+     },
+     "search": {
+      "motion": 4.641,
+      "picture": 2.001,
+      "ahead": 3.35,
+      "display": 1.691
+     },
+     "2.0.0": {
+      "motion": 2.934,
+      "picture": 1.801,
+      "ahead": 2.988,
+      "display": 2.939
+     },
+     "picture better than search": {
+      "relative_improvement": 0.13338828086853027,
+      "ci95_low": 0.1054785743355751,
+      "ci95_high": 0.161545093357563
+     },
+     "ahead better than search": {
+      "relative_improvement": 0.107322096824646,
+      "ci95_low": 0.09068418890237809,
+      "ci95_high": 0.12528374940156936
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.03726160526275635,
+      "ci95_low": 0.009057970345020294,
+      "ci95_high": 0.0642440915107727
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": -0.0007315874099731445,
+      "ci95_low": -0.01660543978214264,
+      "ci95_high": 0.015749838948249818
+     }
+    },
+    "side": {
+     "new": {
+      "motion": 0.331,
+      "picture": 1.396,
+      "ahead": 1.772,
+      "display": 1.933
+     },
+     "int8": {
+      "motion": 0.895,
+      "picture": 1.26,
+      "ahead": 1.894,
+      "display": 1.918
+     },
+     "search": {
+      "motion": 0.75,
+      "picture": 1.359,
+      "ahead": 1.859,
+      "display": 1.946
+     },
+     "2.0.0": {
+      "motion": 0.543,
+      "picture": 1.461,
+      "ahead": 1.92,
+      "display": 2.587
+     },
+     "picture better than search": {
+      "relative_improvement": -0.02653682231903076,
+      "ci95_low": -0.030091330409049988,
+      "ci95_high": -0.02312164306640625
+     },
+     "ahead better than search": {
+      "relative_improvement": 0.04702341556549072,
+      "ci95_low": 0.04225515127182007,
+      "ci95_high": 0.051315073668956754
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.04495769739151001,
+      "ci95_low": 0.040974277257919314,
+      "ci95_high": 0.0490065261721611
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": 0.07706522941589355,
+      "ci95_low": 0.07145177125930786,
+      "ci95_high": 0.08185332715511322
+     }
+    },
+    "upright": {
+     "new": {
+      "motion": 1.867,
+      "picture": 1.254,
+      "ahead": 1.914,
+      "display": 0.203
+     },
+     "int8": {
+      "motion": 5.237,
+      "picture": 1.342,
+      "ahead": 2.298,
+      "display": 0.158
+     },
+     "search": {
+      "motion": 4.105,
+      "picture": 1.315,
+      "ahead": 2.095,
+      "display": 0.176
+     },
+     "2.0.0": {
+      "motion": 2.546,
+      "picture": 1.321,
+      "ahead": 2.011,
+      "display": 0.644
+     },
+     "picture better than search": {
+      "relative_improvement": 0.046142756938934326,
+      "ci95_low": 0.02186579704284668,
+      "ci95_high": 0.06899635940790176
+     },
+     "ahead better than search": {
+      "relative_improvement": 0.08673852682113647,
+      "ci95_low": 0.06322032809257508,
+      "ci95_high": 0.11245662719011307
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.050501883029937744,
+      "ci95_low": 0.0324787437915802,
+      "ci95_high": 0.06933998912572861
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": 0.04827296733856201,
+      "ci95_low": 0.028193476796150207,
+      "ci95_high": 0.06707818210124969
+     }
+    }
+   },
+   "worse_in": [
+    "arena against 2.0.0: ahead",
+    "arena: INT8",
+    "field: the display moves",
+    "hero: INT8",
+    "race: the display moves",
+    "shooter: INT8",
+    "upright: INT8"
+   ],
+   "passed": false
+  },
+  {
+   "model": "framegen",
+   "version": "2.0.1",
+   "contract": 3,
+   "seed": 3,
+   "steps": 60000,
+   "start_from": null,
+   "pairs_in_a_step": [
+    {
+     "game": 28,
+     "moved": 4,
+     "film": 0
+    },
+    {
+     "game": 12,
+     "moved": 2,
+     "film": 2
+    }
+   ],
+   "exam": "test",
+   "model_sha256": "55c0680f05112dd82213ec128bce5d961a07835b0fa397fe2f0d0aaadaafaa0a",
+   "int8_sha256": "80d51172791a113afe0da00925320d5d6494faa26c268711a31d9c43c993f89c",
+   "work": 125448192,
+   "cuda_training": {
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "driver_version": "621.47",
+    "vram_gb": 7.99609375,
+    "result_device": "/job:localhost/replica:0/task:0/device:GPU:0"
+   },
+   "games": {
+    "arena": {
+     "new": {
+      "motion": 2.042,
+      "picture": 1.747,
+      "ahead": 2.707,
+      "display": 1.123
+     },
+     "int8": {
+      "motion": 6.329,
+      "picture": 1.955,
+      "ahead": 3.177,
+      "display": 1.009
+     },
+     "search": {
+      "motion": 5.691,
+      "picture": 1.966,
+      "ahead": 2.678,
+      "display": 1.292
+     },
+     "2.0.0": {
+      "motion": 3.789,
+      "picture": 1.9,
+      "ahead": 2.5,
+      "display": 2.269
+     },
+     "picture better than search": {
+      "relative_improvement": 0.11123120784759521,
+      "ci95_low": 0.06705859005451202,
+      "ci95_high": 0.15050674229860306
+     },
+     "ahead better than search": {
+      "relative_improvement": -0.010651350021362305,
+      "ci95_low": -0.03708651065826416,
+      "ci95_high": 0.012977898120880127
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.08043062686920166,
+      "ci95_low": 0.011607998609542846,
+      "ci95_high": 0.13695456087589264
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": -0.08257389068603516,
+      "ci95_low": -0.12897734344005585,
+      "ci95_high": -0.042242863774299644
+     }
+    },
+    "ball": {
+     "new": {
+      "motion": 0.172,
+      "picture": 1.635,
+      "ahead": 1.911,
+      "display": 1.319
+     },
+     "int8": {
+      "motion": 0.822,
+      "picture": 1.507,
+      "ahead": 2.054,
+      "display": 1.274
+     },
+     "search": {
+      "motion": 0.455,
+      "picture": 1.592,
+      "ahead": 2.007,
+      "display": 1.341
+     },
+     "2.0.0": {
+      "motion": 0.559,
+      "picture": 1.765,
+      "ahead": 2.159,
+      "display": 2.309
+     },
+     "picture better than search": {
+      "relative_improvement": -0.026952505111694336,
+      "ci95_low": -0.037080079317092896,
+      "ci95_high": -0.016754677891731268
+     },
+     "ahead better than search": {
+      "relative_improvement": 0.047871291637420654,
+      "ci95_low": 0.043497313559055326,
+      "ci95_high": 0.0524494931101799
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.0739901065826416,
+      "ci95_low": 0.0657084822654724,
+      "ci95_high": 0.08228570818901061
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": 0.11478954553604126,
+      "ci95_low": 0.10977831184864044,
+      "ci95_high": 0.12022939026355743
+     }
+    },
+    "duel": {
+     "new": {
+      "motion": 0.565,
+      "picture": 1.758,
+      "ahead": 2.641,
+      "display": 1.987
+     },
+     "int8": {
+      "motion": 1.168,
+      "picture": 1.659,
+      "ahead": 2.716,
+      "display": 1.942
+     },
+     "search": {
+      "motion": 1.207,
+      "picture": 1.764,
+      "ahead": 2.705,
+      "display": 2.011
+     },
+     "2.0.0": {
+      "motion": 1.299,
+      "picture": 1.95,
+      "ahead": 2.904,
+      "display": 3.24
+     },
+     "picture better than search": {
+      "relative_improvement": 0.0034278035163879395,
+      "ci95_low": -0.009328266978263855,
+      "ci95_high": 0.016942252218723294
+     },
+     "ahead better than search": {
+      "relative_improvement": 0.023632049560546875,
+      "ci95_low": 0.014716093242168427,
+      "ci95_high": 0.0330154687166214
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.09822016954421997,
+      "ci95_low": 0.08621535897254944,
+      "ci95_high": 0.11092842370271683
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": 0.09037274122238159,
+      "ci95_low": 0.07915391325950623,
+      "ci95_high": 0.10292834043502808
+     }
+    },
+    "field": {
+     "new": {
+      "motion": 0.282,
+      "picture": 2.99,
+      "ahead": 4.36,
+      "display": 1.815
+     },
+     "int8": {
+      "motion": 0.579,
+      "picture": 2.762,
+      "ahead": 4.694,
+      "display": 1.664
+     },
+     "search": {
+      "motion": 0.456,
+      "picture": 3.171,
+      "ahead": 4.775,
+      "display": 1.679
+     },
+     "2.0.0": {
+      "motion": 0.637,
+      "picture": 3.769,
+      "ahead": 4.878,
+      "display": 2.713
+     },
+     "picture better than search": {
+      "relative_improvement": 0.05696892738342285,
+      "ci95_low": 0.05115504264831543,
+      "ci95_high": 0.06308917254209519
+     },
+     "ahead better than search": {
+      "relative_improvement": 0.08704918622970581,
+      "ci95_low": 0.08487550020217896,
+      "ci95_high": 0.08916722983121872
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.20657646656036377,
+      "ci95_low": 0.18808797746896744,
+      "ci95_high": 0.22206246256828308
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": 0.10630619525909424,
+      "ci95_low": 0.103514464199543,
+      "ci95_high": 0.10891523659229278
+     }
+    },
+    "film": {
+     "new": {
+      "motion": 0.0,
+      "picture": 0.365,
+      "ahead": 0.479,
+      "display": 0.0
+     },
+     "int8": {
+      "motion": 0.0,
+      "picture": 0.347,
+      "ahead": 0.469,
+      "display": 0.0
+     },
+     "search": {
+      "motion": 0.0,
+      "picture": 0.354,
+      "ahead": 0.473,
+      "display": 0.0
+     },
+     "2.0.0": {
+      "motion": 0.0,
+      "picture": 0.486,
+      "ahead": 0.641,
+      "display": 0.0
+     },
+     "picture better than search": {
+      "relative_improvement": -0.03166401386260986,
+      "ci95_low": -0.03642336428165436,
+      "ci95_high": -0.027085337042808535
+     },
+     "ahead better than search": {
+      "relative_improvement": -0.013918399810791016,
+      "ci95_low": -0.01948816180229187,
+      "ci95_high": -0.008040046691894533
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.24891752004623413,
+      "ci95_low": 0.22786057889461517,
+      "ci95_high": 0.2721463531255722
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": 0.25239622592926025,
+      "ci95_low": 0.2295302540063858,
+      "ci95_high": 0.27719673961400987
+     }
+    },
+    "flight": {
+     "new": {
+      "motion": 0.38,
+      "picture": 1.39,
+      "ahead": 1.601,
+      "display": 3.144
+     },
+     "int8": {
+      "motion": 1.125,
+      "picture": 1.275,
+      "ahead": 1.604,
+      "display": 3.147
+     },
+     "search": {
+      "motion": 1.138,
+      "picture": 1.295,
+      "ahead": 1.559,
+      "display": 3.203
+     },
+     "2.0.0": {
+      "motion": 1.11,
+      "picture": 1.539,
+      "ahead": 1.79,
+      "display": 3.595
+     },
+     "picture better than search": {
+      "relative_improvement": -0.07358360290527344,
+      "ci95_low": -0.09040993750095368,
+      "ci95_high": -0.056061488389968876
+     },
+     "ahead better than search": {
+      "relative_improvement": -0.027286171913146973,
+      "ci95_low": -0.04124679863452911,
+      "ci95_high": -0.01243393421173096
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.09684234857559204,
+      "ci95_low": 0.08978172391653061,
+      "ci95_high": 0.10337686836719513
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": 0.10554128885269165,
+      "ci95_low": 0.09773904085159302,
+      "ci95_high": 0.11300142407417298
+     }
+    },
+    "hero": {
+     "new": {
+      "motion": 1.539,
+      "picture": 1.797,
+      "ahead": 3.041,
+      "display": 1.481
+     },
+     "int8": {
+      "motion": 4.775,
+      "picture": 2.036,
+      "ahead": 3.589,
+      "display": 1.441
+     },
+     "search": {
+      "motion": 3.587,
+      "picture": 1.937,
+      "ahead": 3.123,
+      "display": 1.574
+     },
+     "2.0.0": {
+      "motion": 2.447,
+      "picture": 1.818,
+      "ahead": 2.992,
+      "display": 2.765
+     },
+     "picture better than search": {
+      "relative_improvement": 0.072440505027771,
+      "ci95_low": 0.054398557543754576,
+      "ci95_high": 0.09279695004224776
+     },
+     "ahead better than search": {
+      "relative_improvement": 0.026406586170196533,
+      "ci95_low": 0.010207544267177581,
+      "ci95_high": 0.04194430410861969
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.011735081672668457,
+      "ci95_low": -0.0022052228450775146,
+      "ci95_high": 0.027597491443157193
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": -0.016242146492004395,
+      "ci95_low": -0.02881297767162323,
+      "ci95_high": -0.0030259281396865867
+     }
+    },
+    "map": {
+     "new": {
+      "motion": 0.299,
+      "picture": 1.586,
+      "ahead": 1.894,
+      "display": 1.114
+     },
+     "int8": {
+      "motion": 1.123,
+      "picture": 1.544,
+      "ahead": 2.175,
+      "display": 1.078
+     },
+     "search": {
+      "motion": 0.897,
+      "picture": 1.588,
+      "ahead": 2.058,
+      "display": 1.126
+     },
+     "2.0.0": {
+      "motion": 0.554,
+      "picture": 1.641,
+      "ahead": 2.025,
+      "display": 1.734
+     },
+     "picture better than search": {
+      "relative_improvement": 0.0011317133903503418,
+      "ci95_low": -0.01269926130771637,
+      "ci95_high": 0.013359612226486206
+     },
+     "ahead better than search": {
+      "relative_improvement": 0.0799570083618164,
+      "ci95_low": 0.06999931037425995,
+      "ci95_high": 0.0884537547826767
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.03330904245376587,
+      "ci95_low": 0.025715093314647674,
+      "ci95_high": 0.04115659147500992
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": 0.06504464149475098,
+      "ci95_low": 0.05738444179296494,
+      "ci95_high": 0.07296219617128372
+     }
+    },
+    "puzzle": {
+     "new": {
+      "motion": 0.18,
+      "picture": 0.431,
+      "ahead": 0.59,
+      "display": 2.678
+     },
+     "int8": {
+      "motion": 0.191,
+      "picture": 0.401,
+      "ahead": 0.572,
+      "display": 2.677
+     },
+     "search": {
+      "motion": 0.211,
+      "picture": 0.421,
+      "ahead": 0.574,
+      "display": 2.717
+     },
+     "2.0.0": {
+      "motion": 0.384,
+      "picture": 0.601,
+      "ahead": 0.848,
+      "display": 3.414
+     },
+     "picture better than search": {
+      "relative_improvement": -0.022342920303344727,
+      "ci95_low": -0.026839250326156618,
+      "ci95_high": -0.01738485097885132
+     },
+     "ahead better than search": {
+      "relative_improvement": -0.028403878211975098,
+      "ci95_low": -0.03672267496585846,
+      "ci95_high": -0.02001260221004486
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.28363174200057983,
+      "ci95_low": 0.27299763560295104,
+      "ci95_high": 0.2948107302188873
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": 0.30342376232147217,
+      "ci95_low": 0.2925614044070244,
+      "ci95_high": 0.31404866725206376
+     }
+    },
+    "race": {
+     "new": {
+      "motion": 4.753,
+      "picture": 1.37,
+      "ahead": 1.803,
+      "display": 2.649
+     },
+     "int8": {
+      "motion": 10.427,
+      "picture": 1.49,
+      "ahead": 2.11,
+      "display": 2.125
+     },
+     "search": {
+      "motion": 9.59,
+      "picture": 1.352,
+      "ahead": 1.832,
+      "display": 2.079
+     },
+     "2.0.0": {
+      "motion": 8.966,
+      "picture": 1.44,
+      "ahead": 1.914,
+      "display": 3.582
+     },
+     "picture better than search": {
+      "relative_improvement": -0.012891650199890137,
+      "ci95_low": -0.03159209191799164,
+      "ci95_high": 0.0034719765186309753
+     },
+     "ahead better than search": {
+      "relative_improvement": 0.01569265127182007,
+      "ci95_low": -0.0008236140012741088,
+      "ci95_high": 0.03057638108730316
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.04904890060424805,
+      "ci95_low": 0.031830506026744844,
+      "ci95_high": 0.06582778990268708
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": 0.05795085430145264,
+      "ci95_low": 0.040978935360908506,
+      "ci95_high": 0.0751574382185936
+     }
+    },
+    "shooter": {
+     "new": {
+      "motion": 1.657,
+      "picture": 1.74,
+      "ahead": 3.016,
+      "display": 1.523
+     },
+     "int8": {
+      "motion": 6.017,
+      "picture": 2.17,
+      "ahead": 4.053,
+      "display": 1.462
+     },
+     "search": {
+      "motion": 4.641,
+      "picture": 2.001,
+      "ahead": 3.35,
+      "display": 1.691
+     },
+     "2.0.0": {
+      "motion": 2.934,
+      "picture": 1.801,
+      "ahead": 2.988,
+      "display": 2.939
+     },
+     "picture better than search": {
+      "relative_improvement": 0.13050931692123413,
+      "ci95_low": 0.10568709373474121,
+      "ci95_high": 0.1562970831990242
+     },
+     "ahead better than search": {
+      "relative_improvement": 0.09984523057937622,
+      "ci95_low": 0.08298622518777847,
+      "ci95_high": 0.11817253082990646
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.03406327962875366,
+      "ci95_low": 0.008759969472885131,
+      "ci95_high": 0.05852501839399338
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": -0.009113550186157227,
+      "ci95_low": -0.02374197244644165,
+      "ci95_high": 0.008282765746116636
+     }
+    },
+    "side": {
+     "new": {
+      "motion": 0.34,
+      "picture": 1.405,
+      "ahead": 1.785,
+      "display": 1.935
+     },
+     "int8": {
+      "motion": 0.884,
+      "picture": 1.259,
+      "ahead": 1.892,
+      "display": 1.907
+     },
+     "search": {
+      "motion": 0.75,
+      "picture": 1.359,
+      "ahead": 1.859,
+      "display": 1.946
+     },
+     "2.0.0": {
+      "motion": 0.543,
+      "picture": 1.461,
+      "ahead": 1.92,
+      "display": 2.587
+     },
+     "picture better than search": {
+      "relative_improvement": -0.03345823287963867,
+      "ci95_low": -0.03645050227642059,
+      "ci95_high": -0.030049616098403932
+     },
+     "ahead better than search": {
+      "relative_improvement": 0.03987419605255127,
+      "ci95_low": 0.03599807918071747,
+      "ci95_high": 0.04362585544586182
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.03851836919784546,
+      "ci95_low": 0.034348368644714355,
+      "ci95_high": 0.04306916147470474
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": 0.07014137506484985,
+      "ci95_low": 0.06476529091596603,
+      "ci95_high": 0.07533451765775681
+     }
+    },
+    "upright": {
+     "new": {
+      "motion": 1.831,
+      "picture": 1.248,
+      "ahead": 1.883,
+      "display": 0.201
+     },
+     "int8": {
+      "motion": 5.344,
+      "picture": 1.331,
+      "ahead": 2.284,
+      "display": 0.164
+     },
+     "search": {
+      "motion": 4.105,
+      "picture": 1.315,
+      "ahead": 2.095,
+      "display": 0.176
+     },
+     "2.0.0": {
+      "motion": 2.546,
+      "picture": 1.321,
+      "ahead": 2.011,
+      "display": 0.644
+     },
+     "picture better than search": {
+      "relative_improvement": 0.05063760280609131,
+      "ci95_low": 0.029595446586608887,
+      "ci95_high": 0.07150862663984298
+     },
+     "ahead better than search": {
+      "relative_improvement": 0.1014363169670105,
+      "ci95_low": 0.07870131880044937,
+      "ci95_high": 0.12718500941991806
+     },
+     "picture better than 2.0.0": {
+      "relative_improvement": 0.05497616529464722,
+      "ci95_low": 0.038501393795013425,
+      "ci95_high": 0.07202570736408234
+     },
+     "ahead better than 2.0.0": {
+      "relative_improvement": 0.06358981132507324,
+      "ci95_low": 0.04511013329029083,
+      "ci95_high": 0.08111299574375153
+     }
+    }
+   },
+   "worse_in": [
+    "arena against 2.0.0: ahead",
+    "arena: INT8",
+    "field: the display moves",
+    "hero: INT8",
+    "race: the display moves",
+    "race: INT8",
+    "shooter: INT8",
+    "upright: INT8"
+   ],
+   "passed": false
+  }
+ ],
+ "exam": null,
+ "accepted_by_the_owner": [
+  "arena against 2.0.0: ahead",
+  "field: the display moves",
+  "race: the display moves"
+ ],
+ "data_sources": [
+  "Netflix Open Content: Meridian, Chimera, Cosmos Laundromat (Blender Studio), CC BY 4.0"
+ ],
+ "data_credits": "NOTICE.txt"
+}
