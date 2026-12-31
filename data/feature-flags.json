@@ -468,7 +468,7 @@
     "subscription.manage.in_app.enabled": true,
     "subscription.manage.order_number.enabled": false,
     "subscription.plan.default": "YEARLY",
-    "subscription.plan.lifetime.enabled": false,
+    "subscription.plan.lifetime.enabled": true,
     "subscription.plan.monthly.enabled": true,
     "subscription.plan.six_month.enabled": false,
     "subscription.plan.yearly.enabled": true,
